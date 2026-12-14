@@ -1,0 +1,30 @@
+name: trend feed
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # every 15 min (GitHub may run it a few minutes late)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: feed
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch public signals
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: python fetch.py
+      - name: Commit if changed
+        run: |
+          git config user.name "trend-feed-bot"
+          git config user.email "trend-feed-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "feed $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
