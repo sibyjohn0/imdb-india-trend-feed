@@ -30,6 +30,8 @@ NEWS = {
         "indian short film OR documentary award OR festival OR shortlist when:24h",
         "OTT release this week india when:12h",
         "red carpet OR trailer launch OR success party actor when:6h",
+        "review site:filmcompanion.in OR site:hollywoodreporterindia.com OR site:cinemaexpress.com OR site:thehindu.com OR site:scroll.in OR site:indianexpress.com OR site:onmanorama.com OR site:firstpost.com when:24h",
+        "movie review critic rating when:12h",
     ],
     ("hi", "IN:hi"): ["ट्रेलर रिलीज when:6h", "बॉक्स ऑफिस कलेक्शन when:6h"],
     ("ta", "IN:ta"): ["டிரெய்லர் when:6h", "பாக்ஸ் ஆபிஸ் when:12h"],
@@ -46,6 +48,13 @@ DIRECT_RSS = {  # entertainment sites' own feeds: usually faster than Google New
 }
 INSHORTS = {"en": "https://inshorts.com/en/read/entertainment",
             "hi": "https://inshorts.com/hi/read/entertainment"}
+# Film critics' and journalists' YouTube channels (by @handle). Unknown handles are
+# reported in sources_status and skipped. Uploads come from YouTube's free RSS.
+CRITIC_CHANNELS = [
+    "@FilmCompanion", "@FilmCompanionSouth", "@GalattaPlus", "@SucharitaTyagi",
+    "@RajeevMasand", "@MayankShekhar", "@TheHollywoodReporterIndia", "@CinemaExpress",
+    "@BehindwoodsTV", "@GalattaTamil", "@123telugu", "@ManoramaNews", "@CueStudio",
+]
 SUBREDDITS = ["bollywood", "kollywood", "tollywood", "MalayalamMovies", "IndianCinema"]
 FILM_WORDS = re.compile(
     r"trailer|teaser|official|song|lyric|video song|full video|movie|film|cinema|bgm|ost|"
@@ -179,6 +188,44 @@ def fetch_inshorts(status, now):
     return out
 
 
+def fetch_critics_youtube(status, now, cache):
+    key = os.environ.get("YT_API_KEY")
+    out = []
+    for handle in CRITIC_CHANNELS:
+        cid = cache.get(handle)
+        if not cid and key:
+            try:
+                data = json.loads(get("https://www.googleapis.com/youtube/v3/channels?" + urllib.parse.urlencode(
+                    {"part": "id", "forHandle": handle, "key": key})))
+                items = data.get("items") or []
+                cid = items[0]["id"] if items else "none"
+                cache[handle] = cid
+            except Exception as e:
+                status[f"critic:{handle}"] = f"error resolving: {type(e).__name__}"
+                continue
+        if not cid or cid == "none":
+            status[f"critic:{handle}"] = "handle not found"
+            continue
+        try:
+            root = ET.fromstring(get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"))
+            atom = "{http://www.w3.org/2005/Atom}"
+            yt = "{http://www.youtube.com/xml/schemas/2015}"
+            n = 0
+            for e in root.iter(atom + "entry"):
+                p = parse_date(e.findtext(atom + "published"))
+                if p and now - p > timedelta(hours=48):
+                    continue
+                vid = e.findtext(yt + "videoId")
+                out.append({"channel": handle, "title": (e.findtext(atom + "title") or "").strip(),
+                            "url": f"https://www.youtube.com/watch?v={vid}", "published": iso(p)})
+                n += 1
+            status[f"critic:{handle}"] = f"ok ({n})"
+        except Exception as e:
+            status[f"critic:{handle}"] = f"error: {type(e).__name__}"
+    out.sort(key=lambda x: x["published"] or "", reverse=True)
+    return out
+
+
 def fetch_x_trends(status):
     """X (Twitter) trending topics for India, hour by hour, from trends24.in (public page)."""
     try:
@@ -308,6 +355,8 @@ def main():
         uniq.append(n)
     trends = fetch_google_trends(status)
     x_trends = fetch_x_trends(status)
+    critic_cache = load(f"{DATA}/critic_channels.json", {})
+    critics = fetch_critics_youtube(status, now, critic_cache)
     youtube, yt_snap = fetch_youtube(status, now, yt_prev)
     reddit = []  # Reddit blocks GitHub runners; the scan covers Reddit via LunarCrush
 
@@ -319,6 +368,7 @@ def main():
         "about": "Free public signals (Inshorts entertainment EN/HI, Bollywood Hungama, Koimoi, Filmibeat RSS, Google News in 8 languages, Google Trends IN, X trending IN by hour via trends24.in, YouTube IN trending) for the IMDb India Trend Desk. Leads only: open the source before using any fact.",
         "counts": {"news": len(uniq), "news_new": sum(n["new"] for n in uniq),
                    "google_trends": len(trends),
+                   "critic_videos": len(critics),
                    "x_trends": len(x_trends[0]["trends"]) if x_trends else 0, "youtube": len(youtube),
                    "youtube_film_related": sum(y["film_related"] for y in youtube),
                    "reddit": len(reddit)},
@@ -326,6 +376,7 @@ def main():
         "news": uniq[:250],
         "google_trends_in": trends,
         "x_trends_in_by_hour": x_trends,
+        "critics_youtube_48h": critics,
         "youtube_trending_in": youtube[:60],
         "reddit_top_today": reddit,
     }
@@ -333,6 +384,8 @@ def main():
         json.dump(latest, f, ensure_ascii=False, indent=1)
     with open(f"{DATA}/seen.json", "w", encoding="utf-8") as f:
         json.dump(seen_list, f)
+    with open(f"{DATA}/critic_channels.json", "w", encoding="utf-8") as f:
+        json.dump(critic_cache, f, indent=1)
     if yt_snap:
         with open(f"{DATA}/youtube_prev.json", "w", encoding="utf-8") as f:
             json.dump(yt_snap, f)
