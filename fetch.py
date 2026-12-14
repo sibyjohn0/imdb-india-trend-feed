@@ -10,6 +10,7 @@ import re
 import time
 import urllib.parse
 import urllib.request
+import urllib.error
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
@@ -57,20 +58,20 @@ INSHORTS = {"en": "https://inshorts.com/en/read/entertainment",
             "hi": "https://inshorts.com/hi/read/entertainment"}
 # Film critics' and journalists' YouTube channels (by @handle). Unknown handles are
 # reported in sources_status and skipped. Uploads come from YouTube's free RSS.
-CRITIC_CHANNELS = [  # searched once by name, then cached in data/critic_channels.json
-    "Film Companion", "Film Companion South", "Galatta Plus", "Sucharita Tyagi",
-    "Rajeev Masand", "Mayank Shekhar", "The Hollywood Reporter India", "Cinema Express",
-    "Behindwoods TV", "Cue Studio", "Baradwaj Rangan", "Prashanth Rangaswamy",
-    "Unni Vlogs Cinephile", "Hindi Rush", "Pinkvilla",
+# "@handle" entries resolve with channels?forHandle (1 quota unit); plain names use
+# search (100 units) once and are cached in data/critic_channels.json.
+CRITIC_CHANNELS = [
+    "Film Companion", "@FilmCompanionSouth", "@GalattaPlus", "@SucharitaTyagi",
+    "@MayankShekhar", "@CinemaExpress", "@BehindwoodsTV", "@CueStudio",
 ]
 SUBREDDITS = ["bollywood", "kollywood", "tollywood", "MalayalamMovies", "IndianCinema"]
 FILM_WORDS = re.compile(
-    r"trailer|teaser|official|song|lyric|video song|full video|movie|film|cinema|bgm|ost|"
+    r"trailer|teaser|official|song|lyric|video song|full video|movie|film|cinema|\bbgm\b|\bost\b|"
     r"glimpse|first look|promo|making|bts|behind the scenes|interview|review|box office|"
     r"web series|season|episode|netflix|prime video|jiohotstar|zee5|sonyliv|"
     r"ट्रेलर|गाना|फिल्म|டிரெய்லர்|பாடல்|ట్రైలర్|పాట|ട്രെയിലർ|ഗാനം|ಟ್ರೈಲರ್|ಹಾಡು",
     re.I)
-JUNK = re.compile(r"full episode|episode \\d|#shorts|#viral|#comedy|#funny|#trending|prank|challenge|reaction", re.I)
+JUNK = re.compile(r"full episode|episode \d|#shorts|#viral|#comedy|#funny|#trending|prank|challenge|reaction", re.I)
 YT_CATEGORIES = {"1": "Film & Animation", "10": "Music", "24": "Entertainment"}
 
 
@@ -220,11 +221,20 @@ def fetch_critics_youtube(status, now, cache):
         ch = cache.get(name)
         if not ch:
             try:
-                data = json.loads(get(api + "search?" + urllib.parse.urlencode(
-                    {"part": "snippet", "q": name, "type": "channel", "maxResults": 1, "regionCode": "IN", "key": key})))
-                it = (data.get("items") or [None])[0]
-                ch = {"id": it["snippet"]["channelId"], "title": it["snippet"]["channelTitle"]} if it else {"id": None}
+                if name.startswith("@"):
+                    data = json.loads(get(api + "channels?" + urllib.parse.urlencode(
+                        {"part": "snippet", "forHandle": name, "key": key})))
+                    it = (data.get("items") or [None])[0]
+                    ch = {"id": it["id"], "title": it["snippet"]["title"]} if it else {"id": None}
+                else:
+                    data = json.loads(get(api + "search?" + urllib.parse.urlencode(
+                        {"part": "snippet", "q": name, "type": "channel", "maxResults": 1, "regionCode": "IN", "key": key})))
+                    it = (data.get("items") or [None])[0]
+                    ch = {"id": it["snippet"]["channelId"], "title": it["snippet"]["channelTitle"]} if it else {"id": None}
                 cache[name] = ch
+            except urllib.error.HTTPError as e:
+                status[f"critic:{name}"] = f"error resolving: HTTP {e.code}"
+                continue
             except Exception as e:
                 status[f"critic:{name}"] = f"error resolving: {type(e).__name__}"
                 continue
@@ -245,6 +255,8 @@ def fetch_critics_youtube(status, now, cache):
                             "url": f"https://www.youtube.com/watch?v={vid}", "published": iso(p)})
                 n += 1
             status[f"critic:{name}"] = f"ok ({n}) {ch.get('title','')}"
+        except urllib.error.HTTPError as e:
+            status[f"critic:{name}"] = f"error: HTTP {e.code}"
         except Exception as e:
             status[f"critic:{name}"] = f"error: {type(e).__name__}"
     out.sort(key=lambda x: x["published"] or "", reverse=True)
@@ -255,8 +267,10 @@ def fetch_x_trends(status):
     """X (Twitter) trending topics for India, hour by hour, from trends24.in (public page)."""
     try:
         html = get("https://trends24.in/india/").decode("utf-8", "replace")
-        blocks = re.split(r'class=["\']list-container["\']', html)[1:4]  # latest 3 hours
-        status["x_trends_debug"] = f"{len(html)} bytes, {len(blocks)} hour blocks"
+        blocks = re.split(r'list-container', html)[1:4]  # latest 3 hours
+        status["x_trends_debug"] = (f"{len(html)} bytes, {len(blocks)} blocks, "
+                                    f"{html.count('trend-link')} trend-link, {html.count('trend-card')} trend-card, "
+                                    f"title={re.search(r'<title>(.*?)</title>', html, re.S).group(1)[:60] if '<title>' in html else ''}")
         hours = []
         for b in blocks:
             ts = re.search(r'data-timestamp="([0-9.]+)"', b)
@@ -265,6 +279,9 @@ def fetch_x_trends(status):
                           "trends": [{"name": re.sub(r"<[^>]+>", "", n).strip(), "x_search": u,
                                       "tweets": int(c) if c and c.isdigit() else None}
                                      for u, n, c in items[:30]]})
+        if not hours or not hours[0]["trends"]:
+            with open(f"{DATA}/x_trends_debug.html", "w", encoding="utf-8") as f:
+                f.write(html[:20000])
         if hours:
             earlier = {t["name"] for h in hours[1:] for t in h["trends"]}
             for i, t in enumerate(hours[0]["trends"]):
