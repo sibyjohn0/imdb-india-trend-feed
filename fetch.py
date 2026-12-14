@@ -179,6 +179,31 @@ def fetch_inshorts(status, now):
     return out
 
 
+def fetch_x_trends(status):
+    """X (Twitter) trending topics for India, hour by hour, from trends24.in (public page)."""
+    try:
+        html = get("https://trends24.in/india/").decode("utf-8", "replace")
+        blocks = html.split('class="list-container"')[1:4]  # latest 3 hours
+        hours = []
+        for b in blocks:
+            ts = re.search(r'data-timestamp="([0-9.]+)"', b)
+            items = re.findall(r'<a href="([^"]+)" class="trend-link">(.*?)</a><span class="tweet-count" data-count="([^"]*)"', b)
+            hours.append({"at": iso(datetime.fromtimestamp(float(ts.group(1)), timezone.utc)) if ts else None,
+                          "trends": [{"name": re.sub(r"<[^>]+>", "", n).strip(), "x_search": u,
+                                      "tweets": int(c) if c.isdigit() else None}
+                                     for u, n, c in items[:30]]})
+        if hours:
+            earlier = {t["name"] for h in hours[1:] for t in h["trends"]}
+            for i, t in enumerate(hours[0]["trends"]):
+                t["rank"] = i + 1
+                t["new_this_hour"] = t["name"] not in earlier
+        status["x_trends_in"] = f"ok ({len(hours[0]['trends']) if hours else 0})"
+        return hours
+    except Exception as e:
+        status["x_trends_in"] = f"error: {type(e).__name__}"
+        return []
+
+
 def fetch_google_trends(status):
     try:
         root = ET.fromstring(get("https://trends.google.com/trending/rss?geo=IN"))
@@ -282,6 +307,7 @@ def main():
         n["new"] = n["link"] not in seen
         uniq.append(n)
     trends = fetch_google_trends(status)
+    x_trends = fetch_x_trends(status)
     youtube, yt_snap = fetch_youtube(status, now, yt_prev)
     reddit = []  # Reddit blocks GitHub runners; the scan covers Reddit via LunarCrush
 
@@ -290,14 +316,16 @@ def main():
 
     latest = {
         "generated_at": iso(now),
-        "about": "Free public signals (Inshorts entertainment EN/HI, Bollywood Hungama, Koimoi, Filmibeat RSS, Google News in 8 languages, Google Trends IN, YouTube IN trending) for the IMDb India Trend Desk. Leads only: open the source before using any fact.",
+        "about": "Free public signals (Inshorts entertainment EN/HI, Bollywood Hungama, Koimoi, Filmibeat RSS, Google News in 8 languages, Google Trends IN, X trending IN by hour via trends24.in, YouTube IN trending) for the IMDb India Trend Desk. Leads only: open the source before using any fact.",
         "counts": {"news": len(uniq), "news_new": sum(n["new"] for n in uniq),
-                   "google_trends": len(trends), "youtube": len(youtube),
+                   "google_trends": len(trends),
+                   "x_trends": len(x_trends[0]["trends"]) if x_trends else 0, "youtube": len(youtube),
                    "youtube_film_related": sum(y["film_related"] for y in youtube),
                    "reddit": len(reddit)},
         "sources_status": status,
         "news": uniq[:250],
         "google_trends_in": trends,
+        "x_trends_in_by_hour": x_trends,
         "youtube_trending_in": youtube[:60],
         "reddit_top_today": reddit,
     }
