@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-14T12:47:25+05:30",
+ "generated_at": "2026-12-14T12:48:46+05:30",
  "about": "Free public signals (Inshorts entertainment EN/HI, Bollywood Hungama, Koimoi, Filmibeat RSS, Google News in 8 languages, Google Trends IN, X trending IN by hour via trends24.in, YouTube IN trending) for the IMDb India Trend Desk. Leads only: open the source before using any fact.",
  "counts": {
-  "news": 611,
-  "news_new": 182,
+  "news": 610,
+  "news_new": 0,
   "google_trends": 10,
   "critic_videos": 20,
-  "x_trends": 0,
+  "x_trends": 30,
   "youtube": 130,
   "youtube_film_related": 22,
   "reddit": 0
@@ -25,7 +25,7 @@
   "news:en:OTT release this week india wh": "ok (47)",
   "news:en:red carpet OR trailer launch O": "ok (0)",
   "news:en:review site:filmcompanion.in O": "ok (17)",
-  "news:en:movie review site:thehindu.com": "ok (100)",
+  "news:en:movie review site:thehindu.com": "ok (99)",
   "news:en:review site:onmanorama.com OR ": "ok (96)",
   "news:en:movie review critic rating whe": "ok (31)",
   "news:en:india site:billboard.com OR si": "ok (1)",
@@ -46,7 +46,7 @@
   "news:bn:ট্রেলার সিনেমা when:12h": "ok (7)",
   "google_trends_in": "ok (10)",
   "x_trends_debug": "295683 bytes, 3 blocks, 1212 trend-link, 33 trend-card, title=India — X (Twitter) trending topics and hashtags today | tre",
-  "x_trends_in": "ok (0)",
+  "x_trends_in": "ok (30)",
   "critic:Film Companion": "ok (0) Film Companion Studios",
   "critic:@FilmCompanionSouth": "ok (0) Film Companion South",
   "critic:@GalattaPlus": "ok (10) Galatta Plus",
@@ -67,7 +67,7 @@
    "source": "Dainik Jagran MP CG",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWHF0cllnYVd3OUxidnQ1R01rWTJYaXdLSF9mVUJ2NGxuOWtzdkVrUGZwYmJjSVpNd2prWUdxdjdRdUoyT0Z5ZnMxQWVwME9XSWtaOXQ3WWluY3BETG9yakF2TFRlaEJ3MUl4d1luSWZ6aGt6a2JNOVUxUll1VUVEVXNzbjE4Y1F1RVY4aUJaTlJJYUR2Z2dVTkRvTGd0emFhcmY2SDI0NmJVUWtjY1dxZ0FHVGIxNFpWSTY0SW1yMzV3T3hZc2QyVTVXellTQjFOdXNLS2l2NlNLSklIbTRr?oc=5",
    "published": "2026-12-14T12:39:20+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -76,7 +76,7 @@
    "source": "Koimoi",
    "link": "https://www.koimoi.com/box-office/ramayana-box-office-collection-day-39-records-5th-biggest-sixth-weekend-in-india-beats-chhaava/",
    "published": "2026-12-14T12:38:57+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -85,7 +85,7 @@
    "source": "NDTV Food",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdjNmZk1ib01QOW5KSVFBaEwyLWMxTG9PUElZd3VvTm9DVVFqV3VQZTNZNFBEMDZSdjY4cHlOeGlsY2dKSEE1WmM4YVUzM2ZQYUtDZVpnNFhrcGVoTUlMYnZzWUc1RHB1alU5NFNBeDYzOURFYl9wQ2cyT1lEUHlGM09pcmxDdFpUcG5QTUdiVUJWTm5VZmpZaHNpZUJvb1lrVEhzaWh4RkREdlNUTTF4eTJFS0JNQdIBvgFBVV95cUxNSXRnRDhsM3MyZnpidlJuaGhORTFVdW5DLXZxaTJGSHlrSmFnMS1ZY1FCRnBJN0hjZEdzYlA1T1JBeDBrS2FXUThYczJmY3hvWUpSVEtfWV9QRFg4NDdkQTNQMUJTM3d3aEhvQnVGbkZYblk5NXluWFZGaHJGUkVtb2JWNjNRN1BxeExtZ0xHd0g4OGdxTXVwc3dzNmtDRGtka0ROMDQ1MDJ4d2EzbVZQMkNzY3RlSkxBMFU0Mmd3?oc=5",
    "published": "2026-12-14T12:37:28+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -94,7 +94,7 @@
    "source": "Koimoi",
    "link": "https://www.koimoi.com/box-office/the-hunger-games-sunrise-on-the-reaping-worldwide-box-office-crosses-550m-enters-2026s-top-10-highest-grossers/",
    "published": "2026-12-14T12:36:57+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -103,7 +103,7 @@
    "source": "Koimoi",
    "link": "https://www.koimoi.com/box-office/idupu-kayitham-box-office-day-3-surpasses-opening-weekend-total-of-alias-rukmini-in-india/",
    "published": "2026-12-14T12:35:28+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -112,7 +112,7 @@
    "source": "Ratopati",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLVB0TXBDbEN0Y3R5VFhadDlBenp6TUkxZnBqSEVGTUlhU3dPT282OWxVMTV4cFNnVk5lNTBOZE11dGNlYUJ5Zkh2VWhZTDRGTzA1cDBnMXpHejhidzJoaTJuTXFUaUhoTXQ4RFI5aThzWGdDYmNqTWRUWjNjYUFyVFBkYTBaWVVrNWs1TGln?oc=5",
    "published": "2026-12-14T12:31:06+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -121,7 +121,7 @@
    "source": "Onmanorama",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLWRlekJ5OTZsUU9xaURBTlBOcVcxX0RoNm9VOVBrZ3RNZXhvNU1BWXNoU2RpX2Z0ZXJJSGZhdjVfd1gwZE1ScFV5M1l2V2Q5aWdKdTJfYlJJQmRyY2tIY1JIUUJGVzNiLUstcWotRUpBSGxCc1pSd0ZTc3g0Q0Rndks5VHRhNTV3T1I5M0tyekJJRDhMX1VYNmdRaFpuZDAxQU5NMkp6MW94OVZERkI4QVRXMDJhNDFCeFl6MFdwaw?oc=5",
    "published": "2026-12-14T12:30:08+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -130,7 +130,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTDhBelhqb295d1hXbzYyOGFfeE9mMEVLYlMwcTZ3dTZ2Q1A5TGJmMGRPQ3B3WHhRUFo3TVl1TmJlRnVXZ3N3OE04bUg3Ty1idjBIbmRGVXBKamx5VEF6R3dhRnhRNzlaVk50cXNzeVJNRGJVdWttTlE1anN0N1dBWDFDUkpVTE12d0gtOXA5ZHBxcno3TzRfLVFmZWVZVGpiU2NseF9lTVp2amRCQi0tbjNodGdMXzFkMUY5WklsTDdZQWF5eGVmOFEwRFlVbVBjdU5HSU1hOVR1TXB5ZWNvSnh0bHNwLWdybFhlMGlMR0t6d9IB-AFBVV95cUxPRURsS1kzUkZ0ZFg1ZTBSbl9KSDY3U2FBd0k4Y0Z6eWVLWFBLQXZvbV9VUzNobVJ2NHFtVEVQRDA0b24temhBZWtyYUVFbDFNT3VTeFdQY0JCV0N3OUF5c1c0NlVQbHN5VHB6Y0E5NHEtZTgwWkc3QVZvR0I4S19JUERnMjVGYUphVEdfbENyWXJoOXVoNTNKUW91THQ4MUpyUmFVblJraVFFcUs1WDFsVGotcFJ0ZnN5aU5WbG9aeGYzRjlUbTZva3JXLUUxbUxRS2NqaUN6UExnQVA3cmNQelJWdlZ6Ny1nbE90QnVGd3FnU09LT2FaXw?oc=5",
    "published": "2026-12-14T12:29:23+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -139,7 +139,7 @@
    "source": "Head Topics",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NUHFweUlmTEN3SWVBTndNbjlGWElINHhTZ2VoamFhTDNyS1dFVy0wSU9faU9KSkhsZTJMeWk1aGFZaEE4TmRHMFdpaElTamVXTWZQNVpRUl8zRVFia0dmSzhGZmRqeGY3MHB2cA?oc=5",
    "published": "2026-12-14T12:29:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -148,7 +148,7 @@
    "source": "The Hans India",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWWxEdnpSSjZKWmdyMG51YURvV2pJcnVBYkxSS0g2dFZZS3hLblAxc1VYUHU1amxRUDBESTRlSm5GYUpucDdYdGltd0x6TWdCb2pGaWRjVVhBNk9RYUhXblJ4eHl0bmVFX3dFN05qdEZnR0o1SUV4NERleDFxZV9xOWNkV0FIWVRhbzRheEJlcFR0MDZtQkVDMU5ERkE1Ym1fMWdXYmhWcWw1THN5?oc=5",
    "published": "2026-12-14T12:27:51+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -157,7 +157,7 @@
    "source": "NDTV Sports",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOTZvUFNNR1puV3VVdVdJZGlJVWlHTkh4Vnd3ZjRxZEZVN2xoSFJ5SDEyam1PNUhFQ0VXSVdsWDVTbVhLZ2didlhfLVB6R2ZGUXZsZGZyWkZnU1NsREtIUE9iN01kckJkMllzeVFycFFYRVJ5VzJsOFd1bGxtYUZ4MVVELVdrSVZkN25SaF9MdEJhMUJwSmlES2pZeHhTRWF1cHloMldvYmJuaXpfbTI3ZTZoOWVyQUpURGNZTmpIcFZfak5lYTZfdnl0ZjJkNEo3TEVR?oc=5",
    "published": "2026-12-14T12:27:09+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -166,7 +166,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaEJRMk95SzZTRHZuS2xUNWI4SXZDa0tFZnZ5MlBXYWtnX3NNN2QwQ0V3TzJnanpPeFdkaVFWaTh0Zl9BV2d3OGdKUm5xRVB3NnlhUkJyYnV2cS1rbzhiUVlrZktWalBPUl9BYjVSVzREaHhtRHEwcVZOQ2xsOUtoUFFyYmFVVDA4MGZlWnl0SC00XzRMWVRaMXhhaExNU2RnNXR4bExnRUs0QmgzMTJqWFFjQjVQMTQyVXNEVDZaZ0VvOXcxYk5zUWRNSjjSAdQBQVVfeXFMTTZYd1pkVVJyaUpIQnNLbXBRNFlrVDdJZ2dIVzhoRWNvSTNJZ3VpWFdhX3RPTnVHTzJrOV9ZenRpakszX200NjVJSlhfam9YN3dGVmQ1UFRYd2NlZlZ1MUlEOF9sZVU1RHd2MlNDT0ZTal9YV2UwYkRlN2xBeG9vS2ZVOUtTQzhrbXpVOVRWejlDd25mNF9mNVp6ZXNTaDNNd1U0SGZNS3Z0YXpPcGUzU1FoYjlzbUZ1dmVwcHlNUnBaWW50U3BaY0dJaDhsellLeEJ3RzQ?oc=5",
    "published": "2026-12-14T12:25:22+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -175,7 +175,7 @@
    "source": "Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1JU2FJekNaZlYwc21LT2xuLVVUMjJGQVlabUFYNG53bVZaYU5QQmk0VU5rU3ctR3lPck1z?oc=5",
    "published": "2026-12-14T12:25:10+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -184,7 +184,7 @@
    "source": "knewsindia.in",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQTV5VWFBVUFvUnpHYll1SHc1QlBhRHE3UmdFRXhPTGZHb3dOZS1uMzJFdnNGcDcwajRJYlJlR3hidWJ6S3I3UzFRV2ZOMExsa2syc25zWlFaY3FQTFJQYWVhUHRHUklwQjc1M2RkMHB4RVVVOEwwYlFjMXpreS1hcFAzclNXMThYc3pWTzY4WXAtMEJEcG9ja1hFQk9LdTNicVNUWWlXRXFDZVZxY0M1MlhpbWozVUxkZ05ob0hJOUl0cWl2TUxFZEtTVzFkbnJMVUZsdThHTWVPODVfRjBrZWI3cTBHNU1kZHc?oc=5",
    "published": "2026-12-14T12:25:01+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -193,7 +193,7 @@
    "source": "Onmanorama",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVhzRkE2R1JGVk54Wno2eW1mYThkSkY0QzhFMVBQbnREb283M3d1N2kyUEJpamZJVFRfX2ItdU9jaWEwUk1VS2w0U01ubE5xM1ZPdFQ0Y29qOFU2MG5QMWNTaHc1VGxyRkZ5WmNZaTJnbk5jQUNDV0Vnb0hjbFA3cVZQOTRtTjc4UHB5TmtvLW80ZE56aWxleG0xelBFTWhoNE91VXhTVTVKYnhNYWNEWk9YbmkxN1VIZzZKSDNMOFVNQ2txdXc?oc=5",
    "published": "2026-12-14T12:23:51+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -202,7 +202,7 @@
    "source": "Bollywood Hungama",
    "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPSC1IdklwNWdyVXV6dGN2OExwX1ZYLW1NWU9ZNjhjVE8xM3lnSDNuak9rUTdFWHJFLU1nT1NhSnV6ZWxoMXVuN3VDeExiRDlLZnRoSnU1UzJIbXh5WFZCclhjeEs1Uko0bTg5Ny0tbjRfUTBnaHZlVjIxbFlHa05IMDhkeXg4eUoyelh4SW1vQXprVmxlNy1GTk1XU2tGclFERVgwZXVTbm9PVHhkVFhKT1ZtTWl0M2h5NXFuSlNTNnhabFhLV2ZBMEt5SmFpOVV2SEJvUzVwdmZSdjhpZmttQlNGOUxOMFp4NE5iOHRGZjRFOGV4dkRtQWgteWlOcDd5bGF5WWN5UDY4ZV9HX1VOb2d4c1VJTTBCM0NZcFpFU3F1SGZiVWtFOWJMdkE0X3pWbmkwLV94bmNLUE1aZGpzRXo0ZTE1Rk5X0gHOAkFVX3lxTFB5NTdYZ3p1U2RHYUZCdjItLUhXSzRhcGpqcmRLcDRGQkdHdlVDdkN6clFyQ1RkSnRYRkhocXRzeTJKZXZmakszN0pkdlhZaTFrVVJFcVByWGhqUFFESjZVNkVDM3hjaExUT3VObWVJSTRZdlotczNZRkQtR3ItZnJqS0R4M3E3V3NNdzI0OTBDUTUwSW1oMExNcENnVlpaUzdORlQ4MWFJYl9KdEJjc3pQSGNkWFhpMFRfZGRzdG1YbWR5OXlQUDk4ZV9UUEI2cklqZi1xWWpFVjdJdXZxX1pDQjhoNFFOS0h0UkJISWFKc2I2YXVBUm9ScFU5cXE4U0M4Q21iVjhDRnRaNDZ0TGU3U0pMeVAtc1RfSHgyWURYWENGNlg4TW4zSDdUeExJLWhYUHNSQ0I4TWRYT2Q5cWkzVUJ0MTY3cUhYRHJhMFE?oc=5",
    "published": "2026-12-14T12:23:43+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -211,7 +211,7 @@
    "source": "ETV Bharat",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaDdmY0RoMXJDajlPamNNQmdFOEZock5UOVBYeHE0eGtRWEV1TzVCaFBjUUQwR1RXcHV0akhrdEdqTko5TnBTRTcySnJVRzA3ZG9adlBlbkdGMS13UEtzSE4zOVg5Q05YYVM4QXZhRkdYRkVyS2xFTHoxZ1N4akRSUmxfSXppQW5OUFdzSWRzRTEzcGFQYnVBQnZnWW5UU19JYXdyMnR3dkw2RlVXOS1Iem13NTk1VkNzU1ZjRkRGSjRsRnZ2UGZz0gHMAUFVX3lxTE5ZUW9UalZ2MnBjNkVhRElyWXZfS2ZvZ1R4aEJuWWNwS2RoWVROQ3hrVFdadTBnSnJ3ZVp0ZDZBZkhVM01SLTNibHZURnMzc25BbGI4aFdOcWJoTGF3N1IxRjFheEo0SlN5VUJkaWRQSUd0aUYxdnZZMGkzZkwwM2VyekNZUmFxbzRmQzlFT2hPMmw2cm43WTc4N0d6bXlKVXV3TWtXMFZsdHplSFJlcjVoMS1yZDFUa2h0Tzlnb1pxdW5yMk5Fa3ZUMkdxMQ?oc=5",
    "published": "2026-12-14T12:23:42+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -220,7 +220,7 @@
    "source": "Koimoi",
    "link": "https://www.koimoi.com/hollywood-news/the-murder-of-jonbenet-ramsey-who-is-the-unknown-male-1-the-dna-mystery-that-could-have-solved-the-murder/",
    "published": "2026-12-14T12:23:22+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -229,7 +229,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU3pXSmQ3dmZqeXUzc2QyNHlrekRFREN6ckQwblhHcUFQQm5IcE5Hb0U0ZmRHWDhGUkIyRXRXMWh5MmlaVWhGOHA5MzNwdlVUS0F3a1N6TEw3eGxTRHRUdmtiaDVGdlBEdXZXNm9wTnJENnNMeHlBX0pmdGxRVXJaLXR1UGVBTFN4LWRMUEVld3g3XzdXSnp5YW1UU29pWG1URVg5eGhFTlNFM1RNVjRKX1Fn0gG4AUFVX3lxTE9lTUZMaTdkNU5janpRRmQ0a2dScTV5djJ5SVZwamtBdFhfSVdvV3hKY203T0d5WGpmTFRBdWNWVTZWOFg0QjBSVXFvMTZxWkFVMUQzYlcyQ0V2U2ZCVV8zWUQxSWpBS2lkWk9GVWF4MEN3Mm5iRzFXaFZTV1dlNldLSTB0QzlFTGhOeDJBck13WWRzUzJ5TkNHYnFRcFNHcG1DYkkzMDh5ZE9tenZkSXVUMU9xeGV6VS0?oc=5",
    "published": "2026-12-14T12:22:27+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -238,7 +238,7 @@
    "source": "Rolling Stone India",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWHFyTmFhVjVDenJVU0RoYkVUQlNoR3VaZ1UzSkNEUi1Wc3hSTGM1TWpOblB5enRMdnFmVkpadXpiVHBnM20xYWk2VWZxd2pHY1IzUy1HUHBVdEdhcE5VNWF2a1V1TUtMOFlFazc0X0RKUGs3OFZNd2hyNkJmQmpncUhScDNiSTNoQ3fSAY8BQVVfeXFMTkVQSEgwMGRrNkFTWjhVQXBWYVlMa0hxMXhnclpnVjBub2tydTRDZU9MZU0td09SZ2NDanRnd1BOZldDZG5BZ09hejNHWmJoaEY1WVhnTlRBZnpfZWdvb3BNbzU1RkZUQkJ5RU4xODl4bjNCQzB1RDJOV1h6czlFYWhpSmFvMUdvRnREczZlVmc?oc=5",
    "published": "2026-12-14T12:22:26+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "ta",
@@ -247,7 +247,7 @@
    "source": "Maalai Malar",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ2lIT1c2ZjlLSkhYMTcyeldYU3RaWkhTNVV1ZXN0WDdiN29mUFBROHhSVDIzYkstX2NWc1lBLUF5aXkxZGMtWmxnUHdEYjdwSDJNSHFmUWdiYXNJeU1TblYzSVBSRWRxY0FfVGtxbjN0ak9wNDJlZl9iWGo3Z0pKRmt4ZzZDallpRXFuMWxJOV_SAZ4BQVVfeXFMT0tXY0JTOHRhMV8xLVBvM0I0SnNwaXZaQVBnYmhraU1RWjRhN2xlLTVUWUNWa3FKdl9ZTVRlcGJDaGpoS2pma2t3RDhlbkI1RDByYzVuckRVRFY4c1NQTnI2WWh1Tmw5UGU4bllBaFFuTjdBNFVuMDVPZ2tkRzdwMVpwaVFQa2NCd0xVVjZGOEh3WW1Ic1RDY3ZzS3JnNVE?oc=5",
    "published": "2026-12-14T12:21:44+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "ta",
@@ -256,7 +256,7 @@
    "source": "Cineulagam",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04T3FreXYtU2NndjNVSmZsdlhmRzk4TE9mZkhVYzEtcjNGbWRueHN3QXgtblhFQURlYzFUaV9TcVdMRG1wZExoRFVpakx4cXlDME1LalpJNlhTdnBsVUJyRXRLNXE1VEJiTzNLeEtvRTI2U21FQVJrVEFycw?oc=5",
    "published": "2026-12-14T12:21:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -283,7 +283,7 @@
    "source": "Firstpost",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR25zV2kyTFJjbkxwR1pMRV9wbVdaZ0todXhMYjNhS0xPYS1DZk0zbGs5Zkh2TkFFQ0tjZzhCY3p0eDJiVHFMSmFGTGRJUmNsaXBxYzhUeXAwaGd3X19mQlRreVNfQVVUejl0SkVmdFllRUVMaDNlYVBUSnhoc0dzNkVaN0ltMUFHY2loWFh0NmpKMWFCOUZ5QmM0SGVCWGwwVFUyYXpEZ0FxdlBiRVVrQ3V3UFlrNjJpVEFDZy1sQ19aZWZ6R191Y2V6U2xfbjdP0gHWAUFVX3lxTE9PdHdwdUg1cGg4ZlBWLXUzdVByazlpb3pfbXRVNUFIX0NFLWFuSGR6ekRaaFhfeVRkemVlYlh5WHBaN1FMa0diMzZWdFhtczhOVlVYVUJyM19DQWNCVFBqV2lrWUk4UDZ2NWlfWlJBaUJXR0s0eTVRdjhCQnBINHVZejVZYTBIR0hOMWI2SlBFbEp1SHlzR3h2MklQamlfeG80Q3hxM1lOdE1VNEEwM0JCdld3RzRqX3RGSk5lWlE1NGF2RDNkV3lfbmMtX3pfWmtBd1hNeUE?oc=5",
    "published": "2026-12-14T12:20:28+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "ml",
@@ -292,7 +292,7 @@
    "source": "Kerala TV",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RZ2lSWmd5Z2NEc1RVSmJHLTJhUmUyUl9yOTdYUGM2WmN4d3FodFBCaXNZcWJTNjR2MXY2ckRSMVdkM3Fib25SbFJDNXhPMXhNZmh6N2Y5T0x3TWpoSkVORHUybUNkUXlYWlE?oc=5",
    "published": "2026-12-14T12:19:07+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -301,7 +301,7 @@
    "source": "Newsnation",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbU1qQ19VWHlBY0tnc2RzUE9FQUkyZVRwS3d6MUhZbXF5OFlBMGd0VXc1ZTFzVFFLZWFWdGJGMURDeFM0cUwxSU1INFNxa1R5eWRLb00wOFVJX0NlSVI0anJoQXdySGRyWHJtQl80cnhYSFVMWVlzQ3NXZzMxRy1Xby1leHc5dEU4cXM0cENkLUpkYUlGaDJzNkJtNWpBNHowTkVEUjJNTXhWM0o2a3dOSWE5bXRMRHZSV0dmOUNTVmg3cGwtNHfSAcYBQVVfeXFMUG1NakNfVVh5QWNLZ3Nkc1BPRUFJMmVUcEt3ejFIWW1xeThZQTBndFV3NWUxc1RRS2VhVnRiRjFEQ3hTNHFMMUlNSDRTcWtUeXlkS29NMDhVSV9DZUlSNGpyaEF3ckhkclhybUJfNHJ4WEhVTFlZc0NzV2czMUctV28tZXh3OXRFOHFzNHBDZC1KZGFJRmgyczZCbTVqQTR6ME5FRFIyTU14VjNKNmt3TklhOW10TER2UldHZjlDU1ZoN3BsLTR3?oc=5",
    "published": "2026-12-14T12:18:26+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -310,7 +310,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbDRJOVU1Um5CWVVKbS1tMUEzeFkxWnRzcUlpd1ZTTEszZDBaT0FtWTdvNU5lMVNJbGk0b3JsZTlZbzUtMXhzUVRYWEdDam1DTG0taXJjUTg5RWdfLUhwS2Vnb0c0Nmo2QW16aUhPX0E0U3hRZEdQODA0OEtZNkx1aURpTWtZY0QzbmpkQTItU3RUdVpieDlhNkI5Nl_SAaQBQVVfeXFMT1p3OXVDdzVKRTU3UXVwd1pobUxISjctSUJUNVNnU0trbTNsYWQycFJPRVh1LXNnTGZCQUFsa0xPVGtQOHRpWmNBYkpuV3UyWldBWHMzZ2VmYzRNZzhJY3FNZUthUXlYVER3bjFKdmpGV2RoV1JoUlJpb25WMTNlVGtiNm15b3ZNNzNEYUt3WmMyX0tQaVpqV2k5enNUTUpOeTZRSzA?oc=5",
    "published": "2026-12-14T12:18:11+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "ml",
@@ -319,7 +319,7 @@
    "source": "Kerala TV",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc1BoRHE1U29PN0poSnhyQmNMa3lBWUlHYjZYNUYwYUcybXFKR2xsazlJT3JnMHBCaTR6YkpqZmxZeUxiaGdRWUNXeUJwWWF3RTByT1lfVURLb0tTU19yTkdueW1DZFIxVnB4MnRoZ3VXWld0U19ZeUc1MUNaT19kMnZ4dTE?oc=5",
    "published": "2026-12-14T12:17:53+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -328,7 +328,7 @@
    "source": "Onmanorama",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVHpZY1dkdVlfLVppaS16WWFValFocWVJUXVXanZvcEFzZkpzUTRZUFBtcUFVNk0zSmtqd3FJUGRTd25vZHNrNFBYbmgtZTZqWno0LUJOU0s3ZDNNMUxRdGszZVdpNHFPcTk2OGlLd3U3c1JTa3dLMUZjZGZwd3VBMS1JWFFRTkJpUkxfRzhCaFUtemo3VG45a2FrdWl6U2tZWmR3c3d1NktxOHlMTkJqcjJZVkZXUTZI?oc=5",
    "published": "2026-12-14T12:17:04+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -337,7 +337,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGZobUxYelBsakxRZldFODktOWxwdTZ5M0NZWUYwV0xOYVlxVTNUYU1fcktxb2JtZXJ5U0VyeEZuVXY2TnNiY0h0Z0ota3NHcE95SmNqUWZfME5yR09DQ1lHUkR3RF9pMTRqa1ROWlpPaTA0a1czSTV4Ul9CMTJta0RxZmRPcUFybjVTN0lUUW1fMEc0TTh5NW94S1FES0E1Q2ptOVVLZGRJTVhvQjB6NmtiVktSdDZnXzJJbjR4N3HSAccBQVVfeXFMTjFHUTNTd29uaVZtdHJVRmp4Tm9JRWJxdUZYT3FZLXMtYlVwWWRuMWh3MkNiR000Y0RnazRxOVQwLUFCLWJCaFBkeDJJMjBzM09FbGthdTBLaTlSYXRWVjZOaUFlbWFmdWdpcW9MdXg3cWk2VHNESnY3blVGX1pHY2hjcUtYeWNnemN1T0ZUa2VQeHNtQkFtUGs1TVhONnpsRkI2YlNlY245TlVEZ3ZKWHRnQmlyY2Z2VFNFQzFWVlNpOUtKN2NxUQ?oc=5",
    "published": "2026-12-14T12:16:48+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -346,7 +346,7 @@
    "source": "Kalinga TV",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UQi1ZSU9ERzRHNFRkSmN4bkJCdGs5YUJMU3NiaGM1Y01MbUd6LXViWEROZkkxblVtdHRyOHFTQlJMT3R2ZnpKd0FCSTVnWVZFOG1JRnc1MVZIQ0ZOMVYwVVBjYlZBQzRDaW9GMjdPMmZlUQ?oc=5",
    "published": "2026-12-14T12:13:45+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -355,7 +355,7 @@
    "source": "IndulgExpress",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWjZOdEVJWnBBNTZOTUpqU05FSm4zRnB4RzRzUUtIQUVjenpGd1BlckFiWDN0TUVpRFJpRlQ1dmtqcDFmQUExdFJNTmZsU01QbjJ2NFFycjkxcklvRkpFenEzWXlkV2ZUVlFSQjRVa2F4bUNscmVjOE82T0VTcll2alo1QnBnSmxMMERnb3p1cmZXVi0yUWlqSVZKZGlxTnJyUzRLY3ZoQjB6TmdZVFIzQnlGV3VPb2U2T1hXaVktNk9vVXNVUlZ5MW1CazJmdExTSHh3MW9MVDM3OVlPTU93Q2pjZkdHRl9sQmRZNnZBRUtmUdIB_wFBVV95cUxOU2JpaWd0UDRGY1J6dU4xd1hVa3VBcFk0UFFSZUExVThYUFQwZlBBM3RlMXJEYlpOeEJnNU80S1dXT251cUM4cjlGZnRCWC1FTlpFUXRBU3k5eGtZanZ2cUdxa19yLVpua3h0cVAyQ2xpUFQ1SDFZTDVpZGtKX1ZYSlppN2hpZmQwVm5RVUZSOGpQNmFvQ1VmTTJJaGg4WnZyUlZ2aUNZa2NYc3Yxdmsta3VWQ2FmcjRhZVJ4bzgtbkZhcDVjNzd2SVRybjJEdE9MRnhaRzI5V3RxWlFrc0phWHp4MXRaT0U5eEtJX0RQdnF5YURZS3dyR2IyNTEzSzQ?oc=5",
    "published": "2026-12-14T12:12:04+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -364,7 +364,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWExjU0Z1ZXRqM3Q0bjdQOVNGS2FXNE9rVlg2ZXFHQ2p1SEtaLWJQY0JTc2QxcWRnM3JZM2FxaHpnRDFnS244czlGR1hQalNBU1NJZGVwWGFjVGRDTlZyQlNjUVc5Nzd6emJrenNfOG9zRTFxZkItRHFCNXM1X3ItbmoybnQ1akpOWWtsMGsxYWNqOG82dkFqbEg0VzctUjBXYkd4Q2xkZjVVazUtNkU4X2liT0IxNEt5cnB5YkZn0gHEAUFVX3lxTE1zWEpGdW5OaExWLWhQaHMzVUtRUG1Kb0Y0WGRsLWU1emFJSEtteXltTDBpU2hfcU11UnJUMTJfc0lTMndCOWlaWUo0X2dmLVR1VVRNdmw1QmMxbE9LdGlMUkhmalNZWTJKUTIyaUlfQ05aVW1FVjJEZ1BpZDVZSVFrVmZPMGItR3A5SGV5YUExVHdwSUJlQi0yZ1NYWEJDMGdndTNVZERyVC1vU19kb2dSTk11ZXBPcVV6MzFyUUJiUW5uaTE?oc=5",
    "published": "2026-12-14T12:11:59+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -373,7 +373,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPemhrSUpDb1lwRFpJX09GeHVjczVPd25zbFVvc2k3eVcwbFNLbU9ZXzd3Y3AwMDUtSWFJWTItNjc5QUFlM1pUZEl0SXJIVWNFYUpUTVljdGJVb3lYQm42LUVfZlRqdHFnclZuSlFaMWNqcXk3c0Q5bGJSRnNLZ2pLWjItc3RiUU1iS1ljSkdzUFRURGhzQzRLX2VNWkhjUjNsZnZQOXVLdVNZa1B2bFhVUjB2dVFNTVBEWmo2OC1wMjNVWEdtaWU2MUdrZWR2d3pBdm0waHhaSlk3dThvNmFtdGxobVVPSkM0SDcyNtIB8wFBVV95cUxQbVBJRmpwUVp0bWRjdXNkTVExQlBHQy0wclk2VWZJb3hMMGxYOWhISFh4VHB4OVB3dDJDR0lBWE5xRHJndVFFcEV5ZFFKZS0wLU42ejUxNDZnZzhwZ3k1UngtUGdkbjZQSFU5NmJoMVF6OGR4Y0xTZFBOVS03RW1iOE11UDZmQVluM0VXd2U5UDhGelhGSUFKcEtGWVpPeGtGaVI2Wk5FUjMxaFJkcVNVZm5LMHRVa0oxWXJGT29pMzNqbUVFRVVTWEpZRFVQSWtJZjd0WjlqZFdmeUJkS0V0cm1VbEo2Z01mbU9VWGd1X2dYdVE?oc=5",
    "published": "2026-12-14T12:11:58+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -382,7 +382,7 @@
    "source": "Koimoi",
    "link": "https://www.koimoi.com/box-office/daily-breakdown/ramayana-day-wise-box-office-collection/",
    "published": "2026-12-14T12:10:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -400,7 +400,7 @@
    "source": "Filmibeat",
    "link": "https://www.filmibeat.com/malayalam/news/2026/mayan-box-office-collection-day-11-jayasurya-film-crosses-60-crore-worldwide-india-net-nears-30-cr-541167.html",
    "published": "2026-12-14T12:09:08+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -409,7 +409,7 @@
    "source": "Filmibeat",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNR3FnbnlqcENHWFkwTUo2OXlSYXdtcUNDYVZyZW5BQVpIZ1U0Uy1OUVhVdTRPLXFqT3lNaW95cGxpdVBCZEtFNWhEUkNhWFdQb1AteS1VNzNoSnREeGhhUUlIRWY3NDdvdFJjRFFlZ3g4RHNfRzJpeHh4dEMyTGZzVE1SQUNYVlZHTV9LdUVhWk0tbUtGN2xSanIzSVEweXFrZjFBTWQ4Sk1yWUtpU1dFZWNZVGhhOTNvZkhBajh1RDkzd2J1U1dTUTRFQlNSazlzSlMtbEo2REpmNFozeDl1NzB2bUloM1RyT29mQQ?oc=5",
    "published": "2026-12-14T12:09:08+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -418,7 +418,7 @@
    "source": "Koimoi",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV0JvU3dZVHRXTExJM2RTZzdDeTlZMlhWTU9pb1c4WHlORGhyX3I0SlE2azFLU1hZU0RKVmI5bFFtQmViTUxfaWFxOGE5d3doaUxPRlprY0V0ek5kbThUUVgyU0dxdFowNXE3MEYzS0JMOUZ5eHU3ODE5cy0ta1NMY3RHajNFVUZQNF9Bc3NmZkJlanc3MENtMm84VmxLcHIyZVFIY1FCT1dUM1lJbjdaVTAyOWFFRm4yeGQ1dDhJZzItYVdMLXNlRw?oc=5",
    "published": "2026-12-14T12:08:57+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -427,7 +427,7 @@
    "source": "Koimoi",
    "link": "https://www.koimoi.com/box-office/eetha-box-office-collection-day-10-becomes-shraddha-kapoors-9th-highest-grossing-film-in-india-with-a-powerful-2nd-weekend/",
    "published": "2026-12-14T12:07:35+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -436,7 +436,7 @@
    "source": "Patrika News",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVFB4eWJpRkxpMmZuLUJvalFBY2NseFZNaHhXMmw0aTZOUFU1eXZac3N2RGZuaERKU0tsVG9xQ0pPdW5hWWtsWXUxMFpYQWhYWi1kN0wwQnQ4Wi0yLU5RaVA4NmNLcjVwRlVTWXNULTBfZWY1ZWIyZjJCbC1rQXhEUEtxUTI5ZTJHQ2JwUWlqbi1xV3dhN21SZHppT1pUR0ptN3ktQ1R5clpBekRqbjdGVVZ0RkFKemZjTHZET1VFRHJ5QjA4SGNidXpTLVhIa0Jyc3dxN9IB2gFBVV95cUxPWGhWd1VFTk03YXd0NUEySWhLVGhreXVna2VrdU5UU1FaUmtwZUtLZVhzT2F2Ql84bmFQRkEtSkt3UGp2ak5LeGl4YUtNTTh6S3hxa1k4bGhNWVlQYkEwRnhEVUNaVGNfOG5ZS1RQc09rdDFHOVpvUmxncWNLN3E0Z2JlNlhkZXZVQkRKUG9JbUdEajhNcDJrSm5OWno1cm9VazE1anBLV2hhSmttS2JRMS1SbUwxRjBnQTl2SS1VR050WkIzbW1WemV2Q2VDVE5LblhpVDV5cGRKUQ?oc=5",
    "published": "2026-12-14T12:05:50+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -445,7 +445,7 @@
    "source": "Koimoi",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMzBjTjh0NFQ4WVF0YmNxWmNIT1Y1cVdkRzdnRXZoaWpmeGMtTTZNWUo3cWhGZFpqNEhfcXRhdkgzYnlqNzJnV1JKSktZdDlaTDNiN3c2MzdpRWtFZzVCak1GZU1pWTRMbnhfN2VkeVFhSVZmT0w0SjV1WWhIRkNvYmIyTlhHUXQtaXhfZlg2bkQyM21Ec21MSkgzbmdOc1hDeGkwZGVpeXhlZzg5SmlEV3pscHpoOENKVWJSem1nQ0N3Zw?oc=5",
    "published": "2026-12-14T12:05:28+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -454,7 +454,7 @@
    "source": "ComingSoon.net",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONmFtbnpqRnVUVzh6Vzc1X2F0X3dYNEpNSWt6V01wZUNRQVZrNGpoSzlWYWtHMDdqbjZRTUo3WXlsZEFLN1pUQmY1YW4tQjlqUXc0bUJCbzE3eHFvQkNKYmdGcU1hbS1tR3J2Szh2RnRHUGFURlJYeVFSb3Q3Nk4tMGszNnBwRW4xNk8ya2tGZF90NURPYnFHd0JET25UeXfSAaQBQVVfeXFMT0ZrdENFNnRQaXV4akpPUTV1SWlOd1JuaEhYbnY2UGpWdXhkZkh4R2N6UGpCRkk3cDI5aElYb1JjTVFTZzU0U3dVUTR4SWVOMHppYVowV2ZoSV9Cd3NVbEtpLVlib2VSOExoTDM3Qkc5OUwtWkhUZTJyQWZmZkE1QTBQTEdIZmZpVWtlMW5OQUlBeURPRFhtdUtxWUpjWVA3NlU1a0s?oc=5",
    "published": "2026-12-14T12:05:25+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -463,7 +463,7 @@
    "source": "EkSukoon",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOY2R1UW5kdXg0NFFUekMxSDJvdHBTMVA2M0J4YndTODd1Tjk0VnNCc05UVkJZVV94TFpNSVdyTTJHUFY5a3BwcktVUGpGc01idFRWNkpGSXczM3lWd2QyREpkZw?oc=5",
    "published": "2026-12-14T12:03:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "bn",
@@ -472,7 +472,7 @@
    "source": "Sangbad Pratidin",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWjJpQTV6SS1FZ3hHSldIa1JvSS1FZG1WVkJzanBLN1J5R0p4aWwtcHJlcWVibDJXLTVYb0dyU0RBdGxkMG9zT0l6aFo4bTNXU0QtVUlfMUdUN1h5dGs3Q0hYSGE5dkRETHdDMzlONTlRQktKMkdXOGRqSVhXRWVhYkRGbXNkemdOcG5zdDhiak5UbFdMaF81all5bjRQR0RWMGhDclJmUWtuenFxY2xSSUoySzk0cmxNUVJtNWFhd2JoNC1PTEtMVExn0gHSAUFVX3lxTFAwWlQ5R3FTWnhRUDhZMU1memV6RV95RloyM2xpZEFiYVBoYldrWFBfaVR5a0UyU19KMUo2aVpSdEx0NHdQTk03Y04xNjFrcS1CMlkweVFCNnppcmswZThwR2JBWFRaMnRWRjhIV1BqakdqdHJQd2JJZ19ydDdvY011N2d0MWpwRDFWbFAwcHNPR0duSDcydzBaMWxudmRXS1Z4ZkdPR29mcEZJM2c3RFJRNVNHNjFKckt2NnhMdURGaHVFZEJ6ajl1YUg4b01lcm40UQ?oc=5",
    "published": "2026-12-14T12:02:32+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -481,7 +481,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOGlQZ0N6bi00eTgzTl9LNU16WmotV09xeHZyXzNYSmw4R0U2Q0M0aXM5NnRXb3VoVzRKSU1mUWpSeWpfVXNmbS1ubFRSY3VZbVVlMVUyaC1yLXF0YzY3Rkx1T0JhRFE5WlRObjM5cXdiQWZYamp5VlBCT0hTci1Va1kyU2Z3VFFsWXJnN0dkQzNraVlUd0wtQ25BaUx5bVFBaEZkbVAwLXZYSWpNMHFSUklXa3ZMbi1BUnVZbjRPV21yd9IBygFBVV95cUxOWkc1SHhlU0ZZVVdvNUhmcVNfdVkyUTdGMzJSUjlmZ01qaTV1N3h4LVJYcEFHdGJMNTJabG9WYTZZOUtmdWtKTFpEQXliTUNld1liVElwX0pfeVNyR2FZdlNhZ0c2VURfWUtwWWk5MmgtRnRWZkxqdDk0b3dlWF9MMWJ2U2pZTG12M1dhVnNuUGYtd1Y1bFhSQjFIWmhqX1NUMW9WelBGN2pXRDFYcFdleVFtTXlGamhrVWpablVjMjNIRU01OFJVYkd3?oc=5",
    "published": "2026-12-14T12:02:03+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -490,7 +490,7 @@
    "source": "Kerala TV",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fS2JCcWRMMk1TdnFHYXFsVXRJY3Fwc3M2dkE0czVvbkVGaW5kTHV5VC1aaFZhU01lQWxRLWVjbXVjY3hjTlhFVDVKd1hBUHVILURHMXEwbVVVUzBlYXRvZ2k5TDJGVjlmTDlyWEYwVdIBdEFVX3lxTE03T2ZETm1rVEFleUVVRGNNaHNHX0otY3VabTdROTR5cjlkUXhxZDJxUXlvZE5TUmpIZVB2cjZyT2NEZnVIaHdma1h2ZkU2SDBpdmdqWHpHM1Y5Z1J3NWplOGRLWFlFTGM0c3BSMGVFLTRSaXVq?oc=5",
    "published": "2026-12-14T12:01:14+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -499,7 +499,7 @@
    "source": "NewsBytes",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR3JLYy1aYUhhMkl6dm05bHhLc2RkYjJWWUlJMUs4UVc2ZGxVR0lDb1FIX0VBNHVHYWNRMjhMUlZfSmFZR1FfblRqZG5QaE1TcmpoNWYxdkZHQjl5RjdoT0pSMzNVcFVfUWJPQ3dndXdiSWk1OGljVEdvUzNXRnhxWWswOFk1N2UxOFAzeGZlZ3RWdTJvd0ZIZExzbm9ra2drUm12d3pCUQ?oc=5",
    "published": "2026-12-14T12:01:08+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -508,7 +508,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNFZxOW9hdDJDaW1veEtRNXZmMlJDNjVkN01MQWZLTWRTTU0tM1dRTEtIMmRpSkhUc2RXclE0ZHUzVW00bnloakUzMjhrOTRSMmV4MDQ0blE0dFFCZHJqeTlkOW5FQXk5M2Z0ZWhLQmcxdEJIOFZuUXB6SU5xS0o2V1NaQjRvLTY4RENBRHpVRVZteENzblUwNnR5Y1drWDBsXzluUTZFUDg3YVBqZDU3Tkl0aWNBdjJPRmJKbjl1aEJhWkdHeFZyYWI5d2o1SUViMXRRNkNwaHF3WVp6N0NBbjg4c0hmNU8wSlJDTF9DWTB4TFRSUHZiUVpBejk1Y1YybVpGTXJDUVEySS1ZUEg4Qk9MUzRScy1xdE1fcW9fcWIzTnVxWXJVRVA1RF9nWkVfZVVZdGdZcE8taEJ5R1Y5ZkZn0gHCAkFVX3lxTE80VnE5b2F0MkNpbW94S1E1dmYyUkM2NWQ3TUxBZktNZFNNTS0zV1FMS0gyZGlKSFRzZFdyUTRkdTNVbTRueWhqRTMyOGs5NFIyZXgwNDRuUTR0UUJkcmp5OWQ5bkVBeTkzZnRlaEtCZzF0Qkg4Vm5RcHpJTnFLSjZXU1pCNG8tNjhEQ0FEelVFVm14Q3NuVTA2dHljV2tYMGxfOW5RNkVQODdhUGpkNTdOSXRpY0F2Mk9GYkpuOXVoQmFaR0d4VnJhYjl3ajVJRWIxdFE2Q3BocXdZWno3Q0FuODhzSGY1TzBKUkNMX0NZMHhMVFJQdmJRWkF6OTVjVjJtWkZNckNRUTJJLVlQSDhCT0xTNFJzLXF0TV9xb19xYjNOdXFZclVFUDVEX2daRV9lVVl0Z1lwTy1oQnlHVjlmRmc?oc=5",
    "published": "2026-12-14T12:00:38+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -535,7 +535,7 @@
    "source": "Onmanorama",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRTFXZmxmZUMtemduNjhUYUFtemRtU1liUUNZel91eXpBaVRCVy1YOFY4cnh0R3JDbEJoV1ZSV3dZUTNtaGJvX2dBS3J6TURiR3JHM2ZkdGR5N3NMM0gyd1E3U3lXRy1mak9UMXAxMm01NFRRTzZjWTRYTTJ5dzA5WmZrNjFOLThJTnhfV3l2QmFocjhBRlBwU0lKeFJJNUhFQl9PU3BBRVplUjhJYVYxd0x3?oc=5",
    "published": "2026-12-14T11:57:17+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -544,7 +544,7 @@
    "source": "Bollywood Hungama",
    "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPZURRdlZiU0s1YmNfUEpPMkpUdm5WSXJGTFRfNTdTdTRKelV5djJrWnAyTldxU25WMWFGSUFndmZPYWJxWDVFaVY2S3ppQUhVenc0MWNIbWhLcHB4RGZySUtua044b1lRb21rLVdtQ1duUDMwdjY0VTdaQkFsb1d5WlUxTTBWYlNMdlhRVnIwTGw3NE9fNEwzcXpEY0JpRGpHeU9lbnZWcEszb0FWV2htTTdQSm1HbHpEbWFDb1kyMk5EYnR0cmNSM1ozZjhwYk9EU0ZKcFNpOE9aTE1YUDRGU3dtT1JqUEJrd2lLeGIwWFNvcV9JR21uNkU2c2ZQLXVWSERFZkpvOEJfREpubzQtUGQtSVRGbHROZXZRajFVbkVidURDTGwzVlpPbFgyb1pwLWZUaFNfN2Z6ZU8xZ1BjSldCeDNuWUkya0FUVTJ0SXBOWExXRlFnVNIB3gJBVV95cUxQMFRuTkE5OHN0cHo3UjFFbGlQdWR2djBHQWxaWHVsOUQ4QnFYUVFaVnRCSE1RcWViLVRGYURoUmJYM3lFU3ctUUVaY1BLZ2tGTmhXMTcxMTdkYkZadzJET3lfSGlnc3hJc1ZWeER6d1ZueDYxNGlTc0dHX3VkNkNnc2VmTmNvWkN0dWFCUkNmZExoMlphQmlXRFpQTnpWR2RfNEJ5dFBua3lxazdaRF8yNUVFRjNFeVl2NUNmNEdKOFdYZE81WEliTENDWlhsZTN0UFRCT1k1d3RIMXZ2ZEl6ZWI0c1N3by10WW43M1Itbm93LVBrSkRNa3pZc2FoT3A1TklHQ1Zyb2MwQlluUThVblVscndONjJOWEVJTDJMdTRldHQ2T1U5b0JLa0xCQXl1Q2JzNzRhck5TNmlyY0FreEFHOXhKcWFlZjBoblUtQVBObW5jTFNwTDdsSlpBQQ?oc=5",
    "published": "2026-12-14T11:56:03+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -553,7 +553,7 @@
    "source": "Onmanorama",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUEV0a3dUY0F4WDJHRkVqZXQ1azJ4WHJZSnplZFJtMWdZY2dPVXJsenVtNVhmLUp0Y1ZEYnV0TWdwQTJsMzUwbU12QnFmVnNMbHFfNlMwUFBHbWZURGgyRUJIZWNseVFtTDZoT2JhVjZBVkx2dWx1VEJWNHVBRWFIQkJTUXJlb1pYVTdZRVpxcXVUdmMyX2NsR3lJNGoxbC1SdVRPOVo1am5fUnZRU002RDVjNDEyMm1DdFVTVnB3TTI1Q0JnbTRZejM4ajZCSzBQNHBTQ19hX3hfWTlwZ2hMc0RFQjNtZGpOQ2x5c0Q1YzNaNXpsc0tYZlVpYVByUy0tb1Bleg?oc=5",
    "published": "2026-12-14T11:53:12+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -562,7 +562,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVllicnRGLW1IdHlxOGx0WTZKQmVNVnVPUU5NX3ZOWTdWekU5UTVETEtXeFdPa1NEZW9VQVlfNnVNUmtMTWNMMm1ITmJDbERvV2JacTNzTUJ3RFFPMEotZjcxaFpiUloyN3h6TGcxUHRXMkIzM01wQUZidnRBcmxPOC1MNnUxZTVpNkpEenVTTjZ4bGpJTlF6UWZLV3JHLWVlUGNhSVgzRGNyNlRnZE5iZTRVdzExRGNSOUUzYkpuazc3ZGlObjZwbFc4UzPSAdMBQVVfeXFMT0lnOTJrcXBtU2hyZEIyLXFMYjN4NXpVUXlfbjNQVDRpQ3V4Zi1PYXVNaS1BZndzZ1ozamE1ZGpRNW1QZTREaG1UblM2dFRsbW5IQ21ZdUVmT0Ffb0ZnZUdVdFR4bHpiMDl2amQ0a0Z6b1k2ZjRBVlhMZ0J2b2ZBWk9aaVNMYUVNSEF1eV8zdjBleGVKelc5aF9td3FUT0Z2QmI4Y0pIUkktSlFtdXpOWGN3eEhaQTByOEZTdlExUzdyclRkUmZ3SFRjeFB4VGtYNVVoRQ?oc=5",
    "published": "2026-12-14T11:52:43+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -571,7 +571,7 @@
    "source": "Outlook India",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUWRZUldDQzdlMWFHQkJFM0UybGtRNXR5UFJSNUVfTXhmUjNrbXhJRy0yeGpnSEl0NzV0RElwQWhaaWR0QXR1QjNlNzNLT01XOXVGTTNaRVJNLWE1QnJSWjBGWEJnYW03X2U5NWZObDVHTERLbGpMMTZwdGJnNnhSREZ1ekctWTl4aHJRZ2NTVTZsOFZ4SlRUelBLQ2ljWWtkMGE3WmlrR19OY3pwSWhkaGdhVWVGbTFWbVNheldpLXhNWWhJWGfSAdMBQVVfeXFMTTZzU1ZYMV94M2ZoUS1vd014NG1MR2NndlZJR2RXSUhQRlpuT3FPZlZGMF9lQ2NvdTF3WkR5LW1CR0pxU053ZkZ6S1F1dUR3a0dvLVE0eF9rVzlqTHVINUdnd05JcjN4RGZxeTFUaE5PTDlGQTVYUEFkVWdacGRGMUMzdEFCVVpkVnRrNFlIZmlQZjFqT1NhaUg0ZTliQW16MEJYRThmLUoxUUFBQnJhZURzdlhjVXBibzBiVGpFVG80dkVkV3FlVjJLM2tlSUNFcFdtSQ?oc=5",
    "published": "2026-12-14T11:52:38+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -580,7 +580,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOMW5jTTJVUERwV0J3elRMOGxWc0ZtVk1XcWJveUlHVUpaYWJHVzhBOHA0RmR0YnhvcEVtU1VlTjJpaE9ZYnBKRXhVMC1uWDJ1QURHenhxd2ktN2REUk5rdk5nZ2pCcU5xV0xSNHhyZlhPc012cjdHaVRBTDIxVkNoQ0FEM1M3cERFUk9GUlQ3b3FhTVg2di1iX1NwUGFSblBkS09ndmdua1FCZmFfQk1HZnpRM1JkbFdIdHB5ajNXMi1sUThkQ0laVXpiOFJyNlhaTGZOWjVFUzFMN0s3aWR1Z0RXU0RiT1pra09nQ2d1OVFLdmNyV0tzdV9CblZucXF5UE9BaENxQ2dMNFltVG96X3FhMEJBcVZsS0w5WFJkT2VLVzdyYkY3bjNTSDRsWFNjMTA1NVVZX1JITzRLUEpsU1lxeEVCTHl4cjk5ZVpSZWt5OGJLX3cyVDkwLXJfODlmOFhjOGFPUTlkaEJVWFZBTjRn0gHyAkFVX3lxTE4xbmNNMlVQRHBXQnd6VEw4bFZzRm1WTVdxYm95SUdVSlphYkdXOEE4cDRGZHRieG9wRW1TVWVOMmloT1licEpFeFUwLW5YMnVBREd6eHF3aS03ZERSTmt2TmdnakJxTnFXTFI0eHJmWE9zTXZyN0dpVEFMMjFWQ2hDQUQzUzdwREVST0ZSVDdvcWFNWDZ2LWJfU3BQYVJuUGRLT2d2Z25rUUJmYV9CTUdmelEzUmRsV0h0cHlqM1cyLWxROGRDSVpVemI4UnI2WFpMZk5aNUVTMUw3SzdpZHVnRFdTRGJPWmtrT2dDZ3U5UUt2Y3JXS3N1X0JuVm5xcXlQT0FoQ3FDZ0w0WW1Ub3pfcWEwQkFxVmxLTDlYUmRPZUtXN3JiRjduM1NINGxYU2MxMDU1VVlfUkhPNEtQSmxTWXF4RUJMeXhyOTllWlJla3k4YktfdzJUOTAtcl84OWY4WGM4YU9ROWRoQlVYVkFONGc?oc=5",
    "published": "2026-12-14T11:52:19+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -589,7 +589,7 @@
    "source": "Sakshi Post",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZzlVd1FGN3VwUzdLSGhoVFktMWJ4bVFhSzBaSFl6UGZUTG9WMENZV1JqWGpOSTN1MGtPX1o0ZmpOM1lFdTBJbnBoTWNmcmhuelhYZW40bTNVM2l4TFRDMXUyc203bHJFTFhDUDE2ZTl6UmhQVm1LQWJkeWdMSkVZTERvaGxlOVYyOFBjM0JnTG1sOHhNMGsxZ1Z4Q181NVdzTGIxNFVZdktvX3hDNFd1MFI2VE5SUWVO?oc=5",
    "published": "2026-12-14T11:50:49+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -598,7 +598,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUjR0VmhBb3NwcnczdHBvV1lSTkIzaVVCRzFfVVJOYUg2X09EeWVCU3IwNFNtR19XRlFwT1g4dlR0WXJsd21ab3Zub3ZFMEpyU0l0R21EZWJZZDBTT2JsZkVTcHpCSlI5N2Z2S2l1UU5JVjZjQlRid1lLTF8tWWVyZGRQRlcyYWl5YzIwYTdKdVJOQnZNRHVDVzFZaC12SHUwZzlGZHNyRUxJbFN4VVk3dXFla0dGSEp1LUNLSEg4NEZpN2xUcEVB?oc=5",
    "published": "2026-12-14T11:50:35+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -607,7 +607,7 @@
    "source": "CineJosh",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWE1QVGJYLWs3WEZaNUU5SWlhdXdybS1ZQzdUd2diQ2RiN0Z5YmlEZllUZi1RX0M2ak1sVE51VV9Tc2NFdWJlTGV4Q1ZmeVp6QnRLWDBZZlRmM1NxWVEwZm1jRjJBRWVvWkI2SU5HVjRiTzZXWWRueWF2WGQ3ajFhNGVTTQ?oc=5",
    "published": "2026-12-14T11:49:01+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "te",
@@ -616,7 +616,7 @@
    "source": "V6 Velugu",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa1NnSGhUYWNKWWFteEdfSm8tTDRfVWFIR0ZVQjhnS0ZVY2FzeFZqN3VXTmF5dW91R0JwNHZtTFlNZDJGbjUybzFiSG9SejgtV2hUN3hlaW5zWGVqR2FpODYwT1NQc2l1eE9uOUgySGE5dG1yQW5TTFhHNjZPY0RRU3FuYkRjWHQ0NFpjZU8tTllKSlFQcUljdi1PQ2l2V0RweThTMA?oc=5",
    "published": "2026-12-14T11:48:58+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -625,7 +625,7 @@
    "source": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ndlFlUmhCby1YUXpUYnpEQmhOcGN2MHJNcDJzRThrN3RJVlBiVXBPX3ZkYUgzZHBtMGF2MjFtLXFwczlBVDVzOGlRU3BKT2RIaDRlaVpuODFLQTdZYTRiUXRTaw?oc=5",
    "published": "2026-12-14T11:47:36+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "te",
@@ -634,7 +634,7 @@
    "source": "Filmibeat Telugu",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWFpkeXo3QVdtQVdmU2otNmVqeDFTY0dDdEFaQzBaaUlfOFV1bHNLbXgxYmNLYTllT2dXMTA3SWcwcm9nTkFYcUhjQUlUaGxPVGJacW42NXhQRURvdHV1SnVGYnRiWGhFN3RfX1RHX20zeWVKWThvMm1QWW9MWHNiZWg2OHlDUzhmZ3dVRmV3dC1OdG9RUnVSVmJUcC1uTk42VU55WDV0VTdNaWZjcWhGWHY3c3U3Qk02cTJxU0txR25uSGtlOW5EWDBOQlNSMkhlRFdjQ2ZBdjhRUWg2SUo4SlhMS20?oc=5",
    "published": "2026-12-14T11:47:06+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -652,7 +652,7 @@
    "source": "IWMBuzz",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOM2pyZ1kzM21zQ0p1LXkwR21aMDBaNXFGcFVUTHBHSmxzYTdGYmZmVXFCQVBPTVFMdFI0cVRJem5Sck5CeHJkVG1TOHlWS1ltZkUzc2JlNVpjSXpSSmx5YlVpZU5teFJveC03cmp3S0RLWkNXUnI0OUJaemlaSnJSMGZHQ1VKeTBJMjI4dmp1OFBFNWhRdllXWWpURXBNQ1ppMHVBaEU0bElPd1lDT0s2N0NScnJjOW5qQkdBeVc2MWFsOXVIUzlRdy1KYU9Fb3VJOGtXZDV1b21pNHFHQ184S1dxLVduLXNOdlE?oc=5",
    "published": "2026-12-14T11:44:59+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -661,7 +661,7 @@
    "source": "MovieTalkies",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSnlMbkN0UDgwTktuNjd5cWY2NjdvQXRWcFRHSVV1N212SGRoc0ZJWF9aVzJZT1Y3M1gxZ1VGNUdSbmoxNUtTRVRFQXlyS3RoRXUweWp2RFA4Q1F1ZG1QQnd0Nm9QOE45LUVfWkZxUTFkdWhQSGhqVHZtb2xvRVhFY1ptcFpqNGFfcGNV0gGLAUFVX3lxTE9KeUxuQ3RQODBOS242N3lxZjY2N29BdFZwVEdJVXU3bXZIZGhzRklYX1pXMllPVjczWDFnVUY1R1JuajE1S1NFVEVBeXJLdGhFdTB5anZEUDhDUXVkbVBCd3Q2b1A4TjktRV9aRnFRMWR1aFBIaGpUdm1vbG9FWEVjWm1wWmo0YV9wY1U?oc=5",
    "published": "2026-12-14T11:44:45+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -670,7 +670,7 @@
    "source": "India Today",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdlQ2QVdXMU0yS1BobmJqUjZHMEkwUnpxSDJsdVdPUG43ZjE2ckJSM0pDVEQtTVdOQVFrUlVfTnZlQ3ZDRHUwd0txUW9XZ0d1NzBlR2V1SllITy01N0MybDVmRER6Wl81WXhWTThUZno3ZHRNNnplZDBJWF9RM1R5ZzMzQlNSSGtuTXJtUHBQQlRrbDlHcmlTbkl6NWktRVR5WFBpbTJfdFpiZy0taGo5bWwtczZfaGprTGN6bUFnU2VDLVI4aGJTOTJKbHZuNTJnTTQyd1FaQXZiNi1WU2F4dTZGeFY4WjJJOVNfZHhlY3FCeFdjbWJEenZn0gH6AUFVX3lxTFB2VDZBV1cxTTJLUGhuYmpSNkcwSTBSenFIMmx1V09QbjdmMTZyQlIzSkNURC1NV05BUWtSVV9OdmVDdkNEdTB3S3FRb1dnR3U3MGVHZXVKWUhPLTU3QzJsNWZERHpaXzVZeFZNOFRmejdkdE02emVkMElYX1EzVHlnMzNCU1JIa25Ncm1QcFBCVGtsOUdyaVNuSXo1aS1FVHlYUGltMl90WmJnLS1oajltbC1zNl9oamtMY3ptQWdTZUMtUjhoYlM5Mkpsdm41MmdNNDJ3UVpBdmI2LVZTYXh1NkZ4VjhaMkk5U19keGVjcUJ4V2NtYkR6dmc?oc=5",
    "published": "2026-12-14T11:42:52+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -679,7 +679,7 @@
    "source": "Sakshi Post",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQmJpSVRKLWV3RVJNUWh2aHFTNHlXNHJEdlpRcVNIejRRNEhPRGlvQUdlX1pIWG1UalhHVFZ3ekY1aDF6djJkckdfckRjY2dmTzQ2akpYM2owOUgweEUxZmpJb01xNjFWeDVMdFlMM0dvTTRoLW9fSjRxWkhWZkhOQVQ4RmhaN2oyR3N6Q1NBVnJYdXdmQkhJNWZyZEJjeXg3?oc=5",
    "published": "2026-12-14T11:42:29+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -688,7 +688,7 @@
    "source": "Firstpost",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOGwzX2ZxVHNFd0QxYlJuaG9LWW9hT0dWcnpMMkcyWFh0WlZ1VE9WbWdTUDRkVnlxRjhjYTRFb0ZmcVl4N28zVjVSUlVuaHgyLTRYTnZSZUtMdkhZSnRxVkdFVGc3aE9SNlFRV2pYNE9zUVhKUWF4ZFFfdUFlZnRYaGlQSXl5M03SAYwBQVVfeXFMTW9teC1kTjNOZUtNU3FhcE5YMHRxY3hqRHgtRzlBNnJKai1PT1NqSTVFWUROYnFRM3JJMjZjcGIwQ01COVpRZmF6MjZ1S2xlT2dFVjJrWFl5RTBCSXE3WTBoV0VrS1l0X2pJZGJTY0thajNWOXJWQXR3b1h4NVRRZmJVQ2NQLTRFZDNjRlI?oc=5",
    "published": "2026-12-14T11:42:11+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -697,7 +697,7 @@
    "source": "ABP Live English",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQS1ZxT2JIOTdoUTZrWnRtM2hQZmxoenNnNl8xbnkzXzNoUU82dlkxNm1CbkVMV1N1MVp3VXJTdUI4TGlKemNWbjBPM2hILW1tMWY2N1dVcVhuZlY0M1hDelgyTF82cS1LMElFWmlkUXh3SE1HSElLdDU3ekx3TUc3T01oZHRYTFVZdTN0Y25sVl84SDFfMTg1ZE8wNmRJeDhOUHdoa2NUZ3hQU3Jtd2x6Z24zbmF2N0pOQUgzVjF2ZW5Tb2Y5ckJKOGYzZ0NnRXVtV3RydmdDY3kxZ9IB3wFBVV95cUxPR2w4dkc5T3hSMEpLcWdjZVNGakpWa2RkaHBHaF95ajc2R1hYYXNUcjhXeEZSLUVia3FQdlZJVmJlSGdiYklmUlJCbW5kanNZSF9JODVRdHFrcjJ1T2Y1eXBMZ1VVTzlRYnpBVEtxWUJ2d09jUG53RVlSUXJsdG8yT2RyYlY2SXVnbGtPeGM0QVdmTjVudVNpN3VEb3NwRXcyX2hwUENxZmRSR1lXTkdlaTFjSzZUV19fenNvWnpOLUdUWWFna1ZZbDQyZ2N5Z2tGMTJxVk82NmJCRzJBQXhF?oc=5",
    "published": "2026-12-14T11:40:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -706,7 +706,7 @@
    "source": "MovieTalkies",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbUpmazJ2cnlSVHdiOGJUelFDUm14SHdLNndYckZaRHIya0gzWTE2cXgwT0lPZGZBUE9mTk0zYllVRXdqMnRKTmc3MVpMbVhyZjBjakJlTDNMWWw1QkYyZUFncDRMRWd4N0dOOEM0OWU3cS1HOTl6SjVUZlB5bnRlaUpmeDdUblRMOThaYVhnNNIBjwFBVV95cUxNbUpmazJ2cnlSVHdiOGJUelFDUm14SHdLNndYckZaRHIya0gzWTE2cXgwT0lPZGZBUE9mTk0zYllVRXdqMnRKTmc3MVpMbVhyZjBjakJlTDNMWWw1QkYyZUFncDRMRWd4N0dOOEM0OWU3cS1HOTl6SjVUZlB5bnRlaUpmeDdUblRMOThaYVhnNA?oc=5",
    "published": "2026-12-14T11:38:23+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -715,7 +715,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmRMdnFSU24zamkxUUhqb2F2Nnp4UkhLNzRQRlJhWHdMMXZlekxUb3JFbnVHSXFGaG5Ja1NEY19pQWJvV3Q3XzR3WFp3ZkRaSE5jWWoxNDhMMUg0anRKS0FHY0tKWHJzZUFCN25MZlg3X0ZvblRwSTlCQUFPY0djdkRxNWpOTmV4SHkwVkp5clJrTDJHNnhrUzkyS25MSzdGRm5OVDF2LWFJUXI5VjZDQVRaUEI?oc=5",
    "published": "2026-12-14T11:38:18+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -724,7 +724,7 @@
    "source": "Koimoi",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQN2laclg5YmNjSWxXbVNieUlNVXJjeEpoakZ6V3U1OHE3ck5sZFZaWFVzTlFCUmlXMVhQS0FoSVBWRjRScTRPbXphU2pmR1Z4aHFIdmlMMXdPTTJ3UUVMTTZONnNfaWl0ZTU3cUctNWN2MGFtOEVublpEYWQxNE5KbGhWUlRCWHExbFpVRG4zTzhfdGpOZnU1RndCQUR0anBsMkhNVVd2d2x3S0R0SzRBNzVqY3Vib1QtN1dWcDA3MTRYRUpIMDFiT1JuanhaYTBfclIzZDMzc3ljRGg4Q2lBMlpGS3lHaTZDRE5Jb3VB?oc=5",
    "published": "2026-12-14T11:37:35+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -733,7 +733,7 @@
    "source": "Sacnilk",
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQV3RvYnFUOWdwMlFPblI0YkYzTUNwYUFwSW5RTnZjclpHbHhqSkdWV3hra0k2a2NqdDZFUlpRVXpjaUdWMkJ1NjJWZUM0VlNNVVUxb2pYMkpCMEdrQzNZSjFtT2ljLTI2V1doYnFEbnF6SFF4UEl6X0pob3hWaXB1VENOVXhQM0ZmOFpuY0xaTFVxSHBNLUlsR2xSbFZWWnJ2YlN1d3RTY0U1bDIxREEtVk11Qy1GVXM3TjNvUlpkNlpHWF9XLXV6SnpyOGJORlRXU1hLY0t3M1JaSVlqUk16emlnRUkyZDZaNnMzdGJoM0lKd09yVDRhOVA2WmFleUh1b3FaZUVqWWxzcVlEWEE?oc=5",
    "published": "2026-12-14T11:36:57+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -742,7 +742,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOMktrNV9nVUxDRVdvVndydUFWbWlROWtmUGl5czVaWW5KM0R3dEc0eTdDNzYwZlVwTzB4bGdUSUxzeEtMQjRZU0VQMEZzQmJTWVNCXzhSY0xLSk5RcmJ6Wk1mSk5jTXE2NDU2dTlJTWR5RnFPRlRONFlKd0VFT20zQWg1YVE0OUdtT053ZVVXVXRpM1VGUzlIbGVwUVg2QTJnZGpsS0s2dG1uWGlNNXM2ZVZkS2hGSGdubXhzT1h0TWc0eVd3MENXRW90cEswYUdlajJldVo0WmZPZUx2OTBfWlNBQVVuX1JZa0hrWGZZQzZad1RJMHhrSzhSVU1hc3JmLVJTTmdxSlg1bkNxTU5XWUVzSEhZTDNZdkJ5NlpMOWRQYlR3aFQ1M1REaHlWeVVW0gGwAkFVX3lxTE4yS2s1X2dVTENFV29Wd3J1QVZtaVE5a2ZQaXlzNVpZbkozRHd0RzR5N0M3NjBmVXBPMHhsZ1RJTHN4S0xCNFlTRVAwRnNCYlNZU0JfOFJjTEtKTlFyYnpaTWZKTmNNcTY0NTZ1OUlNZHlGcU9GVE40WUp3RUVPbTNBaDVhUTQ5R21PTndlVVdVdGkzVUZTOUhsZXBRWDZBMmdkamxLSzZ0bW5YaU01czZlVmRLaEZIZ25teHNPWHRNZzR5V3cwQ1dFb3RwSzBhR2VqMmV1WjRaZk9lTHY5MF9aU0FBVW5fUllrSGtYZllDNlp3VEkweGtLOFJVTWFzcmYtUlNOZ3FKWDVuQ3FNTldZRXNISFlMM1l2Qnk2Wkw5ZFBiVHdoVDUzVERoeVZ5VVY?oc=5",
    "published": "2026-12-14T11:36:40+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -751,7 +751,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOamNLT0dqSzVhQ21COEZLWVFDZDh6OHE0VEN5NGdUN0Z3NjZ4Nzl1M3ZDaWV4aXMxNnJ5ZTZ4X0Z3cE54UmZmV08zUnFULXI1T1dYak9pZm16ZWRoTkxKUU5fSnUtekVCMWhVWVpWOFp6MVJsemh5Q1Y0ZG5FYkFJQm14Umh0cmtEVlIxdlhaMlBPYkozNnZTUVNueThENkVnODhFbnJoYllNUVYzSFg3dUtzQTB2Q01HQnRVSkRVRlU?oc=5",
    "published": "2026-12-14T11:36:05+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -778,7 +778,7 @@
    "source": "Webdunia",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeFpjT21GRU9CNW1HNUVCNzVNUHpPcy15REJKV3hhaWVHb0tuWWVlS1BBZGllTUNtOFZPMlNBMDdOVHZRWVdxenBXLXFUUkc4VzFjbTZDM3diZW9NQjJWS20taXhXMmZsaGtvbldOaDJJRk5aU1hSLW9wYUdpdDlqVEduZnhoT0JKU0pPQ2JOWkkyU21acTlGTmN5aDRxdmc2RFFpd1ZaalpTM2NiZXVJRDN6ak1VTGxtUTczcVJjUFZEOU5XSGJNT2dneFhGZFgwYTdsamU5Y2LSAeABQVVfeXFMTTRBUjd4R2JQM1VxS2xPQjZsSHVvdEp4MzQ3anZadzUzOFBoeWZOVUszUDJONVRsVk5KcXczUF9qUEdld0pFcDZkODJjTHZISVpnVmthdU9fWEZtUlFOQkRYdWQtbk5zbnJjT2lyTERGQmRNS2cyUFplbmJxSFBkSlQzOW95S2Q1TGpucHRlcDdFSXY3RExWVklPOEsyWVpLNElkRlVTNm5zeld2OWdGZkxHOHZYTWhNYW5VRjU2Rko5YzBPRXBCbG9SVDBuLUhkUnFrVjJxTDZHQ0NrT05aMzI?oc=5",
    "published": "2026-12-14T11:33:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -787,7 +787,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONHY5QzR0NUVaUm1fX0hBWVE0UmlIdkhVcGNPVGVoQV9faFhRTk5zVnZTbmRIcldwSzViQm9fU21fX1QyM2QwZVp4dHlPSDlLRm15ZlZCcTRtaS1QdGhLSzlWS1hzRm9JMkQ3N1RXVmVsTkJaNnFRR1BFUjEtQWotUS1Wc0dNSVUwZFVjdE9QVUV0Ql9Gd3RyZ0VYT3Q4M250Y1k3Y1g2WUNZZlhOVk9zSGdiaVQxT1pKWFBuMjVycWpWQmhIbElRN0Z4UnZsMlJzcGpySnk4eFNYNlBucUhzU3dhNXFUem1qR3BLREtTbzV3NmlzVUctcG1zZmkxRkIybXfSAYgCQVVfeXFMUDVNbzViV21Nc2ZneUFhRjNfMHZGRHpwUXUwUVE2bjYxTjBMbVlzTUpPRldaVzh2bVpLT1BTM3FOVmxWT2E2dmx0OVhkZEwtRExvWDNqb3ZUaWJNblh2RjlXT3NBQmh3dmFaaklkNkU0eEVpLWowaXd5cmFiMW1Wdml3MTFmYk9hU3RZYjUtek1Jc1cwZGRqbzV3YnRzUWJTTzJXQmVmQVotRWRUTVFNM1Y2NVp4OVozTklpU28tQnJMTWFGdkNUSmFHcUgtQXJNWmNYR0trSDFMZVdVSFdsVFdXOTVxV0hOZGVDX0RMYWVvRGZYcHJoX1hWMlBrdFM1TDJjaG9QTkc3?oc=5",
    "published": "2026-12-14T11:30:54+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -796,7 +796,7 @@
    "source": "NewsBytes",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcjJpdFNiWlRjTzdIM1RfN3ZzNVpITFpVM29UVG1kNTR4ZC0waVZnSFdNcmZCT0RFdE41bmJBLTJSNGhQcWQyMTRpd3E4eVVJRHVsbHBVZlA3d0hyQXJLdHNNXzlEbldudlR0UEtacmEyZUZrSEljam1EU2FLTzllc0NPV3FLcldTZy1RYUREOHVmT3JlRERZOGZ4aldER1ZwNENiaGpOQXNsTVhFRTRCVWgycThUVE5tSEktMzlrSlhYY0ZNRkdzSmdrM1plbHRIdmVqNXBCOXU?oc=5",
    "published": "2026-12-14T11:30:36+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -814,7 +814,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb2NpdGl2c2YzVGxLdnFscmsyX0RhOWwzUVBzcnhIVmYtOExCc0JyblRHTVU4OFk5blprZ2N4MmlzMnB1S0RDZ0tySmdIRFYwZEh3ZVpRZE1vdnFJZkdnVDM5WnBmU091b1pMS1FXMm9lLURVRS13ZGdLdUdoOF9OdzFDcy14M05BWG9BLUpfN0UxUHd4ZHhWQXR2SFdVWGNJTlphQVdRcG1ydk1VZFVydDBDQTNTWnRxQ09sTHd1N0xaTC1v0gHMAUFVX3lxTE8zSVdXTmM5Um1rbS04U01uUl9mVFcwc2MzWGRRMWpQSG9SZHRvbko2Qk96V3BudXNha3ZGaTl6SGdHMDBZV1BlamNqVmlSX0dOUWlKNzJRLURZMjAySl9SZnJrRXFvM2VVUDBmUUVxUy13eFFZeUVLRTBSaXJ5OUVjQlVSUGJvbml2d08wVE9kN2ppbTRuNHc1cnVRcUEyamNDamtLVVF6dFNPMzZfb2U2eUE3U0hEaDNmeXdnZE5DcXJUbnN6eGxrQWNucw?oc=5",
    "published": "2026-12-14T11:30:16+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -823,7 +823,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQT1R1S3RmLWVQT0hiWVZIbjZlZ3U1SGdZMTVsaUZsejdja2VWZkd6RTZqdTd5UWlhYkgwdUI1THo3dDlzd0JJWTZuNGxUNm9WNUNjdFhMdkNHOWRUQ2JOWUtqeHNvekE4N2VNMW9JTnp1VUFnc0w5eHAxWHI2QWxsYUdUZ1BqRHktVFdlakw1RXNQM1NqRVFJcXZRa1hHRVdxb3BEQzl4aTFRWlRSVTY1RUVvV0JrWXNUaVI4bTAweVE0SWtxcnRzTGtxTG8xUTNkRHNfUHZNSmRZZnFxdmVpc1A1Q2xGSzJiVGh2R2NGbVlkVXREbVhFQmNGT0lYTXZq0gGHAkFVX3lxTE94clNoQWdsbmY3VTBCUGZLWnQ4dzlLY21QbEpzaUhEMlIyeVhWcWt3N2U5QWotaHRyZ2ZvQk1SSEhxQk1ZYmxQeXRodHJNRTZqTzAtdVZBcDY2LVFBY3pBbEpKM1FqUnF6UktDRnVMN3RTMXBURDhXSjJ5UUtTT1FwSllhdkItb0ExeWJ4X0tmd2dSOEJJVDdJWEVaT1Fhb3FXWEtDcTdFcVIxdl9rNzNPbkJROGwtY21SUXZaai1QcC1HdmlsWmxvMG90UE4zVlBOZkl3dGpKT3VjRGdFN1RkTTE2MDNBaE9QRVR5c0JiaW03QTI0U0djaDlXR0dfOGRaWFFLNlpJ?oc=5",
    "published": "2026-12-14T11:28:38+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -832,7 +832,7 @@
    "source": "Kerala TV",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZGZXdWk5a3lXTWZvTFY4S1NGQWdoY2xPWk1HdUFScW5LekliNEVxYjZycXVhZzhfWUpza28tYjJOdE41c0VNRkpQR2x5V0VhOHFoM0lMM0NoZ0o1U0p1Y1VBakk3NWdoYU01cnRQZ0I5TF9zV0RSRmN5LUl6MW00TS1MWEVVdXFOcjNVSGZSRnlTenNrOW5jRWJMU0hIQdIBowFBVV95cUxNY2pEb3Vxb0M0Y0hGVVh2c0xTU003WlVyc1N0R0pGQ2huNUJ6NnZidVpZZ1NsektkWUNRc0c0NDBLTUNIbXEwTzZIQy1lSWhubW1zanlEOEh4R1ZZY3NEWERmSUNTSVJmeHd0aENOc1A1TnVTblZHOW5KTEtRTWNVZ3VYdnp6dEhQclNldWtNVkhvbGNudnpJM3ZNeVJCSVRNUW9N?oc=5",
    "published": "2026-12-14T11:28:33+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -841,7 +841,7 @@
    "source": "Koimoi",
    "link": "https://www.koimoi.com/box-office/the-odyssey-north-america-box-office-re-release-christopher-nolans-epic-makes-a-strong-comeback-inches-closer-to-all-time-r-rated-record/",
    "published": "2026-12-14T11:28:21+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -850,7 +850,7 @@
    "source": "Business Today",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeXlfdmxEM3pEV0JVWGVqVkxMbjdodG1RQ0RIMW9GMFQybnY0c1RTMVYtaWtPdEthZGdYbFhKTV95RXhZNUpFa1dwc3dvdmZwbUNRMHlfMmI3TUNFSFVyU2N5UXdfc2xQcmFHTXMxYXdWTEtvcXZnN29RNWNqaWNWSjJHbkt6NExTbWw2ZWhNSFpTNGcwQnM3RENkeDh4bDZrNE1jRGk4czVuX2J2YlRDTk85UERsZ3E4bHBncnVZN3AzSmEtaUdqcDNuTVY2QXRFUGlpdEQ5MF9obmVDb2FVZDEySVAyeDlxeVNrbnd1WdIB9AFBVV95cUxOa2xtWG9mOFc5S2ozd3Z0dFB2blZpR0lfV0JKWnJVNWVpRFpCR1V2ZjFwVVBOZENyeE84aG42VHVQekpUeHpBVW4tVlJ2S3dRdFlKOU1CSXkzQ08tTVJqMy13RG1iRWcyT0h6RVF0ZHNnNWpCeFZBR1JPS01YTjd6UzJST1BkRDFlR2tLMnIzQmpxcEIxQWpkcTdMaGZMM0dkOHNVdEZFT3VhbHBpeUJSd3RYM1ltdnM2YVRfamlOSnNVb1FwcGtUYU1fSG05Q2c2STl5ZXBaSV9yYzI0aF9VbHRQTTVLMmIyT2ZUMWFFQm1kaUdh?oc=5",
    "published": "2026-12-14T11:28:04+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "bn",
@@ -859,7 +859,7 @@
    "source": "Swadesh Pratidin",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMZWFjQ2w3ZGQwYlAzbVNBbXhpVVFybEdLaVdxdjBTQnFXQ1otR1oyU1kxNklXZ3BPc3U3NU15UmlmTW5QYjU3a0JWVUxGOFdXaUhIVnZB?oc=5",
    "published": "2026-12-14T11:28:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -868,7 +868,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWXZDMmpYRVY1ZjJqVjZuSlFGSUY1aFZLMnFLdXJsMWhTUHFRbGdINll6YnJFWlFiRklYSmRZcXk0MkZqN19zMG1NN3NYVFBZRF9EdTBWUVc4WTZNZDZTZEdXWHZRRk8xMEFMMS11eldBajRwWHBYWHZxNnhYUGRoU1llQmxsUy02MFF1ZC1mMURTVEFTeFRoZjhBN0N6R3c4S3FRellhUEt1TlozcE9QQ1NDdC01LTNXbzVQODRNaDE3NXlsRmRtYTFtd0VVM0JQQmxFNmc3Y9IB3gFBVV95cUxOcG03cmE2bnBTeVhtZl9lZnRpaEJ5VlBiSElwcERvR0RFMFppelMyRDZXWDc1OWRNVXpiNXNMcEJFNndwblV3dzR1S09mRnJQQWx2UzAxOFJQaldoNTh2cGVUVnFTOVhPWnJpb1BWXzI2ZU5URkdTN2ZrLTNDTUJpYkRCS1VDZkZ3cUxiREFpMEgwMmJFbEphenFscVd0bHhmaXhpVldXOHBRTTR6VXdhY2ZPU252Sk4tLS1OMVJxVFVXUEJwSmNmMkc3WnNha1I3X0xEdkFiOVI0U2RoaHc?oc=5",
    "published": "2026-12-14T11:27:57+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -877,7 +877,7 @@
    "source": "Dailyhunt",
    "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQN0tkUjNyOVlHenN6eGowVmxxLW1XVWhGakthNWtDNUhxMmFpekhwYlpoajdIaERoRi1WX2ZWdXE0ZU9zVV9yVHFZWHRjM20zLUJKbmxucWVYLUtwRlR2QnNrd2NXWjVlNkJRa1l6Skt1TmFOeDktX29fV0hHLUh1UDc4TDFudFd2SjRGRzJwRGJGYzB1TGsyR0JLNm4yWDFYcDZGT05xQVlES0o4QV9UQXEzbFRHaTNQSGl4U2dwR3pBSWR1QlVGbmVlSXpiTkV5dHhrNXFEcEFOSDJ4djFzM1oxOWVEeGZJU2Z6QW9wdHBYa0pQYVp4aHp0aTVRVkEtRXBaQmhkSEdNQVJjZUdZY2VwNTFvdTZSSlBGRjhLa0k5MXdHR1U3M056cjZ3X29hR0pxUHl0aHB2cXUzMmE2aWZqZWNQTU90RTd5WjlpR2c0OE9ROVd6QVVqaS10VUNNeDk2V1dFeDdXWG1fX3dqSFNDamJpQ192N1RON0xfRVJWRzhrVmFERk1CVmFLVWRsMHcxVW9XejhvRHlJT3RZMkNFVHBDWUgtQXZodG5n?oc=5",
    "published": "2026-12-14T11:27:55+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -886,7 +886,7 @@
    "source": "Prestige Online Singapore",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNzRFY2RxN3JTTWVTRW9qbTJ6dnRzSnloalA2Wlk1MVhBQzQ3NWhzQmZ2Zy04TFJZdjRrSmZWNm91MlVsTEdtOXBNOUY1MHB0SE5Id3F3U0FWeE5VZUQxMVlaZW95MXVKTUhWcExLR2otWHBxdi1UTWt1NEZ4alAzUjJmanJxd1UyWGRXaVBvMVU3WUpYOGVHTXBLMm82WXR0dGs2MFpYSmF3SUdNa3pMdnY1c9IBuAFBVV95cUxQdE9nTEctNXVIQzVHdUFnazFtb2dmWjg5c2hTVXNzckZPUTlCOS03UzB0d2gweF9EcDdwai1FOWR2cHc2cmlabDR6TlRKVGo0dzFmaWZTd29MRnFEdFRITVBORE9BemJBN09SR0YwcTZkbWlsUkxGTUQyU2E2blZVN3ZIQzJmUjR5Y2VMY0dxWDQ2OWZsc0lobWVxMzR1OTNZbTAzcGJuQlBIVkw5dUJ6TUFURnhCVUNp?oc=5",
    "published": "2026-12-14T11:27:18+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -895,7 +895,7 @@
    "source": "FilmInk",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLZEF6dnBrVGtySk9fTFVSQU5Ob1RZU0FqdXhqMi1DNHZiUWJfU1Frd18yNlZpMEZKSFpqSVdCTkdQZnVRX2twa2oxck9MZUctRHdnQ0NFX2JnRnFHeFZFNmRBNUpleVp1WnNIMnBUOUpxa1E?oc=5",
    "published": "2026-12-14T11:26:54+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -904,7 +904,7 @@
    "source": "Koimoi",
    "link": "https://www.koimoi.com/box-office/vrushakarma-worldwide-box-office-becomes-naga-chaitanyas-2nd-highest-grosser-in-just-10-days/",
    "published": "2026-12-14T11:24:15+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -913,7 +913,7 @@
    "source": "The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPamt1Z1VOTzBZaWd5MkVNLXlZTWJRaGl4U1JuT0dCaXhMUG56RGV2YVpuSjRjTTV6Zmt0VUN4UHl4SnRhN0UxYnlfQTdnN1NtVmJuMGxJLXhxMENzNFNzUE1PZ0VHN3cxVFppUXdVRXNYTnA4OGtYdnZLTlZoWnpEWmJzQzFwM3RVcTcyUWV1M1R0NF9TcjNIVGlhM0YyNkFEVXBPcGthSnFzdWhkRjJtSFBZeVdfRzdLRWlTcEVOc0VmQTk2NEFrbllubk94cUMxb3ItUTBSSTJxZG4zeU02eXg4RkcxTHc2Vm1rRzVnVGhKTThBWDJuQlJSMEhyTm9rTEJRTW1ZclRMX2pzbUdaQ29mRzFaZmpBNjRKQTBDSkw2WTd5Zzc2cHYzUDZTUdIBswJBVV95cUxNc1o2NFczSmZtcXRfMmNxNEM3NkxEMy1RMzI5TmVTclhnNnlKSUdaVWJSajU3WjBJd1E4RXI3MzZ4Q3IxUjJCOE1WQXlxYzliRTM4bnJDQTlGYWh2Q3pVVXEzQkJJN1NOWThoQjJOdHZaNnBrMExrOXdxR2RFT0QxRzBzTW13Y2hYUXVmY2xXVEw0MEV2NWVzcS1xanhUaWw0b2VUU2c2Nm55NzlCWHl0dmRCVHVlN3ZjMG1fWWlVNGNzQklNZTRTYUVvbmxVN1VWcW0ybXBndGd5d2VVcTl6ZThlOTBUM1JJZzVRX0JPRnFLTm8yUS1yRktLUUQ5STBiUngxUTBHbEJueS1GSnp5bjQ3eTFjQTZCbWF0SW56MGw2TVcyYW5iTV9nZE9ac1NBdVRN?oc=5",
    "published": "2026-12-14T11:24:04+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -922,7 +922,7 @@
    "source": "knewsindia.in",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVTlFb2U0MUhRR1BmbVo5c196X2puZG5qM0V6TzB0QmtkT1dUTXN1bUs0Z2t1S3J3dWJpckVCRTJfVndIUVAtWlZnVnI4UUhVS3NBRzNjczluTUxSM010d1kzVVdHRTJsMGNhM0s1RXh5cXl1d213WGNTU19mQ19RdTY5OFMzS0k1SENOOERCbjlwcUxKOUNPMjNIVWlqQm9wVEhQMWg4bHliY3MzaHc4MUVwSFFlMzdNRmpsUEtYaXNGLUtPWXZpTTRENGxHN2hEaENkTV9hbjBySjhOZUdZZjdnQl9WaG5oVWlfRXdWNXpYa2pZZ3J0cg?oc=5",
    "published": "2026-12-14T11:24:01+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -931,7 +931,7 @@
    "source": "Pinkvilla",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS2hqM3RZdG4teDJXV0Z5bl9aNmI1TjdsYkc4cm11TUJlbXM1TG80UnBiZTE3WXVta0ZHQVFDVWI1ejZnOG9TRTJBTTB4ZHN0VUpSc2k5LThNaFBQTElLaURTZTJLU3J5cDdnbjl0bHVmQUV1TDNHcTVqTXVxVVZzTDNKUVpMOG5sSkVySnVXb284WGdKM2Fxd2lUVDNfdmJLRzhUYlpaSGE1enNsaTFUN1Nsdm5NUFlpa1ByWkNFYTIyTE5mbENaV01NQ1NvQlZjNm5VSVhQMDJ0NFB3b0dpVW1aa9IB6AFBVV95cUxPcjkyT1RHSVFsVFQxVDIzU0tfNWpndW9vckRmMjhldFhYYVlTMTRQZEt0OTlTd01pRUxFMnNQejRyYkprWDFBSmJYZVdBQVhQcUNmQVY3RFJrcl80T0hwVlVDTHlyZGNVMXN3dGgya3RBMWs2empfX0FDaGx0blhNZW9CSGVRYUNnbnRhRU1DanVVb0dLQmt6ajg5MGF2YUc3c0ZNMWhmaDR3VWFLTW9pekVqSktLVTRNOGFfaXNmNGJDTUNXOWRvenNtWEpNZm1paFRyRkJCQy1DWGdBLVRJU0R4VG1XVjFZ?oc=5",
    "published": "2026-12-14T11:23:52+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -940,7 +940,7 @@
    "source": "India.com",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNSTlsSmZxMFFxS05MLWZUZ2VlYVZ4cEczSmxHckUtQjJZamdnWTZ1WFkxTzFDd3dEU0M2R2YxQnlYTlNJTFUwMVFNRVNaN21EM1NwMnBneHhNNWVLU3p6NXJGSmVUSXI1UTFCWEZuaVMxT3JzdzFZR0dTYlNaTUQ0RUUtTEE1RFFfWjhqakZDRHNmU01JMjRxNmJ1cWhRdUx6MU91YjV5YVJERTUyS0o0X2JZcFRzQ1VjVEJCd2xzcnFnQ3gzdjYxbmdBdXc5NTUxUE9JVTVIUGRpeEhkMUJLU0dmRlJpMDd2MG5DZlpUVUdidHdfUDdCNGJyQWotQy1pSl9qcdIBigJBVV95cUxOdTcwTC1ubXNZeHlFY19oeFFUR09yRzQ0WmJYQ1BlU1VmSGh0dXlyQ1UxbkVDb1ctNkJ6VHIxVndNWXBxTEk3TndEd2hPTnR2WFZnY3RqQ2V3NE81Sjk2RHVYRGhjejNwSUdpUnVPUk9MTnFQbFJsS2xaZGxIR1ZEc2dIZTJjd1pOTS1hTlN4Y255WXRQbjNLYWp2ZUstbktrZ3RLb19MN1FMX25DOUhOc0pqTEZJd1dNMnVyZEtfa3VMQ1A3cE5RQTUxdDFTZmdqQkNYRU1yc3JIcjcyWGd6eThESmMwR3hGS0VhZ3dWSGpxZldBLTR0Y21YTVM1Y3NqMmZQNnd4VlJVZw?oc=5",
    "published": "2026-12-14T11:22:16+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -949,7 +949,7 @@
    "source": "Bollywood Hungama",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcEJYN3pMQUZ4SDhqMUoyNnBnZnNaQy14RWk1eHgwaHJYMjY2XzhPenFsOUU4a3NtWEZyZGFHdUpLd21vb1ZDbHNOX2RBb09XUWZMTWpmOFE3Y1hPcmVFM2FyMWZnbVRjVjg0U3I1Y1daOFZjY0w4OTZlRXVLeDNWbDcwLWpaVXEwdWZ3QXkxcFZIdFR0Q2ozS0d5NzdyalNiekVOUEdqWi1uQWRLbjZlS2dWQ2JNTlhHZDNQNVB0d2dEdUJOQ1BvRFQtdGVfdnlmMVlyQmlSM1daaDdzbm1UYWxyNFgzbF9jalpKQtIB8gFBVV95cUxQN3ZycmlaUTh0NzNyWEEtOTJUelFkRUwyS3Y5WGNLUGx2RWhQZGlybUtmN1dQUTc5d1hyLXJyLWo4UEwwN0RpVjloWXNuWWd0eURvNkJudVVSbV9hWlN1RFpaUjRXa01UVjhVMy1ZRlZYVUJHVkhqREhjMTEtRHJIazRxWTdtdXhHMl91UFVERGk2N0xFS1dIaTN0YjFuS2R2RXlaSXpXNGdiYVFQNWs4RXhKbnFQWWtkcVZVdkpMRnc5My1OT05PWDJkekZCR0std2VLN2czSXlpR0ZxRjhJS3dPa3g1VzRZY1lld01NMGowQQ?oc=5",
    "published": "2026-12-14T11:21:54+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -958,7 +958,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWR2WVdTU1dLcGVyT1Ric244OUNQTHB0LTJLTVhQUnZmZTQ0YXdKdWRmdzNBZFl4VEdTa1BZdW5ENjdVRjVpYnBDdW0xcVlHSUh0TzE3LWdSdmtfdU9URHpmMmYyQ0IwbEJFbEYyVTJ5X0JFRnFDeTc5LVZsU1JXZUUtY3JmVmtGVFBRSHlwVmU1NkI2aWxMU0hpNFd5bjNtUXBXWmFuUFdrRkNVdjh2RWQtbGNEeGdDZEdQR2pZOXJDcXfSAcoBQVVfeXFMUEt1QVRhUDlYX0pCT2xrNUpiY293RDF1aDJWbXNiQWVFdWxINjNSYlRjY0R6WFR2MU02cWpyOU1FWHR4ZmpfQWZJVTFOMmRlTDhNSG01bGZzYXBKNVpGY255ak45Mm80VV9SQkZ6UkYxc18zMTctYzFwajZ4RzZFRG1jODNzWUJkTThKSU5oQzV0VHFRdDZzdThTazJ6N0lvMzRTaFdhMjNVOTFTbFdiLWtqaXlZRzNqSlYxelJVaFRSYmZpZll3c3NWQQ?oc=5",
    "published": "2026-12-14T11:21:37+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "te",
@@ -967,7 +967,7 @@
    "source": "Hindustan Times",
    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPenlqMzBzVXA4LTNCYnp3UTU3MEE4M0Vac1VzdHRONzlsM0o3YzR1WXEyUTdMcXpRa1JJWlo5OUl0d0RKQlBmamRYTHpHOS1CTVJwdTlRUmJucGNFQXdVQ3ZsS0pzWHlEbGxrNGxDOGpBV2VhT0xEVmY3N3hVallwaXB4dExXTS1TSDZuNlJlemo0SG40UmVxSXkwSzFOMmlCRTR3bXJkcFgyMDhEUkh0dGRwU2Fyel91N3BqbFNSakJybDhlN25ka0gza3EzUmZQRndHd3VJUkdXWFdLS1pQTnNza25JbW83V1JscjB6X24wYjFRQ3JGZy1tay1rTDBJZkt0MFVyMEwyZWE1QlRxb0xXZGFfTDN0V2VfctIBnAJBVV95cUxPenlqMzBzVXA4LTNCYnp3UTU3MEE4M0Vac1VzdHRONzlsM0o3YzR1WXEyUTdMcXpRa1JJWlo5OUl0d0RKQlBmamRYTHpHOS1CTVJwdTlRUmJucGNFQXdVQ3ZsS0pzWHlEbGxrNGxDOGpBV2VhT0xEVmY3N3hVallwaXB4dExXTS1TSDZuNlJlemo0SG40UmVxSXkwSzFOMmlCRTR3bXJkcFgyMDhEUkh0dGRwU2Fyel91N3BqbFNSakJybDhlN25ka0gza3EzUmZQRndHd3VJUkdXWFdLS1pQTnNza25JbW83V1JscjB6X24wYjFRQ3JGZy1tay1rTDBJZkt0MFVyMEwyZWE1QlRxb0xXZGFfTDN0V2Vfcg?oc=5",
    "published": "2026-12-14T11:20:11+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -976,7 +976,7 @@
    "source": "Filmibeat",
    "link": "https://www.filmibeat.com/television/news/2026/yeh-rishta-kya-kehlata-hai-written-update-december-14-maira-calls-nandini-maa-abhimaan-get-update-541161.html",
    "published": "2026-12-14T11:19:17+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -994,7 +994,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGNjcXhxbWZrNWxDeThLVm0teEI2azZvM1NYZWV6a2hlY05xNUxPWS1LT0NsLWxwMU1XR3gzNVFZU0RZTDJucDRNcHpyZG9mRm0tdzNPb1ViN2stMXpQOTdkcXJxX3REVzNwaDNubmhlZnZDcGRDTE1qTWRscUVxMndBSjdzME1XQ0FxNXJsUUdwOVlxLVZjVGJ0ekZhTF80ek1WQWF6bjNfNVdQUVZuclJfZW9FQdIBvAFBVV95cUxNRUJ6aVdtNGM1cFdjSVpGRzNHdXp1eXZ2clBIMHlNTU12TElfMUljTXpDTG9tTnJraHc4em9iMk1DcHpUd09PSVJJbkFFVXFWSE5iZEwwbHNBS3hoZk83QWxLUmhtbXZxV0hLblMzNmVUMGlIaVo5VVBPM3Bocjl0UDJYcnp2YjRDTVY0OE9Hb3Jkb2VfcUVVWE5qNy1EcmQxaWFfYjJ1Mkx3U2xmZkZTZmJZSV9lZzdPOW5VNA?oc=5",
    "published": "2026-12-14T11:17:54+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1003,7 +1003,7 @@
    "source": "Mathrubhumi English",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2xrVmU5R2ZCMlhYV3AxT2JXd0gwMEtDcjg0X3FqdXRhV2M5OVV0VE1uWENibWFNc0NVampTUzhIcXgtTzJiTmN1dlR2REE2aVN6MDBGLWljcWNNbEc4LXM4UUNUS0pwQjIxYzZTaGp4Z2thZGhnRWlWdXIwZWhBOE5SMV96TUo4ZmJjU3R0eUx6ektDb1N4dy1Rb0VzX1RxVjhrT21TOGVrZ2ps0gGyAUFVX3lxTFBraGlVbDhpNlRlbVBPNFdOTENzSUVLcFZqQlNhM0hWalJIbkFLbTI2czNUbXF6VHAyMEx6M0h2MTQ3d05CQi1WYlVJa0NEUXdlTlRQTFo1NHdJdFhJTDlKMGhIaEpBaUYtMG5ncjhHbWszZEh1T1JqYjlDTlZ4UXhhSXVvSVB0WjlXaEl3MlIzeG1GRmFQcW84RkJDOGZTY25WMF90TkhhTkM1Mm5oV2Q4eXc?oc=5",
    "published": "2026-12-14T11:17:48+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1012,7 +1012,7 @@
    "source": "Onmanorama",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbndUTVV3N25ndDZMd1FSQ0RXdnE1WXdUQlEzU0lydVVUNV9vaUNuenlGZDhIcGJyM0d1ZHEybzhkZVM1bG1iT1YyWjl5aC1Rem9MamZaWm1SQmNwWGR0TGE0aXNUZEdZSk9udnNnMGMtU1VtS1hBOFpnM01mZldob2x1VUFNN2wyWlR2dDRya2cyQXNLZWhXRTdDVnBSY2tjZ2xhX0Z0MnMyS1pIbDdnVzl3?oc=5",
    "published": "2026-12-14T11:16:04+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1021,7 +1021,7 @@
    "source": "Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBQNmhEWDJqYjh4MkgtdXNENG9ZWXJETGR3SXNwUXQ0NVNwVE9IMnlOTndPTHRBbENPc0Zv?oc=5",
    "published": "2026-12-14T11:15:30+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -1030,7 +1030,7 @@
    "source": "ABP News",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdDd3cTZoLUpwRWF5dTJOeVJWRHRSWHRld1FBYmpMM0dsVFhZaXBSRmFfc0Ixdm9TdWRFOGszVlRid3htcnRyNjZGNW9fR0JtRXN2dVpBa1lMeHUxOHVwR2w0SjZMaU5UMUJiUUEwV3JYZ3JlenQ4WmxGbXN6dkx2WEVFdW4xTDJNRlZFQTB1dDR4RUZpdlJpaVZkYnRXNU5TdHU4Y3pxUmxic3FzQkowVXpmS1dNUkxEdFdPcWstSHRMbldRM3JJZWk4ZnhqQVc4VDl2SUhMM3h6bWk0SjhoWmVB0gHnAUFVX3lxTE8zRUZZMU44bnA1VTZnWmtoQmpYV3UwaVVwRExsVWFRQWs1TkN4SXVjcy03UU1Mc2hOVVljTC1VTmpMcE1WWk5SblV5OEdqYmVWc1dFWGNjemVxRnI1UDUyOGRDaFNpSTBuUmdfdkRiMllvalVFZnVrX09BN0hkeXB0bG1Pb2drZjFtWnRSNXItQndON2lFN05hc1ptN2g2cHNQRUdZZlRJX1BzYVJsM1lZRWt3a1FYWW1TUGJJN1RwanNuTmh6SWV6aWloYlFjblp0MnJNelE4YjhRS2ZQcXpkUTJSeDdQaw?oc=5",
    "published": "2026-12-14T11:12:49+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1039,7 +1039,7 @@
    "source": "IMDb",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yelJaQUw3aGFUaTlSUTlvbzVySllTR1N3NjNwM0pQRWZWRVFZa25IYVhVSzVRdk5DT2IyMDkwWlRqZDZYdjZMWkFLVGMzR0ZKMWpkVWp0dENvTm5KbElWbWxnMllYVTQx?oc=5",
    "published": "2026-12-14T11:12:35+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1048,7 +1048,7 @@
    "source": "Onmanorama",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaHBoMFF3VjRoSWNWNVNkblpGVXMwNU5kRi1zX1dTOEc1WGFsUFlzbHo1YWlDVWNYOUxsR3BHMHYtOHBFeGxoSzdEVm1JNmhUU1JtcjZTdk9NOUJ6bFl1UEVxWXBjQkV3cHk3NVhNZzc3NTNpbks2T3YyeTlramxjSzIySnVBQWhwLUdLbFloNFZJeVFDdjFuRjQtMGxfMEZtX2xvS3d0a3Z2QQ?oc=5",
    "published": "2026-12-14T11:12:05+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1066,7 +1066,7 @@
    "source": "Filmibeat",
    "link": "https://www.filmibeat.com/bollywood/viral/2026/is-whatsapp-down-right-now-twitter-erupts-as-users-report-wp-instagram-facebook-outage-meta-issues-541159.html",
    "published": "2026-12-14T11:11:44+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1075,7 +1075,7 @@
    "source": "The Hollywood Reporter India",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQ1N0QVlqbHNlQWxEZXVDSmFsUGtEQVU1OVlhaWpmT180azkwVkNIakU3bjhKV1B3ZWJMa2txa3J5czdDdFJQLVZrZmp0QkVfT1hwbFBnc2tGYVZjYjA4SDhWZU9sblVDV09DU2NucXpsaVdiZ1NldENhODhSQjh0cnNrNXFCa0otZzRJX3Q4MHNuUTRSNEpOeDBqWEFTQm1tN3BpU2ZheVlnMW9PSGZwMU0zam5sVFFSZkRCZUV5dUVGcFQ2ZXJiN0c1Q2pIY0t0aTNOYjl5dkRaUlJjOGZROU4zXzN6WkdJYUI4eS1VRGVwaDN6MHZCd0ZsbktQTGt3bzZZR9IBhAJBVV95cUxPQ1N0QVlqbHNlQWxEZXVDSmFsUGtEQVU1OVlhaWpmT180azkwVkNIakU3bjhKV1B3ZWJMa2txa3J5czdDdFJQLVZrZmp0QkVfT1hwbFBnc2tGYVZjYjA4SDhWZU9sblVDV09DU2NucXpsaVdiZ1NldENhODhSQjh0cnNrNXFCa0otZzRJX3Q4MHNuUTRSNEpOeDBqWEFTQm1tN3BpU2ZheVlnMW9PSGZwMU0zam5sVFFSZkRCZUV5dUVGcFQ2ZXJiN0c1Q2pIY0t0aTNOYjl5dkRaUlJjOGZROU4zXzN6WkdJYUI4eS1VRGVwaDN6MHZCd0ZsbktQTGt3bzZZRw?oc=5",
    "published": "2026-12-14T11:11:41+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1084,7 +1084,7 @@
    "source": "Bollywood Hungama",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR1FLYkluWkF4TXozbjhyY0dYNkVKZnBqa1UwQ0UwY3FuakptRVUxUHp1cV9xR2tqTzFYTUdZTlBIZ2s3dVh2cjhzQXp6dnZYbE1BTnFwdVpEbDA1cEM3d01ZeG5pbldRUlBQb2JuUzJDYlo2ODBicDRTa1BBODRaXzVXenhYaG1vVmVYV2d0RkpXQVUwN2c1RzdGb0p6TkRnYlFlcDJ3YmpTZ09pYXFVYmd4ZVFXX05USWhqXzNVTmZBbDY0ejkwVUhEb09aVnhYcENrNjY3TzBRQmstNEHSAeMBQVVfeXFMTzNaWkhBVlFFLWZmcm5tdkZ1MnRLTmk3QjFsczhndFQwbWNreThqYlFldjJLckdZeFY5amxxVGVyZC1sak9FRzlTUG0wTjkta19HdWpjS2JpS193LXB0OXpzcXpwOXh4MnNrbnlfcTA0M0NLc2JEV0tZWFFkMEZPYlluVEJQTGxkVkhSZ0FUdWluX1hGbHVsSk1fQjhFZGJPRkRFSjkzSmxjVzhmbFd3U0RTdUlxak1Zb2RCY3lMTVZLaTdpZUxUV2M3bzkzandwZUZkM0hnTk5PUDJRTkFsdWZwclU?oc=5",
    "published": "2026-12-14T11:10:40+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1102,7 +1102,7 @@
    "source": "Times Now",
    "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxON1NhRXo5NGxqQXJualdXeWtIMlZwQndOZ1lubnd2aHppRkJyVVpwWVpOZDNiZzdGOEhjMEg5OGxBakVCaDVsRjJZc3dkNldRQS1ZT0t2dVNiMVhKQmtXLVBUUzR1Zjg3c0pUUlMtdnc4SF9WdmZpd0xsVEFqZGFVVEdwSHdNeFdZV0dsdE00UkVUcmFOaWdHc3RMQzYzUW5SVGNoQ215OHJ1cmxDdVFVTlhMcDU1T1FpZW10RE1SYWRkNF8zdWJBVlRabGg4MnRERjI5QXZndmdaYk4xYXAwTUJYV3dpZTJxQUxmMDVBUHNSbUhWa19ucHZMb0dOdDhoN0ZhWFZKVUdEV3E5d0MzeDRrTEhvbU93NVBQYlNINkhUbGdPUk9SMC1BR3N5eWhSbzE00gG4AkFVX3lxTE5uU0hxcDYwb2RxTnZ1QXJKME4wZE94VTNOUWV3Z1JrSTFCQ0hlUF8tNHpyd1JkZE9MVGJwaVlxa0pkXzhSVkk0Tml2bjdmaDlmWV9OTktFQWdDWjY5TnZ4U0l6b2pSOFhUNksyazhfZ0pPMlFzbkU0TmJIemJBdlFYNmFZNUlUOExRRFM0Z3M2cUl2RW8xdEhERjRTRndLN0xqcWtDckItSHRrcUd1TzRtRWw1Rm9NWXdNSXp1bmF3b1V5aHNnb3lFRXNwTGowRmlmck9kOXR2aUFSVjdEaFRBaG5uNHZRXzktSDVhaVBjb09SSU1BS1Nrb0JVeFUza194QUFuUVNVTkJMNVBLTW1uVXBHY0xubFYtV1FzZ21HZEZOdjEzazZHaVE3aHlIRFZOb01tVXA3Vw?oc=5",
    "published": "2026-12-14T11:10:04+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -1111,7 +1111,7 @@
    "source": "Lokmat News Hindi",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUXN6MnN2T0xuQy00WnNtRzh1c2pUdG9wSnZGRlZ3azFHSnpTX1ZQN1ZnU2w0bjNSSTk2Wmg0RGsyU2cydXp3V2NkaEZ4a0RMNDJaZE83TklIa3ItQ1RiWG5abzROSnhMcXZ2YXZWLVN3ODlqek5tVkxLX3FHRVUtNld4S3duM1l2am1qbENyd2JoR2RlQ0RGd1lKQ0FqS21hVExaZ05hM21qcHdVazhyNm5na2lueGhOcERodnVoaWhvNFnSAcgBQVVfeXFMTlNpaVpWQ1FfLUswVWwtRXpHMFZTTVhTWWZRczVIeEsyQURzNkJpTzRhUzZ1UFBaUUpIR2w5OUpqdDVKR3JMbFJjMlM0TTBUb0pNbHlYczlqU1dDWVRCU1h2cldqN0ppamZlbUdEenVtSWc4YTFzN0o1ZEV6cV9JY3FKV25VOWNiaF9JTGVYY1VLYWNVZU4yeFBTZEtqQmVLX1NteGlEWTNvTmh6UDR6VDU3UzlkcHFsWElLYWxMWjNaZW9TZEZSUXg?oc=5",
    "published": "2026-12-14T11:10:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1120,7 +1120,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTlRBdml4ZXdtcExrdUMzNEJ2eS01XzlXZy1nZ1lTZXhwUzg3YXR5R25mWThXS3lsY05VNmJMWkdzZ29ybkhrRWh0TUxFcVczUjhFT3FtRjhteEt5MVd5VThjMjJic29DdkZoTlZIckJzMnA2ZUVqWXlmdlR1YmR3WkVfQkl4VklybXZ1aFpweHlINXp5dGNZSVgtZ00zUTdnQUhFWFpmaFdMZ9IBsgFBVV95cUxNQ3dNN2lpaVFrYUstUHNJYWtyRkE0eUdoUmdPa2ljN0pIWHR5ODVvYm0xLXlHVHhkcDhwUXZQNTBKa2o2c1VDUVhCemVuUC1RUVFuYkFfUFhXbktHLUxaOTRrbmxiVXRLX0tLbHpscFdqZ21vRU5yREdpQTktbWRRVk9iRlFtWHZPSk0xYnduSjhTdXFFc2FLdjFUemFzSUdScGU1WTRMam5QMm5HVnR4MFNn?oc=5",
    "published": "2026-12-14T11:08:38+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1129,7 +1129,7 @@
    "source": "ETV Bharat",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUExXVVI3UGRDdWdSYnhpclVPNnlTdHM3d0pMaVVyb3pzSHk4emNzZzFLaGVXUnhmU0hmUjEtWG9IODFjNGNQY3dlR25kZ2o4NHZVX09SbUIyTEJJejVTeTJaNXhpLWQwWlJEWnNBODBHZ2dCS0daMWoxNnc1Qk5EN1lsLWhRaGtsaWxldWp0WFdNOFJCeVJEWDZsQ2IyNnhXdGhnUnJyNkI4TEVpOFgzOG90Y0hzNWRJUTZYLVBzcGltcGs2Z0NaUEZOZWhjLVNUNGxjaXZ2b1dqYWktQXlNX2JB0gHnAUFVX3lxTE9SYXBrTjctdG84dC1tT0xTSHhQUENzWTdXWFdMZ1pjMnpaV193SVNwTEhkNm9Za21lM25WSlB1RFVOMy1hMzVSVlhsNUdNbm5ibUtpYTh4MTdCbF9WRE40NnhrV2lpOG84d3pNTURGU2FxVWx6dGVHS2dUQWR4SVZaNW9Jb2s3WExqWFRSWVRZc09lV3N3eV81eHZTRkhHYlp3ZGpnSUFMaU40aWdRQkU0eUpnNWhsM1p4ODg1aGlkcXlFTEJOWmN0dk1SN0w5STBfZndWZmhBODE0NFNmeVFnNmxJQ0Z3NA?oc=5",
    "published": "2026-12-14T11:06:20+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1138,7 +1138,7 @@
    "source": "Bhaskar English",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTzRfcFpBNV8wbEsxYlBzQnM1MUExXzRmU3Rwd0tZQVNRWE9NMWtOX2g3aHV4czZ5TzlIbkZ0aVh1ek5odTdSS0NINGo0Tk1fLUxBX0lhQ3JOMEtQUmE2bjhNUE1tRDZRZE8wV29QYVM1eDd0bVZITGNrRUxZcEtlLUVKM3lSYlRXeXk0SDUzNXhqamRRWXFxSFk5Y1BfeXhuRzZzVEkwVngtYzBOWDRZS1lWS093cnRtcm5CRF9yd09mSUZJZG03RWtn0gHPAUFVX3lxTFBvTWJvME1PSTc2UjhwWVpacU45UjM1LURkRndFX0xGcENnSWpTSnE0WDBoLTgteElfQW9LN2tfeEQyZVE3Z0RYSGMyaVRGMzBsaHd2M3poaUVSMWpSeXJlUHlhMzlaYlhpbjIxbmVIV3RFNk5tSWVKclNQeEVXWGZKdm4ybzN2VDFZczZjU3dnQ1VrbEFmSGdxUmVfUElZSG1QTnlScTRtYVdqeFd4R3BFTnpvVEp0TkZ3VGJoc2xaNl9Pc25BcmQydjEteVZWSQ?oc=5",
    "published": "2026-12-14T11:05:45+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -1147,7 +1147,7 @@
    "source": "Jagran",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQX2gzS2tvS0ZMNGg4MUZOUUhsVEhteGl4NkM1Ry10WnUyWjJ5bUFWakt5TlhNalVTOHNkdkNiaUtYXzY5SXpad1JfMVNwczVjdldnSnJTWm8tNi1nNjQ3cU91Q1FTMk5UUl8xZHBDc1NUYlhtUm9Lc0x5TnZuODlwU1dNbU5ZLVluU0JMVGplOFNYYnI4Nm5iOUdQY04xVjk3M19uUHpUSkhLNE5rbkhKbk50VDZJRlo4akZvLUJQQnM2UmtXRndLV2Y5cncwRmhQVFpFSFRiT1ZUVUdKUWk0STRGVmw3ZEZxanpRTEZR?oc=5",
    "published": "2026-12-14T11:05:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1156,7 +1156,7 @@
    "source": "NDTV Sports",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdE1oN1pybTFDd2FtTkJhQy1tSEsxek9oQmdRcG41a1IydHJydWpTSm9QMXJZRjNXRnpPRFFfV3RvLTh1U01BbFhEbWJDZGdMeC1DcHN1MUx0ZXFoLURuNDZpaF93UTRrUzV6M3c2YzJjRjhyNHllR05XS3B5WVU5MnBzTGUwNWdiV0FqOUM0TnJSc1BVOEpSWmpjWUI1dUtkZmdZVlJiTFlSUzh6ak9OU1lZSFNmaTVmS2twQThmc2xZZk9iVHN1ai1xV0VyUQ?oc=5",
    "published": "2026-12-14T11:04:56+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1165,7 +1165,7 @@
    "source": "Firstpost",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGZqZ2dEc09OTTNHbnFfR1d2Z0hZQWFuRW9sdml3NkNiQ1dQaUVqaFB2Q25DcVdRYjM4c21IeVlmUm5Ec0MwNkM0MndsVmhVeW8zX1MtdXotSGRZakR3YkFTdjQtQzkwQ1JqOXRXVjd3SDlKMjZpYkhVOVc4VXljd0R3aG52dnhfX0t2RVYxLTlhUEh5OEpjYUVjb3hINGlrNldMZV9TcnZtelpRbnfSAbMBQVVfeXFMUEp4dWJDM2d4MzBPN2RMbVRJN2NLcEoyZ3d0dVhjZjJTQnk5ZG4tSmVoNEFoUVBWenY5QXFGZzkzUXBkUTh1QUt3WVY5MmNwSWtGR0RYREd5ZlVENGRDemREUzcxS1hBa0dpdnFNMXlnMm9UMVp0aDRYNXZUam02VGxEWnROQ3VSaEc3MXdPVU5WazBDa1NURWh3b2tqMGF2OEhGTzB5Q1JYaTNtZjFEWGNhSUE?oc=5",
    "published": "2026-12-14T11:04:27+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -1174,7 +1174,7 @@
    "source": "Asianet News Hindi",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa29VWlZxTGpVVDJKRlhJeFRHbTk1TDZZd3oxTTQ2SjZJUVg0VVdLOXBzclFZcmsxR1hjNkc5TkRTVW9vdzFNUDRaRVo4alhJVHBpaE5oREo2bmRaRUF1b2I2amhENFdQUFQtcXJNRjB0cC1iTXNxRWZtUGQtQlVqMXpxRHdCZzF0UkJMSDBkZzF4RHZja1g5b25lTjVKYlVmdHBDSFU1VTkwekljRTFBZ2QyUmRhSTc2ZWw0S2dndnZ0NC1nVmo3MURBU2dEYVA5OVV6YdIB1AFBVV95cUxPa29VWlZxTGpVVDJKRlhJeFRHbTk1TDZZd3oxTTQ2SjZJUVg0VVdLOXBzclFZcmsxR1hjNkc5TkRTVW9vdzFNUDRaRVo4alhJVHBpaE5oREo2bmRaRUF1b2I2amhENFdQUFQtcXJNRjB0cC1iTXNxRWZtUGQtQlVqMXpxRHdCZzF0UkJMSDBkZzF4RHZja1g5b25lTjVKYlVmdHBDSFU1VTkwekljRTFBZ2QyUmRhSTc2ZWw0S2dndnZ0NC1nVmo3MURBU2dEYVA5OVV6YQ?oc=5",
    "published": "2026-12-14T11:03:20+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1183,7 +1183,7 @@
    "source": "EkSukoon",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uc25zaS1jeTZSZlBXRzkweWY0b3VHTFJKVVd2YzlxY1p0c3NxRVZvVFVlSVktc0dVYVd4dkRFSWpqdG9pMUVOMXBJdnFqTGRGeVdpWTR2SE9HTmZ6QW05M1hEU3hhQy1xbmJuNw?oc=5",
    "published": "2026-12-14T11:03:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1192,7 +1192,7 @@
    "source": "The Hindu",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTEp0NTZTU21vN2dtLWpHZHJ0dU03cy1VTG91Yk9kMHZjbkw4RWxnM2xfSFdUTjAxUUFqV3B6amYzdGF4Q2NraTdWMGt3ZEQ1RHZRMVhHZDF4aEFuUDdYcGNpUG5WMGxxcXhOUnZFMnFvYlhEd1hFZFBab2oxQVFob1NHVDdsX1A1ekhVY21hdTZSUWlOYVBNanA3MWI1UkpqX3dMWmI5TWlWaEFlV3dKVV9IaGFxNjNFZGVkZERWY3hOZXhjbFFSRmpidGNnd9IB1AFBVV95cUxOZTV5SkVJbmlxbWRfUGN3YUxraDVVQlhiclcwTzFtYWxYYk12Yk02V1czalR1SFF0RUlVdlloZWVxejNRamU5ZS1SdTRQcEZwNjdyVmEwN0F5NmNJYzV5Z2JBLWFjSF95UXRwc2h0bG40UzJTNXBLbFdPZGZ1OWxxNVJYS0V3OVFnczlmU2Z2Rm5ZX0RmS2NBTXJrTEx1OHVtMWlub2ZnUmo4cWJfTGtRbzliSnBIY3NZb1RaT2VYV2dxUTVoRGJZaks1SndnaG04YmpYUQ?oc=5",
    "published": "2026-12-14T11:02:43+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1201,7 +1201,7 @@
    "source": "Sacnilk",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQX19USXZEb3dDWmEwczl6ZlBJOVgzeER5U3JkeGN4cEpXQUNEZkRfdnhBUnFKbHQtalotekl1emRQc1RwLWZzSnBLaXd4M1dUX2xxOWEwN2hBdUZOME43QmkyOEFGcFhZb05TbHBrbGlvVktOU1NFWnBEakZyQ0QtSElES0c2cFd2aEJLcHM3SXpTUEQwOTlZRDRfcjVNMTFUak9FSWZDTzIzcXVoSzl0dkQ2LV9CamRMWjFocFFwbW93ckhLdF8zczJwWjJfeU5ZVGhYTy1ZcjRGelpEM283TFVDek5MdVV2YzB1d0MtaVdETEhLR2NB?oc=5",
    "published": "2026-12-14T11:01:12+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1210,7 +1210,7 @@
    "source": "Bollywood Hungama",
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQR3dOYjlqVlBQLU5zVU43ODJSOFN6Q2tzRTF5UnNDUEc4aGJXQ1VOUVg4bkVfMGJrZi1xeTlQeG9xV3ZHSVVCeld6bk9hcGhwd3hya3N3RUt2RkxuS2hpMFVtcm1lbGg2ZVZWcVRraXkxVjF5UUpacVhSWXZwOHg0UktVdDVBam80Zkd4VG1HM2VVWHY3dGRrTjBheklGdVlDMWNCS3hvb2YwOWx5T3F4Vi1ybTA3N0M1SHVhbG5GYzNvRzRBdEVSVWt1MVZtUXU4Wi00QmdTa2pJSlBubDlpMmxpVW0tSlBUMmFWckdFeDhEQWRPekt3R1k2YnJ0Uy1QNVhGX1ljTnA?oc=5",
    "published": "2026-12-14T11:01:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1219,7 +1219,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNzltUkFDdlpyVXFQRmhPNDd1NkhrX05NRXB1VXRfZUl3ZmVGU0l5QzY3MVFnMURaX3hkS2hrQTJZdXJTM2ZJTFRFejFPNmtXWXg5d01kaS1ERVZaVVlRLW1lZFA2cjREVS1Fa2ZNYzZ4aDRrU053Z3hFS19lSDdNNUVEOV9QcDVpUmVMSXZUc25yWlViTEFQM2hPU0hnVU1WMVJtTnRURlRjWUhCQUZVN3BQWDNxSjd1YjI2T2Y1VVNKQjdmTU5j0gHOAUFVX3lxTE8tOEpPWmRyLWlDWkJNMHFKOEJhRnIxV1VNb180dVdfQjY1ZEtPSExETVd4aFdPdXpyaGFiR1gyeVdnTS1kU0F1ZGVFOG9JZHhEQklPUlR3dE5pYmowSUVBcHA2Vk1CUmxtcEJTZGdHdnA0UWFYZWNvdTdxUzdZTEtIWEJuVHNMVWJxWnJreGdNRjcxUlhJVG1UNHc3SVc0TUVxaWUzdE9JX1NwNndpc1owbDhSOUl5REZ6eHFjMHZaSmllS19qUk9BakRZMGR3?oc=5",
    "published": "2026-12-14T11:00:59+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1237,7 +1237,7 @@
    "source": "Hindustan Times",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYmJjSFp2ZG1pOVpqY1NJZDRNYWZ1bG05OG1hMWo1ZURxN2pxV0JvUERpekFIMVZiNnhod3NrWVVHWUw5ckpwbTI0cmJtY2g1OVp5T1pCWklEeGFGRHhDWGhqTWFlVGdxcFJyYkZGVXcybXVZRnlDdS1qeEpLc1NDSEFLeWlXZUhwV2tsd0k4ZktPYnV2R3preWg1cldfRnc5aDBBekU0NHlITTd1Wm44NUdVOTREVjdCS1R4TVM3NkRkY2hSaHNqbHRR0gHPAUFVX3lxTE5UMVFQSmJKaEYyLXJMejRtSTNTcmswNV9jUV9QMG8zS2swdmFsVG4tckFGa0ZQZzlzUTN0czcyTUwxZUdQajR6eXhETU04WHZmQTcyTlA4Yk9lS0lXNXBvbTh4SjBVMllVeURyMktieXB1d1ZsN0tLZk1iSnJIUmpaX2IzbnlkVkJ0LS15OFgtd25LSWx3Yy1aSE5SYjNUdEVzclVCYlRLWjF3U04xRllUd1pYb1BlSjhib0EyRHd6M0RvSnRHa21YQlM3SFQ5QQ?oc=5",
    "published": "2026-12-14T11:00:16+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1246,7 +1246,7 @@
    "source": "Business Today",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRmZjWHBHQW5CaEtJS01BR2N6UGtMS1N1WkxkT2MzSF9qbnBqMEZjbFMyallESlRyeXlzVHBabEt0NV9HNlY1WWd4anhTSG5Tb2NlTzFkTEFOaTFMVXdmSWl3UDFpYXdRUXYtRjNPY19iY3hmTWVRWHJqNHV0OFdqQVlnOGx3dlQyS2VaUUpjdW83UUZpaVlXNU9KcTJoVlJNRVBOUUNqVFl1dDhfWjIwNVV0eExHS2VJR2NSTEFZeVdNR2tyRUYtU1NZbmRZd0pLS1dIRlZLalJQWFhFdjdiTjYwd0s2d0dJSUN3VVIyWDFWYTFhakEw0gH3AUFVX3lxTE1GZmNYcEdBbkJoS0lLTUFHY3pQa0xLU3VaTGRPYzNIX2pucGowRmNsUzJqWURKVHJ5eXNUcFpsS3Q1X0c2VjVZZ3hqeFNIblNvY2VPMWRMQU5pMUxVd2ZJaXdQMWlhd1FRdi1GM09jX2JjeGZNZVFYcmo0dXQ4V2pBWWc4bHd2VDJLZVpRSmN1bzdRRmlpWVc1T0pxMmhWUk1FUE5RQ2pUWXV0OF9aMjA1VXR4TEdLZUlHY1JMQVl5V01Ha3JFRi1TU1luZFl3SktLV0hGVktqUlBYWEV2N2JONjB3SzZ3R0lJQ3dVUjJYMVZhMWFqQTA?oc=5",
    "published": "2026-12-14T11:00:11+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "te",
@@ -1255,7 +1255,7 @@
    "source": "ABP Desam",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa2ZMZUpZTEVOcTIwSlZ2eE1MZ08yaWZwQmRSLUtDOGtGOXl3RV9xalcxeGh1cmZ6RGhwUjZOalNGRUNMb3d3ZGQ1ZE9ibjFHY1F6OXBSdy1lUy15ZEc5MVFHWm5HT0dnVkM5UmhCMF9lZjN6amo3WnNqbGxxbkJXSm1xWUxHYndoVUg1M3JQNEE4cG56bFJHNTQ2WHZvdnc3a3VuNWFfOWVnbFNKVUZHa1Q3elhaTzDSAbwBQVVfeXFMTnNnM3RybXNEMUZMUmxvU1FSM0U4b0dFRXFUVjhZc0xJSWVHdDlzOExHRXBYWmF1WC1UcWxGOEZzd1hMU0NBbDE2Z3NIRVI3YjBiRkFzak9LZ256T3pfdmxxVzhxa2lWYmhoTEtzakhUb2x2NXp0UzY1OThVNU5JVHllU0VheFJPel9CaFl4Nm1JNjNDVVVOZF80NXJmcmJ4YmdOYlpORjVDY1NoVHdmMklSd2FrVzZjd2s3TV8?oc=5",
    "published": "2026-12-14T10:58:11+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1264,7 +1264,7 @@
    "source": "Pinkvilla",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUkpxaE1nTVktWFN6dTFOR1o1VEI2XzJvS3NjQkIweWtycl93c3MzWktlaXEtUzVFOV9RN0NPM2FaVnN5dWJBWklpakx3anVELXljakNxcGlvNkhfdFdieTBGelZzTGpUV0Rrc0h4em9OV0N0NnJob1F6dlhvNTFQSmRoZnRxZTcwaUZUcVFBTUVQcUFJbDJVWXZWX25NNUNucTJtNkgzSFhTcGdjNTg5YlpkRmpudGxwSE1leGdCbkQ2MHl3OHo1RmNKalBKVE1TNExzNHB2MGZjcDNaQlk5Vzd0ZDJja3BqX1A0SNIB8gFBVV95cUxQOVZsTU1kTnUyWE5UZERYSThuN2trLWdvc01tekI5a1FrSEhnajJ3UXpydGkyc2Vyejc2VUh6ZDN2QVg5S2ZmWnktWlR1STc3aEZnN3RVcEVUWXRJZ055SWYxQTJWZ0g3WUNIRzRfNE40VkppNGt0ZEZQSFU3aW81T3lVTlRwWVo1OEoxWkNRWi1ZWk5CN09JNWk2RmIwS3lsZWpQQ2lScHFhUXRqQWRQMV9yRkNaU0FYZ1lFbkdSQ1o0NXZBemNkbnQzUUFHeVJkZTR2X3JBVkRiTWRkVWo2UFVCejhnUTBZODl0ZXNNOTNlQQ?oc=5",
    "published": "2026-12-14T10:56:47+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1291,7 +1291,7 @@
    "source": "Koimoi",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ3QySGoycmFGLWJ5MVEtbGRJbm44NlpabWhpZXZnT3FkMTVudzJSV1ZmNFRueVZYQ19Rc2tmOWx2Z0NaME82OHhsZTdLdWVFc21VWjBJMkJaY1pKekt2V0FkRkQzRTFQdHRVbU1KcGF6WWJIZmlLLXk0U2RsYjRiWjhUUDE2alZJNHpMRHNEYlZSZ1c3VDYzam1kemI0OFlwRVB2d1JHdVR4Q3FRcVFzNTVMS3UyRHFGX0hHNHFJenFHbXZxeXc?oc=5",
    "published": "2026-12-14T10:54:15+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "bn",
@@ -1300,7 +1300,7 @@
    "source": "কালবেলা",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kMC1CWUVjWGF3Sl90RGFMTF9vRk9NLVgwNGVrbzRnd1RPb01RajhRQUl6R0ozdnpOMURob2JuRzNaRzhSbXVzYXJMUWZIWktsbU5NMnFDZkowT1dCS2MzUTJSZVg?oc=5",
    "published": "2026-12-14T10:54:08+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1309,7 +1309,7 @@
    "source": "Onmanorama",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMHFXOUNKcGRIZFVLQlc4Q2JyenlZN3huUE1HTDI0bm1rTW80LXRUSE5zX1RhMlpXX2t1cG01VDNRR1RoMVFQbFRTTjFhSmdlTVN0SkltdHlkQTFFVVRDelVfbUVvdmt3d3dfdjZqb202WFR3M3hrelU3b2NETkEtdjNTLWNseHdjR1gzTTZYTVU1YmpYYTY2NkVtclhQcnJBbkdj?oc=5",
    "published": "2026-12-14T10:54:03+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -1318,7 +1318,7 @@
    "source": "Head Topics",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IX2hmRTRTeFp5NDM0dEpHTWEzR21LMlZMaXVySjZmaHlUZ2pMX0RXUkc5S21DaFEyMXFCS0xpZ3oxaTZBV1RuNjRqSnZ5NHBHQUhMWlkwdVQwVUlkLVN1QkVRQk9sVW9MbF9Jdg?oc=5",
    "published": "2026-12-14T10:51:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1327,7 +1327,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQUtXdEJVdzR4WWNWSVB3QW9lOE5fYzdKQ01hS21xdmtXVUtZWjNSTnBhak1pWlppUTl2aEtQSGhYODlrX2syeFZTUnVpWWxaVUxVbTZlQVRHTzJKTU5pVUprSnV6SEVsUG1OZ2J4bE52LVJ2anNmaDVNcmNjdHJtUmJoaWNxdDJ5ZzRvNXlOT1VWWGJYaGs5dGcxSnZfNXRjNUdNSVNRcEpHM0JVc08xYXpBYlU2UEFobTViWnNSTFLSAcgBQVVfeXFMTWhQWjROd0t4UWgtNEM5eEk5VjZwOG5ydlNyeUtPaVdlT3FXRVlpbllUaG1EOVRXWFY1TzBSQkk2S200Z1hXVEtBajF4dkgxTlJSVzZUMGtyTms0NnQ3Q0RVLU9GNm1Ld3d1b3d1Y3U1Yms1YjdVOHJLc2hQNVpCaHJHZzQzYTg4MXpuSGVmZ0JUaWRqM01LMmRVbHJUVllURmtHdmF6Zk5JaHlMSkxNVkRCSkswS1VmYkhvY2pBQkY2R3UyYTJUZmw?oc=5",
    "published": "2026-12-14T10:48:39+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1336,7 +1336,7 @@
    "source": "The Hindu",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOFpmVTNpNmxJRXZLa0RuNl9HcFFFSWtOeHFLeW1faHNJR3VCUG9EZkVWSEppWUpBUWpnaEJQRWI4bkE5eGw5R0ZzMTlQTDZRWG14YWtVZ0VCdDdDOWFtb2RyWjZhQzV5QkhmRld4N0dFRTdjRWIzR2hMaWJRaWJyaVdGRmJxUHVmNnRlN0hoY3RDX1RETUZWRHo0cVF2MG5UTWNrZWtPNkEzMXIzOUlWdk1FZUNRYkF0Mkt2WGctOVlyU1lpdWE5R0k5aUw5cmFS0gHXAUFVX3lxTE4wT2xjVG1UV2FZdUJNTVoxVzE5S2JLdldwb1Q5Qlc4WWEwZ05VRk9KT2ktYmg3eVlGb0VEX2R6Z1RSMGFTcW5yUDBtN3UzT2VlakVWSDdObTNsQlZvcXhzZUczbUJRU3NoZWhScjh1SjhaZV9KVFZuNUQtbkV2aUg4Tm1ZTi1ZZ2ZFZHdJWW1UZy1uNUVUM2taaDdYdFNFUnc1Wl9BTk0tR3laenFNcXlZcXZudUEyWk5KMmFIWXJfN0ZyYS1QcU5Qd1NWTlYxbEN0X3R1RFNj?oc=5",
    "published": "2026-12-14T10:48:25+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -1354,7 +1354,7 @@
    "source": "Bollywood Hungama",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbHJBaG5wZ2RzY0RjZDJiTTRwVHFNMUNxUkNpZF9HaVBvdVlqVC0wd1g0ZzBQTjVGbzdkM3ZVX1E1RjluSjR6YXpvdV83STBpaVNuQUswSUQ3MEg2OG15MzNBVVREN1daVjM3TDc5MGxPRk9ZazJXS2Z1ZGRpNGRFN1ROVTR5VEpUeXlhUTVKZGg?oc=5",
    "published": "2026-12-14T10:46:06+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1390,7 +1390,7 @@
    "source": "Flickonclick",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwNXZtV0hXQkp5ek9QbEhqX0lXcGRNSWxjS1YxcDB0WEY3OTZpT0NiZWNzRERDeWtobnU1d3hwSC1KM3Y0VkphX3p1eHZBT2Utc29PeUpYWndQcTd6OEhxZVQ3YUhiVWttTURabHdaV2pxeldHdTRoZQ?oc=5",
    "published": "2026-12-14T10:45:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -1408,7 +1408,7 @@
    "source": "Esquire India",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcmM3a3Nhby05VTUyVGhaeHZxOFo3NzRYQ212bFpkUWN6MGJ2enBKUDZXYnF3d2lkaEUxZkZPcE1GUTdLcDQweVcyNGt1OF96WWh3bUxJd0RCMTVGVVRWVGhtQnF0MEJETXNVdlhXU0lkeEhWdERYUmZ4Y01taFpQQkdSbjhqMkEzOUZKWGNDV0FEZVNnbXJaU3JWNjM2U3lES0prY2ZuQUhYdk1lYnhiQkR4eWh3Y2dpUXJsd21ZelBGOXNyLWMzalNmdmNDNkI1c05mVjdDUVdrVk5OQzQ1Ti1WM3JhaXR1ZjRJaEtzeURrdFZXT1lv0gGEAkFVX3lxTE5pX3l3cjluV2ItODVJcTl3UGp0eGdHcF91ZmlBTHo4X2JOOVN2dy1lTGVvS0otVENEaFJySnRDOTVlWHdYWEE2VWhWaUEwdG5pelVyUjZPTm5ucWtSNVlub0ZadUl6RUZoQnFsTGhVTlFMd3RjcERhaGtfajhUbjZ6dGd6RkNQajZpRW9HdU81c2c0NnZLU0dMdGFfOS12OTZ3ZUVKcEp3MndZRUtfSXdSTWdfUWIzcmRVb2Nzb1NFNFRCLU81NnFwd2M4M0tjVjJHcXp0STlsc0MwY1o2VDdnM0txeEtjeHVhSmZTWk96S0tmU3NRLTVOX1dtYWdiWmxaTmJT?oc=5",
    "published": "2026-12-14T10:44:15+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "ta",
@@ -1426,7 +1426,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcnpvWnp3SXJJQTVSSXNfYUJGQWJsUHhBZ1JTSE1QdlJmcjZtci1paFRCR212Zk40SlJkYVc0T3RxSE8tM2RsdjNEWkc1RVlRSlhNQ1NLbnFRaUJmWHNJMlhQZGhtLW84MHFlMzFuVkZPaG14RVJ0NXJ5NjhkUllIVkdtZC04Mml3VW9pdFROeVZpMjI5MG1mQ3lwYks1X1RyYTZUOE1YQl8zTVYtb3hENWRKQWh4WHNJUGduVEhyMnhQdWItcUZkdVZiX2hXQm_SAc8BQVVfeXFMUHJ6b1p6d0lySUE1UklzX2FCRkFibFB4QWdSU0hNUHZSZnI2bXItaWhUQkdtdmZONEpSZGFXNE90cUhPLTNkbHYzRFpHNUVZUUpYTUNTS25xUWlCZlhzSTJYUGRobS1vODBxZTMxblZGT2hteEVSdDVyeTY4ZFJZSFZHbWQtODJpd1VvaXRUTnlWaTIyOTBtZkN5cGJLNV9UcmE2VDhNWEJfM01WLW94RDVkSkFoeFhzSVBnblRIcjJ4UHViLXFGZHVWYl9oV0Jv?oc=5",
    "published": "2026-12-14T10:44:01+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1453,7 +1453,7 @@
    "source": "The Hollywood Reporter India",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVXZfYnhkMVluME8xQzhQa25LbG15N3h4bDVSR2pJOWxhbEFKX3dmLTE4MjlJSFdHbzctNjZWZEFTVEpCOGo3WFByOVYtUkhrTmRpcWIxcXA2dHNNWkFtUXZmdzh0d1ZvdmFucFJVUVoyYVpPeHVBbW5ndXE1UGVtdGNWbDZfYi1PMms2SWc3TkpGdmhscWJTQ1k5Z3l2cWZ0bDdRYXB3LTBJMkRaZEpCWWhUYkpRUG1DajNwVDhSeWQ2SjVPV2dXbEdRQWNCcGtLYjBiMdIB4gFBVV95cUxNMWx0MXlva1RXQ3VpVnFQbi1UODZrY0xFYWxXdkJ1YjR3R08teTQ5S3A2Wmp4dUJHMXlzVUl4U2xCLWEtTmFyanoyQVREVUJoUm1aUmhJWFdhNFJDNFN6YmY0eTgzdXpsRlNxSklSWXpjdk5vVllSbDlFOVZYUTEwcWNjY20xVU9wSVYxeXpvYVR2NV80R1Y5emNCNGFCbk1xUmthbmtKaWRScWdZZW5zdjdwUmdxdmUzMGVTYU5wV0o4Nm5mVl9uRWdvMlZVREt0eW1wdGdEd1BkZ3VJTGpTckd3?oc=5",
    "published": "2026-12-14T10:43:07+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1462,7 +1462,7 @@
    "source": "Bollywood Hungama",
    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNNzE4WTdrYjBWRjFZSXJrX3MtTWhmeTJtRklwM1BlTDFUdzlsMjZKcDYyWktHOVotdUh0QnZMaFVDYmp0UjBwSkw4MnowQmw1RmNUWm82Z1JiSFhyWHluRUFjd1BkUnB3Nm9abjM0a3dqWUtRejlVNzRUNkRENm1ua2QzZmJtdzdKRGg1UlJJZmR1RFYxUWJZTGRnTm9SYzZlRl9OLWVhRHpGc1FWUTRYUVdldWx1Y25Ob3JHbFZ1TkxzRTl5OXBWbFk4MEphWXhzSUNmaUtIX0tJWkZTdm9xQ1NUdjF6QlFsWUNETkJDRWlVMTZPRWVNOXVkY1RwMHZkbGJtenI0U01aVG00RHRPN25NMDNxQzlsdXlNb0hNUEoxaUhVbWY1adIBrgJBVV95cUxQZzU3Wnh1ZEk5VTRZNnJDT3kyUEJtOTNBSUMxSlJSQ196NW9sZVp1ZXFiRkd5SGdRLV8zb0VKVWtGNFJqSEhBck0yVllwSUVmdjBkc3Z1S3dIbENxd0JzU25tdVJQWDlQSi12WFQ4Z0Y1SjJISGtRMUNaQ29CZEwxRjRyNXpwVmdYdFZ2NDh1eTV3M2FJcWFxSElxcEVOb3dCdG40eUdJRFl3YjI4bHlnMTY2V0h3d2VfaklFNkhsWVBrSWx0dTlPRFNRWnhMdmY4d2FXbHVjNmlVZG9qQmxLcUMzNWNBRDMyQkExYTRrQkZTbXJHV21CNnZINGNtcDBwSXlZZDFCaTlPcWRGUDNfWHZoSDJMWE9tN2RSZUZOS3BzSFhicHgweFpnbkZEQQ?oc=5",
    "published": "2026-12-14T10:42:52+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1489,7 +1489,7 @@
    "source": "Bollywood Hungama",
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQc1ZPS3drY1N4SlNEcm9jQVQwSXVocHlUZjA5aEIwWXFxdTZHNHl4dnRzQkJtQkhRS0h5Vm02UTAtQ2EtbmJvbkZGMmNjVnBRZVg3NkdOMVNZaVBJWVRKSzNEaV9keHE5aG1XYWRRcGxrck96NlpCWGpYak1UZk4zelB6aHlEMXVQWnF3S2l1VW0xRmpzMHlWVEhKVG5EdHRaVDFseFpsZEN0NHlEQnVucG5COHBLa2xPWkFpTmRZQy0wOTdNaDEycVVnRWRwNmVQU2FOMHg1TklaZE5PclV4elgtMlhMSWVpZVcxM3lCTVJaYTVIdlFiS1R5LWM4WEFpQ1FRb1lIYmtSUdIBjwJBVV95cUxPSURpM3ZrQ1lhTjBoZ3ZEb09SSlNOT0ZvY3l5Zkdnc0htem5waUxHdnh2aUJEczVDQjZUUk9FeVN3LVNoblpVV3EwYS03UnlUVDIxNk85NlN4Vzl3OVk1YzZpTjlUaW1SekgyeFY3LTNFS19SV0hSTGxuUHVlQ3B0OU1BWWpIZENEWHJzRkJBZ003Vlk5VnltRVVtdXAzR0t1RFVwMjczcEJjWVJqNGFSamxVQ2NYRC1NWTZEaEVqeTV1aG5PMUhQdGk2ekxyek5rdEFZamFNSXZIUS0wel85dnlNX3JKc1JHRk84RVNsS3UxdGQ3VTVldU55VGdUek12WlV6bFQtNkIxdDYzTGNJ?oc=5",
    "published": "2026-12-14T10:41:22+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1498,7 +1498,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcDZJeDVtcmtaZDhuVktPRE4yQzFKLXdSeHUyWFVDRmZVYnJFY3JDTS1iaGp4Ni1sNmE4S3RuMDZhdDRqdHluYzdXWjVqYzFpU0tvRnpKRU1saTF2Njk2LXEtRkdFdEYxbEl4XzZoVjFuTVE0REJoQWh3aG11N1lJeGx0aTYwRTFxOWF1c1hMRnJuSEU5VTNNWGRJOHZ4eHFzaExkTGdfekp3elJWVXhCaEN6TUdmc1E?oc=5",
    "published": "2026-12-14T10:40:54+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1507,7 +1507,7 @@
    "source": "Sacnilk",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaUpzSzBNREwwdmdnTzZvRTY2Y2h3WEdqcV9DZ2I2QzdjREd5N29nbmhmWldYNjhlRndnUVJVeWZKY1NNU2hlZ3hCTnR3OUpwNS13OXpWd0dyUmFLVWNVSXJ4U3ZoSUUzSDE4S18xeFFxNjdHOTdsYXVYV2EzQ2Q5a1ZtVkEyamRCanZoNlIzeEZ4YnMwQjlENkFCRUdad0ZiQ19SV010RThzV28xM0QxbG1oaDF0VDZCeFFyN1dSTUV1QVJGcmFqNzltMXUydzNrTFE?oc=5",
    "published": "2026-12-14T10:39:42+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1516,7 +1516,7 @@
    "source": "The Hollywood Reporter India",
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNekRvZW1aenF0b1ZQYlRxQ0FHYjVlanJMNGJuNTh4OGJwNW9qbmlraW9WWDctcmFWdGlNNmF2d3h1WTRlaTRwRTZtVi1EZ08yeUJ5U3BfdG50eTFGUG83eTEtNFRXZ3M1RWYyTE1QM3lYUDRVVllpdGN0eGNadEI4Wkp0a0FRaWJuQkRlOEZuWkxiX0dmYjhTT1F1VWF0MnVuNGVOUUxTeVZwWU1FRWNwdDFBYVU2aEExNXMwejZDeGVqVllhWE1CNlQzbVFQZUZGbU0tZUt1bmQwaGx5MjRlemduU1VCRHplOEx3bUotY1NVRjU0YmZ3dHV5RE54UdIB_gFBVV95cUxNekRvZW1aenF0b1ZQYlRxQ0FHYjVlanJMNGJuNTh4OGJwNW9qbmlraW9WWDctcmFWdGlNNmF2d3h1WTRlaTRwRTZtVi1EZ08yeUJ5U3BfdG50eTFGUG83eTEtNFRXZ3M1RWYyTE1QM3lYUDRVVllpdGN0eGNadEI4Wkp0a0FRaWJuQkRlOEZuWkxiX0dmYjhTT1F1VWF0MnVuNGVOUUxTeVZwWU1FRWNwdDFBYVU2aEExNXMwejZDeGVqVllhWE1CNlQzbVFQZUZGbU0tZUt1bmQwaGx5MjRlemduU1VCRHplOEx3bUotY1NVRjU0YmZ3dHV5RE54UQ?oc=5",
    "published": "2026-12-14T10:39:16+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -1534,7 +1534,7 @@
    "source": "Bollywood Hungama",
    "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQUE5Kc1dtYWMya0V1cUZqUWgwdWRJcHlXNDg3VWowOTNIQmdMc3JMSUxBb3FiclE1NXZkamg3M3h4SmRTQzlPUlVoOFJPQ3VJU0w4QXp5ampmX2FRcGhoLVJWc0ZCWGhqWFRXdDQtVUNqcjVsWkxTaDE3VXZWeVdRRk1TOVdmLWM1b3Vlb0tndE9VZV9wcEpBZExGWW1MaUxOVXkxVnF6YXlPTWtrN3V6VXdGcTdZTVVqVmxhY1QxeUMwR2hPOEVnZ2ZrM052YV9weGl5SGhHU0pxX05BMjk1Z1dCQ2pycVh0NnRJN2xjY1AzeGJwWHVDQlQyaEIxTGVMakw2UllNd1AwNXYxMVhCYnBwWkFhcTFaRHBrQjlhdF9aTC1TS0M2SDJERjhhR0o2WmRoLUZJN1lDVjhrclRpSG1PYzc5Wkl0QURWcmFkbnI0RVk0Q0wxajJGQmlNZ19ldE1aRlpFZ9IB7AJBVV95cUxNci1NWDB2aXdPRm1aWXZSZGI0RXdUaTFOcFcyOVV6bWJUNzVFenpaTXR0anBOYnpLclZtamlEeDBCQzVEb19JRUg4QzYtY3M2TUlVTlNGZXpNS1Q0YUlWRzduT2NZZHZNdmNscDZiSWs2ZTdicVo0cXprWGx5R0xRYWxqVlpITV9WZEN5LU02QVpDSzNCTXk5N0NqaE5hbVpISUxtejdsQXpvN3oyRG1sMGNfcGx1ZFpPRThuRTQzdXpMSXVGSXY0RWVVbUptWDRJM0pjbVdaME5EQmlObVpkYl9HaFFfeTNoanJBNTEwNjVDY2lEc3RQV0FKZWdHR2FXZWFJMWxRTjZYSUxDcDZZTXBKcG1FNjh2d2ZnSWlTRERLdEo2QjllVkRFOC00bmtiVU16MmJITGIxcG82ckxpSkR0azQtMGVSSUhEcmFyakg5NWttbmlQelF3bU5BSGFleTBJeE1XeVc2VUtE?oc=5",
    "published": "2026-12-14T10:39:09+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1543,7 +1543,7 @@
    "source": "Outlook India",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMHhkZGpZdTAzUGJBQlJRclZ6UHhjb0lXWEJuS1FlbGJMcUZ1aHVYaGljXzlsaWh2bFF3UEJWd3RnNWRlWEJDejdtUV85ZkNCSzFTMHZtbTRPU1lTaDcxTmwzbld0YU5aczhVNjgzOXBiSDROUGdINThGUnlyRDFpaG55NUtqNkVES2dKSFhIek8xSm5rdzZ4RW5RbWN6U1Z2c3pCOHo2UmZJRzBBR19KSW43T1pZSndqR2g5WEltZ0dpRWxVRDdVMmdhUjHSAdoBQVVfeXFMTTRUZTRYQUVUUVFKbDNBbmJrOXc3NDFOdlpleVBpV2w2ZFoxNXc5WUxCY3ZYaDVZSHNSMjJzM0dnVzE0ajJHLWpQTXdrZ2REZ1p2WWZkYW1VTEF2LTRFdmxBUmhqZEM0d2xtNmlhTDFyU0ZsNDJPbVduS0NHWDN1T0R0c1hnb1RsQkZuRUVEaWg1WnBlY2pScUYwMU4zSVFHeTNWalJydmpISVRvRFp3NTFmWm1qaWRPUzV6M05yS2x1QkZXWGxPRDRwaXBfTGk4UzE1SThJeEJTQ2c?oc=5",
    "published": "2026-12-14T10:37:57+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "te",
@@ -1561,7 +1561,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT1VWdWE5Skd2V1ZYRGQxb08wSHl5SzdTSHJZaXJ1Qm5BWEs2dDFnQnVROGxDb3RzU1pLR1lwR0hWVGZTemt2LUptYlU1eWVrOGhGMG1DN1d4Q212bzB4R2hRT1Y2cW90eF94bVpRUmdRaG4tX3g2Rl9zN2pKamRQVjJZdElmczgyRk85dGNMQzJ4STByVmxOWEhPMDhrLTFFTEUta0N1UEpka2pMN0g2R2hVNGZwYlU2NkpIOTVsMUtmVkNsajBxRUExR1ZRcUllVDEwVlBBa0s4UEQ4US14UFIwYw?oc=5",
    "published": "2026-12-14T10:36:01+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1579,7 +1579,7 @@
    "source": "Sacnilk",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT1h1X2t2SVJzUnRTdTdZVnJ5c0ptbTFIcGEzQ3ZZaEhVQmVkWGJBUnRGSzRfXzIxUmhpN1B2OGg1b3otd1VaeEZ4X0g2clA0a0JOWlBuYWswWjBuY2VRVU5oOXRBYWNINmNVMkljdWtZYXlrbWNmX1V2UmFTR3QzbnZTQ3R1aC1wQzg3MHpEUFZUMGJJNDNaTExyaVo3TjE1bU5kQ2NzSHNSUnJ6WU1MdXM1NzhKZmRzNnU3cHB1UmhTM3ZpRHdyRFB2dEUyRTJDRkRVSzlWNkhNMXJRbWRUaHNEZkNyVFNMSWhocQ?oc=5",
    "published": "2026-12-14T10:35:26+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1597,7 +1597,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZVNGR0pnenBIQ3NYV0pRZjlNS0ItYk82YXlpc1RzVldXczEycjZsRHU1UmFkZ1o0THB6QlJka0dLOVpYYlFBRm1wZmtTdUJBajQzdDZfa2tVd3VhRFBUWktjNEk0LTBhZE15YUR6WHd5MEg0cGRVSGtaSTIzcm1BZjZKeE5vbC1Kb0tGUm9jaFNVQkhmNVFsUzlIdGdrRVdKVzloSUMzaTctcXc2UmliYlc4amRPOXAyUGdLeFdCZEo1dlg5dkpjSmlIdzjSAcABQVVfeXFMTjVidXJqZzF4eW0wN0piVXN0Q0xOU0RlV00xbmlMUTVzaTg4NnlOVElLOVZwOXBQNDVtUl91eDRIVDBOX3VEUDdJOThGSGprY2VMY2puOTNlOXMwLXA4THFwTmVEbUNLUkRJZm1mbHdkcDJ1cWE0dWREM3BTOWp2RzR3Z1NhT0d2Q0YyY3AyeVdacDJOZjNEQnZYTE03eXJNR0xkT1lOeXhlZmcwcUs1X011UHRBdGxpM2Jzc2FKRS1y?oc=5",
    "published": "2026-12-14T10:34:14+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1615,7 +1615,7 @@
    "source": "Dailyhunt",
    "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQZXRTMDBHWGNKVkg3WWVRZ2piM3V6NmJuWFpYdWYtLWRHNGN1cmV2eWdUZEt5clFWRzlDc2tuM0RpdUoyZWRLXzNvQWlNb2drNHZ3NDFmbHlsaS1ZcE9wUC0xMTQxNkEzNjd0U2d5V1ZSVmtSMjdYOW1VLXJpOHd4NHZmako4VmdnaW03d3k1M0VueThkRk9XU1QtQzRweWFaTDdneXNxT0o4ZTJmaDBScGFkdUJ5MGx5bWF5Y3luR1JCZDRVM3ZYRFN5Q2tCSVZDcHBqaVltU2g0NUdTR3NHMWRpVnBmUWFtZXhrd0lmbDBSY2czS0FodFYxOFhhbjNMcHg1WjlQdGtQMEdqVUd0X0F5S2tMckN2Yl9BVUk4OVl0ck9Fc082ZFk3VENucXBxa0hxTGE0MVZSMFZrZnVV?oc=5",
    "published": "2026-12-14T10:33:06+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1642,7 +1642,7 @@
    "source": "ABP News",
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNWmszRWdnWEZyV184MWxxbnVFNC1YenJPS0dCc3haNGtMdjNfTjFmbWlEN0N2MUpLVFcwQUVnNnlhMkVsQ3pSclNtQ01HSFd0NWVPdVU5cGJRT1daRU5nY0JfOE1FajRTbnpld2pUZWc0UVRsNW9kQmY4VjN4LS0tcXltTWZMQXg3VGoyZng1bnVuYVUwREUwWlo4X1VweU5mVXRZZ2h4RlZGRjZiUkkwak1UZWxXOU5sazlEbjdfSjFRNllGSERsNGRxUVhiSzFuVnlQSy1aZi1WLUdNMnJjSm85ZTJBRW9EZnNFbEZ5MXc3NFJNV0RfRm44Z9IB-wFBVV95cUxNWmszRWdnWEZyV184MWxxbnVFNC1YenJPS0dCc3haNGtMdjNfTjFmbWlEN0N2MUpLVFcwQUVnNnlhMkVsQ3pSclNtQ01HSFd0NWVPdVU5cGJRT1daRU5nY0JfOE1FajRTbnpld2pUZWc0UVRsNW9kQmY4VjN4LS0tcXltTWZMQXg3VGoyZng1bnVuYVUwREUwWlo4X1VweU5mVXRZZ2h4RlZGRjZiUkkwak1UZWxXOU5sazlEbjdfSjFRNllGSERsNGRxUVhiSzFuVnlQSy1aZi1WLUdNMnJjSm85ZTJBRW9EZnNFbEZ5MXc3NFJNV0RfRm44Zw?oc=5",
    "published": "2026-12-14T10:31:35+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1669,7 +1669,7 @@
    "source": "Exmouth Journal",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkVIaXEwUmFSdjNONHdrNHV5MTUxclFsOUxRSzZUMUduTnRyckk2R0h2eEJzWVVjWW1Ud1lqOWlnbnhDd2lDcDZ0SEJ3bDZHWGtVdS1FNkVMRjNpWXVvTXVBYTB1QVBJSWZtcTN1cG1lRW1WSndMUGZJdFdNQWI4SE9lVmpxc3BUWmp1SmpZeXh1QXhsUFJzSTNENWdoTkRsYTA0d0xIcWQwMDhQcWZz?oc=5",
    "published": "2026-12-14T10:30:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -1687,7 +1687,7 @@
    "source": "The Hollywood Reporter India",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOWpub0p3NjZqcU5yZmdFV1k5Y2VUZFJnTi1LX0M1MTlzdjVvTW9IbmQzYkRBOGhrY3REWEhNSFJTMkNwS3NHbzlDaUN6Nl9oaTdweDFZLUZVRGdZYk1FLVRtMThWdHBPazIwQ3JreGE5eU5wb0dvNHdUcEZBN0FKSTBkdEZZQUdpcU9PRHNJcXFLMGQyU2M5ajNWSVJMTXlPeWNhV1VQbzBTWW1Cejl6WHJlX2xCOFI0ZGxET2FqRlVTWlZ0bTAyUFBVOUdPV3B6RWZSclVOc2xrYWFjM3fSAesBQVVfeXFMUDlvZXV4bUxOd1owSi1sdW80VFNMN2ZxVHhfUlJhY0o5LWZSeTBtdzRrUXhIVTFyNEVmRHJQMlliand3ZWtKSi1zYUVQRy1PYlcyaHhtcnFxcU1sUDVDTjJKUnJfQmtNLWVvbHo3UnltLXRpQ0t4VmptV0R4bGItTXlaNHpIN1RlN0FfQmdnclZMWC0xMGZsU1dMcTRIVmRwc1FTRnBRemU1QW53WlZBZGlsSTFpbTdvYmNjQTU2RVg4RDk0MXhIMGV3OVpTX2VqNVdmV2RaOWFsQkdleXRzNFpsMGtmaTR0WTlCQQ?oc=5",
    "published": "2026-12-14T10:29:09+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1723,7 +1723,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPelNtS3FHdGdENWNKQk1DamtQZk15Y014anZRWGdoNk5jb0dYck1qRXFZM1c3ZUh3U2pJaVVyb1Y5cTRrUDljRWE5N3VuN25tbkZhUVowczdWUzNzZDhyWWRlWDBEU2w1eWY1cEdOcTdjanR3czZRYWxVcm5JZE0zbWtqSjQyNno0NzRjNFFOd2MxWDJJQkk5YThzLTd6ZnZTeVQ2WXY1X0l0VFVoMXBmcWVEajliVGU2SVJubENWVVJGQnVoTGZUdTFCamFGMmRnbUVzRXNaSS1EUGdyWTNSaktnWmZELUVTZXd6ZmRZNEZoaVdMeEtYS1RJdWJfaWhFUDJxd0wyRTJ2TmZucmdWbVJXMkd1WFNFVHhraDhvbHRlS215cm0xaXRxZF9OUkVvckxURFBjSzdxZTFPbFZMZmlGd2dTNjlJc3BpSzhNOTXSAdACQVVfeXFMT3pTbUtxR3RnRDVjSkJNQ2prUGZNeWNNeGp2UVhnaDZOY29HWHJNakVxWTNXN2VId1NqSWlVcm9WOXE0a1A5Y0VhOTd1bjdubW5GYVFaMHM3VlMzc2Q4cllkZVgwRFNsNXlmNXBHTnE3Y2p0d3M2UWFsVXJuSWRNM21rako0MjZ6NDc0YzRRTndjMVgySUJJOWE4cy03emZ2U3lUNll2NV9JdFRVaDFwZnFlRGo5YlRlNklSbmxDVlVSRkJ1aExmVHUxQmphRjJkZ21Fc0VzWkktRFBnclkzUmpLZ1pmRC1FU2V3emZkWTRGaGlXTHhLWEtUSXViX2loRVAycXdMMkUydk5mbnJnVm1SVzJHdVhTRVR4a2g4b2x0ZUtteXJtMWl0cWRfTlJFb3JMVERQY0s3cWUxT2xWTGZpRndnUzY5SXNwaUs4TTk1?oc=5",
    "published": "2026-12-14T10:25:32+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1732,7 +1732,7 @@
    "source": "Pinkvilla",
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTm1YWHJrRUpBSS1qMDZ6RFdYa0Zuay1jMnI2ZFljSWxkTEU0eEJUeUtVOVdDekRfUjBCZ3ZhVGlNTFNjZkRRa3JReWRZcUZNT3AyZUJUN3lLOTM5eGctVFJTbmFrVF9sUXJIQ3hOczhpTnlpU3RYdDQtQmtYLTRFX290WjdJTHZnNU9uQkoxR1lqR191b3JFSkE1QWxaaTNHTno0UlVZcmFMd0lqakRyM2pvVjRzWEp0REFJU0NYWW9Cd1RTeURIbzFNczNkS2pfUlNmVXJ6RnJBaXdrdDdZZUg1NkM5Y1hmNTFVamlqZXdkdVZwUjZoOHlfQdIBgAJBVV95cUxNRlh4SXNYNUUyY1B2NXdHR0JsUjhRb1g1T2tlSUV2TXN4WWpNdVBXenpCd1dQQUprT0hOUUZQcURvWUpRNHpJT0prZnVmUzVGMjFkZU1zM3hKWURicW1RbTkwRWZ4ekdxaW1BekozUS0yTVZVbjJYdTczc01BV3B3SDB1c2YzcXRvdkZMN2FMYzZUWnJqbzhoaGJuQmpmRVpzUWNrUFpPbjRsR3A1NTEyMnNOVDg3NnhRTk93SmVfSURKSEFWTGMyQ2JybmI5T2owTlJYSC1oVzdmVUZFTWtFVHJCZ19qTlhWMmI3T2JiMjBDNEVtUTBWZUIzX2V4Y1A4?oc=5",
    "published": "2026-12-14T10:25:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1750,7 +1750,7 @@
    "source": "The Hollywood Reporter India",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcFc2R0xmYXNSQ1RlTlcyVGUxeWUtWHRoUHNaWjZaNWNsNHNVdmhaNm5QZzFudUIwMC1CTDRpQ0Y1Nm1SWWloMnBZby1scEo3U0gwRGFVUVFDMkdlSVhEdkJvSENBdG41TlR6c05QMzlJZ3VIWE1nOTFGMEg5a3pXYnBNZWlsN2NfdE1lRG1NQzBVRVJla0xaNkIzNXp4ODFtWlJ5V0E4aXduLTNxYmpPNlhmb2NFY0JCa1JRYnczVFpmeVRhOHZEbkVVcGpWdnR2eDJDWUFhQ1VLWWNDdURLc9IB7gFBVV95cUxQLXh5eG1IeTlmMUF4MTBLZEx0YmNIZzdDN0EyQXBKXzRZUmZPbGlpTlJVUUVLU2tnWXUtb2RnUElfS2h6cWtHckd6N29VYWJNSEtnN3g4S0swWW1peHBwSFJpazhTSHBZT19FdFMwU2VpUEMzN3BZNnc3RzZlZjJrVjA5Q3F5QUs1UWRURWU0LUk5Z2ZRX0k0Z1pTZHNQS3VUbTgzSVBpSHF0eU5XSDNvSklGLU4zaFBEVkl0SGdZWnl0RHE3X3lKY3lLR05mRU5UUV9SSkhuMkREcjQzem9tOGdsOG9ESmoweFVteF9R?oc=5",
    "published": "2026-12-14T10:21:55+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "te",
@@ -1786,7 +1786,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcDB6M2JBLUVCT3NqMEJsX2J0TnVVTGdTc2phR0c4YnZ3Qm54UjdCdnZfMFNBQ1N2Vk9JRDhnaVZFRjl4RkotWjF1WldwQ1BtVmxjUkdkSzljdVlGWEl1VTVKTURoRnpLeERmaV9aWGRUaWZDTVlCcGZWRXk5cnRXd0lWX3lfUWk4dG5SQmdCN1Z2NTdtZGhWc19QYVJLSDU5YkJHNTRSZlYyR0E3NXFMbmtzLXR0bFR1b3h4NzluTjIwVVdnRExfeGdKTFdJMVE20gHXAUFVX3lxTE1pV0Z5TzA2OEtwY3RXeE9DTXd2QTJpSTZRLWcyVFY3ZDRCamh2MFM2X0dFLXZLY3J2R0NIbTAxbXN2aGQzRUwxeUtTVmpaYWdNbzhnU3pNVXFETkVFQU9KNmpvUFlSQ3BYOUJ3V0F1aWtERHlsRUtmZ0R4cTBoRE0ybWtISGMyVm9GRml4WUtHRUs0RzRFWmVKQTdvREcyNGRsMmpMaEhQY3J5ZFlYTy0yaG81dXZIRDdjWllNMFlHMFhZQjVlaUVqR0xpaExZSXJlamVTSTVj?oc=5",
    "published": "2026-12-14T10:19:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1804,7 +1804,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWnQwMDllOTM2WGk0SDdxVEJ6alZjWXVYZU9QTWZjcnBwZVZ2V3NVMW1HUVZfS0xUZFlpSkoyd2tUemJ0ZmI1Rm9tbklHOGZCZjdQbVowVUJCVTlRRzlidG9VbGVybWxaU193Qy1OcE5fT3NNN19SSGV1M3ktVEp1ZEFyeG00WEl5Ty1zY2Jubk9SeTRtWEVmNnNFVTFVd28yd2lNWVVwczhPTDFKR1VSTEZ5ZEk2TjBocVgwSjNGWDFoWXE0eG80MGVzcHRPN1dMZ09Fa3czWHZ5YmtpSlZEU2trRWlJZw?oc=5",
    "published": "2026-12-14T10:18:20+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1831,7 +1831,7 @@
    "source": "Flickonclick",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MUE9XLW1saF9pWnJxZmV5Z3hxS3lYRGhHZ1AxMEVRX3hQcDlkcHdrXy1Ia3Jtb1o4VzJBUWpCME5VaVc4TzJFZGQ2UnV3QnNGRzRPXzRBNzdIb0xTRmUtSmlXTzVBMmF3TnNqZE1BdEY0NFpDSnBWRDlWMVI?oc=5",
    "published": "2026-12-14T10:15:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1849,7 +1849,7 @@
    "source": "Sacnilk",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaWZUSGp2Wmdncl93cjVRYXFfdUxEUVVSWFFLTFQ0Vk05NWhDaFNVdUdLRkxDWnU0NDZ3UEV6NDliVXp0SkpVeHpvcTlVa0tpZWxGTTl0WXM1RllDR0I3Q2p3bHBaSC1jZjFqb1RhTlFtQ3ZyODg0Xy1zYkQ2ZWFqYndFWG9lTjlicF9MOFBwN0pwa3NCNmlPQmVPT3QzbW1TZmJHTTFkX1NrcjQ0VUl5S1NoYTlZcnJaRmNZbGl6UDhpazhoTDlKdWVfcmhLZEo3RnM5bWNKMFZuOENwMzNaQjFicw?oc=5",
    "published": "2026-12-14T10:14:40+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1876,7 +1876,7 @@
    "source": "NDTV Sports",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZmNuSWZQT1FtLTc5eWtaWEVQbTJLMGZqWjV3NWxqQmNfTVE4VXdEei1nUDZxdlJLRG1Bbm02ejBZd0x2dHl0Znk3QWJObmVHUUJpZW1tMkdrNlBuWVBZbFpsYmlHbkR4Wlo2cnlZSzNKVHZqcjRKaFFsZUZTZl9CT2hQdElYdTBPTWhIbEVHa3JZNS1JbHI2TkVlQ3d2dE9mNjFvdTNYR1RrSDZZb0lsaGVrZzMzR2Z5Z3JKMHk4OWlEdDUybnpjSnE4SGE4ZmhTRVJzVTVIQ1AtWUREVTJVUlJ4QVNOd0FxLUFQWUVLZU8?oc=5",
    "published": "2026-12-14T10:13:49+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1975,7 +1975,7 @@
    "source": "Sacnilk",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tXy03OVROb2JZUFN0NnFwek9qMVMyVl81Ym1oZVRCemRVOU5TUG9mMm1PbmpoNjlBeWt1am0wNnlfbUVoakpZRERuRmp4VEdvNkZ5QU82SXk0aTQyeWVaaTFJTGZ3TWdwc05MeHBHNzE2N1pa?oc=5",
    "published": "2026-12-14T09:59:37+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -2083,7 +2083,7 @@
    "source": "Tupaki English",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQUlhWmFCbVIwQ0QwZFBQN3NvX1ZiMEdqS0FoTE5QdXhBcHl1OXFwWnlSQnVXTF9XMG42d2piNlp3ZnpjNFI4cm1rYVgxUktyWExRTkwtNjRwdWU1dlJtRzY3cFMtcjJMX0V6M1VHdDdMY3pLaHd1XzZTQk9fcHdYR3l3OU05ZXk4b3hxSldxYzBsTTVGOGfSAZsBQVVfeXFMTmxwUWRZYXZ0bTh1aFJ5YlJOaWFlczgydDZoUzN2MlVERGFDV2hVRzJvbnJ5TDV6UWItUzJFOFNxelFXSnJFSzlVaUltNElJcDF3TDZsY0FtM0MzR3hnUlNLMWZqdDZONWtnSXBCNXl4V1B5bC10WDJ6aEF2SWUwRHl1RHUzUTl6U1hrTVhrdkc1UFBpZG52ZE5RMFE?oc=5",
    "published": "2026-12-14T09:50:30+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "te",
@@ -2110,7 +2110,7 @@
    "source": "Sacnilk",
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPU2hQNjBLb0lWWERVUVoxb0gwQnBNNU16TU11UFhWenlsc3NVX1NqeUVIZEo1QlhWUktpTmpjTVhMbEdMSU9WRXE3R3BIWmV4NGROR0szMjdOSEpWZUVCRE9Za3B2MFdsYkJHdERZaWh2RlpyQVQ5MklUdlJnYlp1VDVoOWtwUmZXejF2QmdSbE1XTUFmemtHbjROeHBvOWxsemEtb2I0LTMwZUg4ZUUwN1htdGI5ZVVmWEcyRFBWQUZXek91bmJPUHRSdDRBRjh3Z29OdGFjTnNQUGc0QldlN0xCd21XQU5tYkVOQTln?oc=5",
    "published": "2026-12-14T09:45:39+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -2474,16 +2474,529 @@
  ],
  "x_trends_in_by_hour": [
   {
-   "at": null,
-   "trends": []
+   "at": "2026-12-14T12:18:11+05:30",
+   "trends": [
+    {
+     "name": "WhatsApp",
+     "x_search": "https://twitter.com/search?q=WhatsApp",
+     "tweets": 257016,
+     "rank": 1,
+     "new_this_hour": false
+    },
+    {
+     "name": "#Meta",
+     "x_search": "https://twitter.com/search?q=%23Meta",
+     "tweets": null,
+     "rank": 2,
+     "new_this_hour": false
+    },
+    {
+     "name": "#Meta",
+     "x_search": "https://twitter.com/search?q=%23Meta",
+     "tweets": null,
+     "rank": 3,
+     "new_this_hour": false
+    },
+    {
+     "name": "#FacebookDown",
+     "x_search": "https://twitter.com/search?q=%23FacebookDown",
+     "tweets": null,
+     "rank": 4,
+     "new_this_hour": false
+    },
+    {
+     "name": "#IndiGo",
+     "x_search": "https://twitter.com/search?q=%23IndiGo",
+     "tweets": null,
+     "rank": 5,
+     "new_this_hour": false
+    },
+    {
+     "name": "#GrowthWith_CapriGlobal",
+     "x_search": "https://twitter.com/search?q=%23GrowthWith_CapriGlobal",
+     "tweets": null,
+     "rank": 6,
+     "new_this_hour": false
+    },
+    {
+     "name": "श्री गुरु तेग बहादुर",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%97%E0%A5%81%E0%A4%B0%E0%A5%81%20%E0%A4%A4%E0%A5%87%E0%A4%97%20%E0%A4%AC%E0%A4%B9%E0%A4%BE%E0%A4%A6%E0%A5%81%E0%A4%B0",
+     "tweets": null,
+     "rank": 7,
+     "new_this_hour": false
+    },
+    {
+     "name": "Meanwhile X",
+     "x_search": "https://twitter.com/search?q=Meanwhile%20X",
+     "tweets": null,
+     "rank": 8,
+     "new_this_hour": true
+    },
+    {
+     "name": "Mark Zuckerberg",
+     "x_search": "https://twitter.com/search?q=Mark%20Zuckerberg",
+     "tweets": null,
+     "rank": 9,
+     "new_this_hour": false
+    },
+    {
+     "name": "राष्ट्रीय ऊर्जा संरक्षण",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AF%20%E0%A4%8A%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%BE%20%E0%A4%B8%E0%A4%82%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3",
+     "tweets": null,
+     "rank": 10,
+     "new_this_hour": false
+    },
+    {
+     "name": "धार्मिक स्वतंत्रता",
+     "x_search": "https://twitter.com/search?q=%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%95%20%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BE",
+     "tweets": null,
+     "rank": 11,
+     "new_this_hour": false
+    },
+    {
+     "name": "Holistic Health",
+     "x_search": "https://twitter.com/search?q=Holistic%20Health",
+     "tweets": null,
+     "rank": 12,
+     "new_this_hour": false
+    },
+    {
+     "name": "Wellness Tips",
+     "x_search": "https://twitter.com/search?q=Wellness%20Tips",
+     "tweets": null,
+     "rank": 13,
+     "new_this_hour": false
+    },
+    {
+     "name": "Miami",
+     "x_search": "https://twitter.com/search?q=Miami",
+     "tweets": 177383,
+     "rank": 14,
+     "new_this_hour": true
+    },
+    {
+     "name": "सिख धर्म",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A4%BF%E0%A4%96%20%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE",
+     "tweets": null,
+     "rank": 15,
+     "new_this_hour": false
+    },
+    {
+     "name": "श्री अमित शाह",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%85%E0%A4%AE%E0%A4%BF%E0%A4%A4%20%E0%A4%B6%E0%A4%BE%E0%A4%B9",
+     "tweets": null,
+     "rank": 16,
+     "new_this_hour": false
+    },
+    {
+     "name": "Downdetector",
+     "x_search": "https://twitter.com/search?q=Downdetector",
+     "tweets": null,
+     "rank": 17,
+     "new_this_hour": true
+    },
+    {
+     "name": "बड़ी तकनीकी",
+     "x_search": "https://twitter.com/search?q=%E0%A4%AC%E0%A4%A1%E0%A4%BC%E0%A5%80%20%E0%A4%A4%E0%A4%95%E0%A4%A8%E0%A5%80%E0%A4%95%E0%A5%80",
+     "tweets": null,
+     "rank": 18,
+     "new_this_hour": true
+    },
+    {
+     "name": "Kotak Mahindra Bank",
+     "x_search": "https://twitter.com/search?q=Kotak%20Mahindra%20Bank",
+     "tweets": null,
+     "rank": 19,
+     "new_this_hour": true
+    },
+    {
+     "name": "Tim Cook",
+     "x_search": "https://twitter.com/search?q=Tim%20Cook",
+     "tweets": null,
+     "rank": 20,
+     "new_this_hour": false
+    },
+    {
+     "name": "सिख पंथ",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A4%BF%E0%A4%96%20%E0%A4%AA%E0%A4%82%E0%A4%A5",
+     "tweets": null,
+     "rank": 21,
+     "new_this_hour": false
+    },
+    {
+     "name": "सुंदर पिचाई",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A5%81%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%AA%E0%A4%BF%E0%A4%9A%E0%A4%BE%E0%A4%88",
+     "tweets": null,
+     "rank": 22,
+     "new_this_hour": false
+    },
+    {
+     "name": "शिखर सम्मेलन",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B6%E0%A4%BF%E0%A4%96%E0%A4%B0%20%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8",
+     "tweets": null,
+     "rank": 23,
+     "new_this_hour": false
+    },
+    {
+     "name": "43,878 Cr",
+     "x_search": "https://twitter.com/search?q=43%2C878%20Cr",
+     "tweets": null,
+     "rank": 24,
+     "new_this_hour": true
+    },
+    {
+     "name": "निर्मलजीत सिंह सेखों",
+     "x_search": "https://twitter.com/search?q=%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%B2%E0%A4%9C%E0%A5%80%E0%A4%A4%20%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9%20%E0%A4%B8%E0%A5%87%E0%A4%96%E0%A5%8B%E0%A4%82",
+     "tweets": null,
+     "rank": 25,
+     "new_this_hour": false
+    },
+    {
+     "name": "Arattai",
+     "x_search": "https://twitter.com/search?q=Arattai",
+     "tweets": null,
+     "rank": 26,
+     "new_this_hour": true
+    },
+    {
+     "name": "Black Box",
+     "x_search": "https://twitter.com/search?q=Black%20Box",
+     "tweets": null,
+     "rank": 27,
+     "new_this_hour": false
+    },
+    {
+     "name": "Andy Burnham",
+     "x_search": "https://twitter.com/search?q=Andy%20Burnham",
+     "tweets": 29946,
+     "rank": 28,
+     "new_this_hour": false
+    },
+    {
+     "name": "इलेक्ट्रिक कार",
+     "x_search": "https://twitter.com/search?q=%E0%A4%87%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95%20%E0%A4%95%E0%A4%BE%E0%A4%B0",
+     "tweets": null,
+     "rank": 29,
+     "new_this_hour": false
+    },
+    {
+     "name": "रक्षा हेतु",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A4%B9%E0%A5%87%E0%A4%A4%E0%A5%81",
+     "tweets": null,
+     "rank": 30,
+     "new_this_hour": false
+    }
+   ]
   },
   {
-   "at": null,
-   "trends": []
+   "at": "2026-12-14T11:26:12+05:30",
+   "trends": [
+    {
+     "name": "WhatsApp",
+     "x_search": "https://twitter.com/search?q=WhatsApp",
+     "tweets": 170752
+    },
+    {
+     "name": "#InstagramDown",
+     "x_search": "https://twitter.com/search?q=%23InstagramDown",
+     "tweets": null
+    },
+    {
+     "name": "#Meta",
+     "x_search": "https://twitter.com/search?q=%23Meta",
+     "tweets": null
+    },
+    {
+     "name": "#FacebookDown",
+     "x_search": "https://twitter.com/search?q=%23FacebookDown",
+     "tweets": null
+    },
+    {
+     "name": "#GrowthWith_CapriGlobal",
+     "x_search": "https://twitter.com/search?q=%23GrowthWith_CapriGlobal",
+     "tweets": null
+    },
+    {
+     "name": "#AmitShahInUP",
+     "x_search": "https://twitter.com/search?q=%23AmitShahInUP",
+     "tweets": null
+    },
+    {
+     "name": "Instagram and Facebook",
+     "x_search": "https://twitter.com/search?q=Instagram%20and%20Facebook",
+     "tweets": null
+    },
+    {
+     "name": "श्री गुरु तेग बहादुर",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%97%E0%A5%81%E0%A4%B0%E0%A5%81%20%E0%A4%A4%E0%A5%87%E0%A4%97%20%E0%A4%AC%E0%A4%B9%E0%A4%BE%E0%A4%A6%E0%A5%81%E0%A4%B0",
+     "tweets": null
+    },
+    {
+     "name": "Holistic Health",
+     "x_search": "https://twitter.com/search?q=Holistic%20Health",
+     "tweets": null
+    },
+    {
+     "name": "Wellness Tips",
+     "x_search": "https://twitter.com/search?q=Wellness%20Tips",
+     "tweets": null
+    },
+    {
+     "name": "राष्ट्रीय ऊर्जा संरक्षण",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AF%20%E0%A4%8A%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%BE%20%E0%A4%B8%E0%A4%82%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3",
+     "tweets": null
+    },
+    {
+     "name": "Facebook and Instagram",
+     "x_search": "https://twitter.com/search?q=Facebook%20and%20Instagram",
+     "tweets": null
+    },
+    {
+     "name": "धार्मिक स्वतंत्रता",
+     "x_search": "https://twitter.com/search?q=%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%95%20%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BE",
+     "tweets": null
+    },
+    {
+     "name": "श्री अमित शाह",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%85%E0%A4%AE%E0%A4%BF%E0%A4%A4%20%E0%A4%B6%E0%A4%BE%E0%A4%B9",
+     "tweets": null
+    },
+    {
+     "name": "सिख पंथ",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A4%BF%E0%A4%96%20%E0%A4%AA%E0%A4%82%E0%A4%A5",
+     "tweets": null
+    },
+    {
+     "name": "Tim Cook",
+     "x_search": "https://twitter.com/search?q=Tim%20Cook",
+     "tweets": null
+    },
+    {
+     "name": "सिख धर्म",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A4%BF%E0%A4%96%20%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE",
+     "tweets": null
+    },
+    {
+     "name": "Andy Burnham",
+     "x_search": "https://twitter.com/search?q=Andy%20Burnham",
+     "tweets": 29592
+    },
+    {
+     "name": "Mark Zuckerberg",
+     "x_search": "https://twitter.com/search?q=Mark%20Zuckerberg",
+     "tweets": null
+    },
+    {
+     "name": "शिखर सम्मेलन",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B6%E0%A4%BF%E0%A4%96%E0%A4%B0%20%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8",
+     "tweets": null
+    },
+    {
+     "name": "Black Box",
+     "x_search": "https://twitter.com/search?q=Black%20Box",
+     "tweets": null
+    },
+    {
+     "name": "सुंदर पिचाई",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A5%81%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%AA%E0%A4%BF%E0%A4%9A%E0%A4%BE%E0%A4%88",
+     "tweets": null
+    },
+    {
+     "name": "G20 Leaders",
+     "x_search": "https://twitter.com/search?q=G20%20Leaders",
+     "tweets": 16962
+    },
+    {
+     "name": "अशरफ शाह",
+     "x_search": "https://twitter.com/search?q=%E0%A4%85%E0%A4%B6%E0%A4%B0%E0%A4%AB%20%E0%A4%B6%E0%A4%BE%E0%A4%B9",
+     "tweets": null
+    },
+    {
+     "name": "Mohammad Ayan",
+     "x_search": "https://twitter.com/search?q=Mohammad%20Ayan",
+     "tweets": null
+    },
+    {
+     "name": "रक्षा हेतु",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%20%E0%A4%B9%E0%A5%87%E0%A4%A4%E0%A5%81",
+     "tweets": null
+    },
+    {
+     "name": "निर्मलजीत सिंह सेखों",
+     "x_search": "https://twitter.com/search?q=%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%B2%E0%A4%9C%E0%A5%80%E0%A4%A4%20%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9%20%E0%A4%B8%E0%A5%87%E0%A4%96%E0%A5%8B%E0%A4%82",
+     "tweets": null
+    },
+    {
+     "name": "टिम कुक",
+     "x_search": "https://twitter.com/search?q=%E0%A4%9F%E0%A4%BF%E0%A4%AE%20%E0%A4%95%E0%A5%81%E0%A4%95",
+     "tweets": null
+    },
+    {
+     "name": "परमवीर चक्र",
+     "x_search": "https://twitter.com/search?q=%E0%A4%AA%E0%A4%B0%E0%A4%AE%E0%A4%B5%E0%A5%80%E0%A4%B0%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0",
+     "tweets": null
+    },
+    {
+     "name": "कन्हैया लाल",
+     "x_search": "https://twitter.com/search?q=%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%B9%E0%A5%88%E0%A4%AF%E0%A4%BE%20%E0%A4%B2%E0%A4%BE%E0%A4%B2",
+     "tweets": null
+    }
+   ]
   },
   {
-   "at": null,
-   "trends": []
+   "at": "2026-12-14T10:34:17+05:30",
+   "trends": [
+    {
+     "name": "#WhatsAppDown",
+     "x_search": "https://twitter.com/search?q=%23WhatsAppDown",
+     "tweets": null
+    },
+    {
+     "name": "#InstagramDown",
+     "x_search": "https://twitter.com/search?q=%23InstagramDown",
+     "tweets": null
+    },
+    {
+     "name": "#IndiGo",
+     "x_search": "https://twitter.com/search?q=%23IndiGo",
+     "tweets": null
+    },
+    {
+     "name": "Microsoft Azure",
+     "x_search": "https://twitter.com/search?q=Microsoft%20Azure",
+     "tweets": null
+    },
+    {
+     "name": "#GrowthWith_CapriGlobal",
+     "x_search": "https://twitter.com/search?q=%23GrowthWith_CapriGlobal",
+     "tweets": null
+    },
+    {
+     "name": "#HealingWithAyurveda",
+     "x_search": "https://twitter.com/search?q=%23HealingWithAyurveda",
+     "tweets": null
+    },
+    {
+     "name": "श्री गुरु तेग बहादुर",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%97%E0%A5%81%E0%A4%B0%E0%A5%81%20%E0%A4%A4%E0%A5%87%E0%A4%97%20%E0%A4%AC%E0%A4%B9%E0%A4%BE%E0%A4%A6%E0%A5%81%E0%A4%B0",
+     "tweets": null
+    },
+    {
+     "name": "Holistic Health",
+     "x_search": "https://twitter.com/search?q=Holistic%20Health",
+     "tweets": null
+    },
+    {
+     "name": "Wellness Tips",
+     "x_search": "https://twitter.com/search?q=Wellness%20Tips",
+     "tweets": null
+    },
+    {
+     "name": "राष्ट्रीय ऊर्जा संरक्षण",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AF%20%E0%A4%8A%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%BE%20%E0%A4%B8%E0%A4%82%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3",
+     "tweets": null
+    },
+    {
+     "name": "धार्मिक स्वतंत्रता",
+     "x_search": "https://twitter.com/search?q=%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BF%E0%A4%95%20%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BE",
+     "tweets": null
+    },
+    {
+     "name": "सिख पंथ",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A4%BF%E0%A4%96%20%E0%A4%AA%E0%A4%82%E0%A4%A5",
+     "tweets": null
+    },
+    {
+     "name": "Instagram and Facebook",
+     "x_search": "https://twitter.com/search?q=Instagram%20and%20Facebook",
+     "tweets": null
+    },
+    {
+     "name": "Tim Cook",
+     "x_search": "https://twitter.com/search?q=Tim%20Cook",
+     "tweets": null
+    },
+    {
+     "name": "सिख धर्म",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A4%BF%E0%A4%96%20%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE",
+     "tweets": null
+    },
+    {
+     "name": "Black Box",
+     "x_search": "https://twitter.com/search?q=Black%20Box",
+     "tweets": null
+    },
+    {
+     "name": "Andy Burnham",
+     "x_search": "https://twitter.com/search?q=Andy%20Burnham",
+     "tweets": 29252
+    },
+    {
+     "name": "इलेक्ट्रिक कार",
+     "x_search": "https://twitter.com/search?q=%E0%A4%87%E0%A4%B2%E0%A5%87%E0%A4%95%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95%20%E0%A4%95%E0%A4%BE%E0%A4%B0",
+     "tweets": null
+    },
+    {
+     "name": "शिखर सम्मेलन",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B6%E0%A4%BF%E0%A4%96%E0%A4%B0%20%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8",
+     "tweets": null
+    },
+    {
+     "name": "Saint Dr MSG",
+     "x_search": "https://twitter.com/search?q=Saint%20Dr%20MSG",
+     "tweets": null
+    },
+    {
+     "name": "निर्मलजीत सिंह सेखों",
+     "x_search": "https://twitter.com/search?q=%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%B2%E0%A4%9C%E0%A5%80%E0%A4%A4%20%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9%20%E0%A4%B8%E0%A5%87%E0%A4%96%E0%A5%8B%E0%A4%82",
+     "tweets": null
+    },
+    {
+     "name": "Dera Sacha Sauda",
+     "x_search": "https://twitter.com/search?q=Dera%20Sacha%20Sauda",
+     "tweets": null
+    },
+    {
+     "name": "Rehan Qureshi",
+     "x_search": "https://twitter.com/search?q=Rehan%20Qureshi",
+     "tweets": null
+    },
+    {
+     "name": "सुंदर पिचाई",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A5%81%E0%A4%82%E0%A4%A6%E0%A4%B0%20%E0%A4%AA%E0%A4%BF%E0%A4%9A%E0%A4%BE%E0%A4%88",
+     "tweets": null
+    },
+    {
+     "name": "Mohammad Ayan",
+     "x_search": "https://twitter.com/search?q=Mohammad%20Ayan",
+     "tweets": null
+    },
+    {
+     "name": "कन्हैया लाल",
+     "x_search": "https://twitter.com/search?q=%E0%A4%95%E0%A4%A8%E0%A5%8D%E0%A4%B9%E0%A5%88%E0%A4%AF%E0%A4%BE%20%E0%A4%B2%E0%A4%BE%E0%A4%B2",
+     "tweets": null
+    },
+    {
+     "name": "G20 Leaders",
+     "x_search": "https://twitter.com/search?q=G20%20Leaders",
+     "tweets": 16366
+    },
+    {
+     "name": "परमवीर चक्र",
+     "x_search": "https://twitter.com/search?q=%E0%A4%AA%E0%A4%B0%E0%A4%AE%E0%A4%B5%E0%A5%80%E0%A4%B0%20%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0",
+     "tweets": null
+    },
+    {
+     "name": "Ashraf Shah",
+     "x_search": "https://twitter.com/search?q=Ashraf%20Shah",
+     "tweets": null
+    },
+    {
+     "name": "अशरफ शाह",
+     "x_search": "https://twitter.com/search?q=%E0%A4%85%E0%A4%B6%E0%A4%B0%E0%A4%AB%20%E0%A4%B6%E0%A4%BE%E0%A4%B9",
+     "tweets": null
+    }
+   ]
   }
  ],
  "critics_youtube_48h": [
@@ -2630,171 +3143,6 @@
  ],
  "youtube_trending_in": [
   {
-   "id": "-VT5ynFP32Y",
-   "url": "https://www.youtube.com/watch?v=-VT5ynFP32Y",
-   "title": "#Video - जवानी प | #Pramod Premi Yadav | Hamra Ghamnad Have Apna Jawani Pa | New #Bhojpuri Song",
-   "channel": "Wave Music",
-   "category": "Music",
-   "published": "2026-11-29T07:00:19+05:30",
-   "views": 27846832,
-   "likes": 210736,
-   "comments": 4628,
-   "views_per_hour_lifetime": 76129,
-   "views_per_hour_since_last_run": 227534,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "xJpYNmc-lko",
-   "url": "https://www.youtube.com/watch?v=xJpYNmc-lko",
-   "title": "FOMO – Lyrical | Kaaka | Mega Star Chiranjeevi | Thaman S | Dhanush & Shruthi Ranjani | Bobby Kolli",
-   "channel": "Zee Music South",
-   "category": "Music",
-   "published": "2026-12-10T17:04:24+05:30",
-   "views": 15697946,
-   "likes": 103962,
-   "comments": 4823,
-   "views_per_hour_lifetime": 171156,
-   "views_per_hour_since_last_run": 203011,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "FC1m0rEJgXc",
-   "url": "https://www.youtube.com/watch?v=FC1m0rEJgXc",
-   "title": "#Video | गवानावा ना जाईब रे | #Shilpi Raj का आ गया लगन का सबसे ब्लास्ट | Gawanawa Na Jaib Re | #Song",
-   "channel": "Shilpi Raj Hits",
-   "category": "Music",
-   "published": "2026-12-02T06:29:42+05:30",
-   "views": 24650002,
-   "likes": 234619,
-   "comments": 4469,
-   "views_per_hour_lifetime": 83759,
-   "views_per_hour_since_last_run": 141540,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "yU4rV7mDBu4",
-   "url": "https://www.youtube.com/watch?v=yU4rV7mDBu4",
-   "title": "Parichay (Official Video) Amanraj Gill | Gauhar Dhillon | New Haryanvi Song 2026 | Nav Haryanvi",
-   "channel": "Nav Haryanvi",
-   "category": "Music",
-   "published": "2026-12-09T14:58:16+05:30",
-   "views": 4542339,
-   "likes": 67320,
-   "comments": 1109,
-   "views_per_hour_lifetime": 38553,
-   "views_per_hour_since_last_run": 106564,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "ZEF885v5IaU",
-   "url": "https://www.youtube.com/watch?v=ZEF885v5IaU",
-   "title": "Seet Lehar (8K Special Edition) - Filmy ft. Tanu Rawat | Haryanvi Song | Real Music",
-   "channel": "Real Music",
-   "category": "Music",
-   "published": "2026-12-05T10:00:11+05:30",
-   "views": 5175787,
-   "likes": 22867,
-   "comments": 202,
-   "views_per_hour_lifetime": 23657,
-   "views_per_hour_since_last_run": 72639,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "mE7r5QBqF7E",
-   "url": "https://www.youtube.com/watch?v=mE7r5QBqF7E",
-   "title": "नाच देख के Nach Dekh Ke | Khesari Lal Yadav & Srishti Bharti | Ft. Gouri Subba | New Song 2026",
-   "channel": "Zee Music Bhojpuri",
-   "category": "Music",
-   "published": "2026-11-30T06:30:09+05:30",
-   "views": 12495132,
-   "likes": 113835,
-   "comments": 13684,
-   "views_per_hour_lifetime": 36505,
-   "views_per_hour_since_last_run": 55084,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "Py9-VEEJiGA",
-   "url": "https://www.youtube.com/watch?v=Py9-VEEJiGA",
-   "title": "80 Lakh | Kala Dighal, Sweta Chauhan | Shiva Choudhary, D Naveen | New Haryanvi Songs Haryanavi 2026",
-   "channel": "Dhun Haryana",
-   "category": "Music",
-   "published": "2026-11-27T20:01:09+05:30",
-   "views": 6959936,
-   "likes": 23961,
-   "comments": 223,
-   "views_per_hour_lifetime": 17366,
-   "views_per_hour_since_last_run": 52596,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "srSGDJOz4BM",
-   "url": "https://www.youtube.com/watch?v=srSGDJOz4BM",
-   "title": "Alaakaa Loova (Tamil) Video Song | OM | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai",
-   "channel": "Divo Music",
-   "category": "Music",
-   "published": "2026-12-01T19:00:39+05:30",
-   "views": 20162746,
-   "likes": 125777,
-   "comments": 1708,
-   "views_per_hour_lifetime": 65939,
-   "views_per_hour_since_last_run": 49321,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "JkvX6SSC_ro",
-   "url": "https://www.youtube.com/watch?v=JkvX6SSC_ro",
-   "title": "Or Bta - Sintaa (Official Music Video) | New Haryanvi Song 2026",
-   "channel": "Hit Music Global",
-   "category": "Music",
-   "published": "2026-12-06T09:03:06+05:30",
-   "views": 24145428,
-   "likes": 188923,
-   "comments": 7456,
-   "views_per_hour_lifetime": 123355,
-   "views_per_hour_since_last_run": 34501,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "6UMPK2dBmUI",
-   "url": "https://www.youtube.com/watch?v=6UMPK2dBmUI",
-   "title": "Video नाच उठा के घघरिया | #Amit Aashik & #Srishti Bharti | New Magahi Video Song FT Anuradha Yadav",
-   "channel": "IVY Magahi Gaana",
-   "category": "Music",
-   "published": "2026-11-20T07:00:05+05:30",
-   "views": 8180991,
-   "likes": 43487,
-   "comments": 312,
-   "views_per_hour_lifetime": 14062,
-   "views_per_hour_since_last_run": 34382,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "OhikGwcLR2Y",
-   "url": "https://www.youtube.com/watch?v=OhikGwcLR2Y",
-   "title": "#Video - #Aashish Yadav | धीरे धीरे नाच | #Khushi Kakkar का एक बवाल मगही सांग | New Magahi Song 2026",
-   "channel": "Aashish Yadav Entertainment",
-   "category": "Music",
-   "published": "2026-12-03T06:30:56+05:30",
-   "views": 6286958,
-   "likes": 90292,
-   "comments": 6188,
-   "views_per_hour_lifetime": 23261,
-   "views_per_hour_since_last_run": 27837,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
    "id": "djv0XCcB9QE",
    "url": "https://www.youtube.com/watch?v=djv0XCcB9QE",
    "title": "60 Lakh (Official Video) | Masoom Sharma | Manjeet Mor, Vaishali Chaudhary | New Haryanvi Song 2026",
@@ -2802,40 +3150,10 @@
    "category": "Music",
    "published": "2026-12-09T17:05:04+05:30",
    "views": 61641924,
-   "likes": 211076,
+   "likes": 211077,
    "comments": 10323,
-   "views_per_hour_lifetime": 532747,
-   "views_per_hour_since_last_run": 25950,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "DPIbVhk-z0c",
-   "url": "https://www.youtube.com/watch?v=DPIbVhk-z0c",
-   "title": "EETHA - Joganiya (Official Video) Shraddha Kapoor | Ajay-Atul, Shreya Ghoshal, Ajay G,  Amitabh B",
-   "channel": "Universal Music India",
-   "category": "Music",
-   "published": "2026-12-11T11:00:03+05:30",
-   "views": 2029354,
-   "likes": 12473,
-   "comments": 431,
-   "views_per_hour_lifetime": 27502,
-   "views_per_hour_since_last_run": 24837,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "jx1mP3FBrlg",
-   "url": "https://www.youtube.com/watch?v=jx1mP3FBrlg",
-   "title": "#Video - भतार वाली माल - #Ashish Yadav ,#Khushi Kakkar का इस लगन का जबरदस्त गाना - #Magahi Song 2026",
-   "channel": "Rudransh Music Junction ",
-   "category": "Music",
-   "published": "2026-12-07T07:15:23+05:30",
-   "views": 2480892,
-   "likes": 61881,
-   "comments": 2308,
-   "views_per_hour_lifetime": 14296,
-   "views_per_hour_since_last_run": 23646,
+   "views_per_hour_lifetime": 532643,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
   },
@@ -2847,25 +3165,205 @@
    "category": "Music",
    "published": "2026-12-03T09:24:08+05:30",
    "views": 109665555,
-   "likes": 290702,
+   "likes": 290707,
    "comments": 58595,
-   "views_per_hour_lifetime": 410136,
-   "views_per_hour_since_last_run": 23328,
+   "views_per_hour_lifetime": 410102,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
   },
   {
-   "id": "HPC2jLnNR1c",
-   "url": "https://www.youtube.com/watch?v=HPC2jLnNR1c",
-   "title": "Asku Laska - 8K Video Song | Nanban | Vijay, Jiiva, Srikanth, Ileana D'Cruz | Harris Jayaraj",
-   "channel": "Gemini Audio",
+   "id": "xJpYNmc-lko",
+   "url": "https://www.youtube.com/watch?v=xJpYNmc-lko",
+   "title": "FOMO – Lyrical | Kaaka | Mega Star Chiranjeevi | Thaman S | Dhanush & Shruthi Ranjani | Bobby Kolli",
+   "channel": "Zee Music South",
    "category": "Music",
-   "published": "2026-12-04T18:00:07+05:30",
-   "views": 3113449,
-   "likes": 12585,
-   "comments": 137,
-   "views_per_hour_lifetime": 13261,
-   "views_per_hour_since_last_run": 18721,
+   "published": "2026-12-10T17:04:24+05:30",
+   "views": 15697946,
+   "likes": 103964,
+   "comments": 4823,
+   "views_per_hour_lifetime": 171114,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "JkvX6SSC_ro",
+   "url": "https://www.youtube.com/watch?v=JkvX6SSC_ro",
+   "title": "Or Bta - Sintaa (Official Music Video) | New Haryanvi Song 2026",
+   "channel": "Hit Music Global",
+   "category": "Music",
+   "published": "2026-12-06T09:03:06+05:30",
+   "views": 24148256,
+   "likes": 188924,
+   "comments": 7457,
+   "views_per_hour_lifetime": 123356,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "FC1m0rEJgXc",
+   "url": "https://www.youtube.com/watch?v=FC1m0rEJgXc",
+   "title": "#Video | गवानावा ना जाईब रे | #Shilpi Raj का आ गया लगन का सबसे ब्लास्ट | Gawanawa Na Jaib Re | #Song",
+   "channel": "Shilpi Raj Hits",
+   "category": "Music",
+   "published": "2026-12-02T06:29:42+05:30",
+   "views": 24650002,
+   "likes": 234632,
+   "comments": 4469,
+   "views_per_hour_lifetime": 83753,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "-VT5ynFP32Y",
+   "url": "https://www.youtube.com/watch?v=-VT5ynFP32Y",
+   "title": "#Video - जवानी प | #Pramod Premi Yadav | Hamra Ghamnad Have Apna Jawani Pa | New #Bhojpuri Song",
+   "channel": "Wave Music",
+   "category": "Music",
+   "published": "2026-11-29T07:00:19+05:30",
+   "views": 27846832,
+   "likes": 210742,
+   "comments": 4628,
+   "views_per_hour_lifetime": 76124,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "srSGDJOz4BM",
+   "url": "https://www.youtube.com/watch?v=srSGDJOz4BM",
+   "title": "Alaakaa Loova (Tamil) Video Song | OM | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai",
+   "channel": "Divo Music",
+   "category": "Music",
+   "published": "2026-12-01T19:00:39+05:30",
+   "views": 20167192,
+   "likes": 125782,
+   "comments": 1708,
+   "views_per_hour_lifetime": 65949,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "yU4rV7mDBu4",
+   "url": "https://www.youtube.com/watch?v=yU4rV7mDBu4",
+   "title": "Parichay (Official Video) Amanraj Gill | Gauhar Dhillon | New Haryanvi Song 2026 | Nav Haryanvi",
+   "channel": "Nav Haryanvi",
+   "category": "Music",
+   "published": "2026-12-09T14:58:16+05:30",
+   "views": 4542339,
+   "likes": 67323,
+   "comments": 1109,
+   "views_per_hour_lifetime": 38546,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "mE7r5QBqF7E",
+   "url": "https://www.youtube.com/watch?v=mE7r5QBqF7E",
+   "title": "नाच देख के Nach Dekh Ke | Khesari Lal Yadav & Srishti Bharti | Ft. Gouri Subba | New Song 2026",
+   "channel": "Zee Music Bhojpuri",
+   "category": "Music",
+   "published": "2026-11-30T06:30:09+05:30",
+   "views": 12495132,
+   "likes": 113838,
+   "comments": 13684,
+   "views_per_hour_lifetime": 36502,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "DPIbVhk-z0c",
+   "url": "https://www.youtube.com/watch?v=DPIbVhk-z0c",
+   "title": "EETHA - Joganiya (Official Video) Shraddha Kapoor | Ajay-Atul, Shreya Ghoshal, Ajay G,  Amitabh B",
+   "channel": "Universal Music India",
+   "category": "Music",
+   "published": "2026-12-11T11:00:03+05:30",
+   "views": 2029354,
+   "likes": 12479,
+   "comments": 431,
+   "views_per_hour_lifetime": 27494,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "ZEF885v5IaU",
+   "url": "https://www.youtube.com/watch?v=ZEF885v5IaU",
+   "title": "Seet Lehar (8K Special Edition) - Filmy ft. Tanu Rawat | Haryanvi Song | Real Music",
+   "channel": "Real Music",
+   "category": "Music",
+   "published": "2026-12-05T10:00:11+05:30",
+   "views": 5175787,
+   "likes": 22868,
+   "comments": 202,
+   "views_per_hour_lifetime": 23654,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "OhikGwcLR2Y",
+   "url": "https://www.youtube.com/watch?v=OhikGwcLR2Y",
+   "title": "#Video - #Aashish Yadav | धीरे धीरे नाच | #Khushi Kakkar का एक बवाल मगही सांग | New Magahi Song 2026",
+   "channel": "Aashish Yadav Entertainment",
+   "category": "Music",
+   "published": "2026-12-03T06:30:56+05:30",
+   "views": 6286958,
+   "likes": 90297,
+   "comments": 6188,
+   "views_per_hour_lifetime": 23259,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "Py9-VEEJiGA",
+   "url": "https://www.youtube.com/watch?v=Py9-VEEJiGA",
+   "title": "80 Lakh | Kala Dighal, Sweta Chauhan | Shiva Choudhary, D Naveen | New Haryanvi Songs Haryanavi 2026",
+   "channel": "Dhun Haryana",
+   "category": "Music",
+   "published": "2026-11-27T20:01:09+05:30",
+   "views": 6959936,
+   "likes": 23963,
+   "comments": 223,
+   "views_per_hour_lifetime": 17365,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "9025tmdG9qQ",
+   "url": "https://www.youtube.com/watch?v=9025tmdG9qQ",
+   "title": "#Video | #Khesari Lal Yadav | सटत नईख राजा | Rea S | Shilpi Raj | Satat Naikha Raja | New Song 2026",
+   "channel": "Trimurti Music World",
+   "category": "Music",
+   "published": "2026-12-06T06:59:09+05:30",
+   "views": 3332270,
+   "likes": 159609,
+   "comments": 36234,
+   "views_per_hour_lifetime": 16844,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "XcTTaCckLz4",
+   "url": "https://www.youtube.com/watch?v=XcTTaCckLz4",
+   "title": "#Video | #Raushan Rohi | नगिनिया बनके | #Khushi Kakkar | Naginiya Banke | New Maghi Hit Song",
+   "channel": "Raushan Rohi Entertainment",
+   "category": "Music",
+   "published": "2026-12-02T06:45:01+05:30",
+   "views": 4763378,
+   "likes": 76707,
+   "comments": 4864,
+   "views_per_hour_lifetime": 16199,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
   },
@@ -2879,8 +3377,53 @@
    "views": 1943624,
    "likes": 15755,
    "comments": 591,
-   "views_per_hour_lifetime": 15959,
-   "views_per_hour_since_last_run": 16216,
+   "views_per_hour_lifetime": 15956,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "jx1mP3FBrlg",
+   "url": "https://www.youtube.com/watch?v=jx1mP3FBrlg",
+   "title": "#Video - भतार वाली माल - #Ashish Yadav ,#Khushi Kakkar का इस लगन का जबरदस्त गाना - #Magahi Song 2026",
+   "channel": "Rudransh Music Junction ",
+   "category": "Music",
+   "published": "2026-12-07T07:15:23+05:30",
+   "views": 2480892,
+   "likes": 61882,
+   "comments": 2308,
+   "views_per_hour_lifetime": 14294,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "6UMPK2dBmUI",
+   "url": "https://www.youtube.com/watch?v=6UMPK2dBmUI",
+   "title": "Video नाच उठा के घघरिया | #Amit Aashik & #Srishti Bharti | New Magahi Video Song FT Anuradha Yadav",
+   "channel": "IVY Magahi Gaana",
+   "category": "Music",
+   "published": "2026-11-20T07:00:05+05:30",
+   "views": 8184196,
+   "likes": 43488,
+   "comments": 312,
+   "views_per_hour_lifetime": 14067,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "HPC2jLnNR1c",
+   "url": "https://www.youtube.com/watch?v=HPC2jLnNR1c",
+   "title": "Asku Laska - 8K Video Song | Nanban | Vijay, Jiiva, Srikanth, Ileana D'Cruz | Harris Jayaraj",
+   "channel": "Gemini Audio",
+   "category": "Music",
+   "published": "2026-12-04T18:00:07+05:30",
+   "views": 3113449,
+   "likes": 12586,
+   "comments": 137,
+   "views_per_hour_lifetime": 13259,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
   },
@@ -2892,40 +3435,10 @@
    "category": "Music",
    "published": "2026-12-05T06:20:26+05:30",
    "views": 2698427,
-   "likes": 13257,
+   "likes": 13259,
    "comments": 414,
-   "views_per_hour_lifetime": 12131,
-   "views_per_hour_since_last_run": 14787,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "obeiBq5iao8",
-   "url": "https://www.youtube.com/watch?v=obeiBq5iao8",
-   "title": "52 Gaj Ka Daman 8K | Pranjal Dahiya | Aman Jaji | Renuka Panwar | Mukesh Jaji | New Haryanvi Song",
-   "channel": "Mahra Tora",
-   "category": "Music",
-   "published": "2026-12-08T18:00:25+05:30",
-   "views": 1267834,
-   "likes": 3952,
-   "comments": 27,
-   "views_per_hour_lifetime": 9135,
-   "views_per_hour_since_last_run": 12900,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "XcTTaCckLz4",
-   "url": "https://www.youtube.com/watch?v=XcTTaCckLz4",
-   "title": "#Video | #Raushan Rohi | नगिनिया बनके | #Khushi Kakkar | Naginiya Banke | New Maghi Hit Song",
-   "channel": "Raushan Rohi Entertainment",
-   "category": "Music",
-   "published": "2026-12-02T06:45:01+05:30",
-   "views": 4762249,
-   "likes": 76706,
-   "comments": 4864,
-   "views_per_hour_lifetime": 16196,
-   "views_per_hour_since_last_run": 12618,
+   "views_per_hour_lifetime": 12129,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
   },
@@ -2939,25 +3452,40 @@
    "views": 2307925,
    "likes": 3422,
    "comments": 66,
-   "views_per_hour_lifetime": 11910,
-   "views_per_hour_since_last_run": 7192,
+   "views_per_hour_lifetime": 11908,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
   },
   {
-   "id": "9025tmdG9qQ",
-   "url": "https://www.youtube.com/watch?v=9025tmdG9qQ",
-   "title": "#Video | #Khesari Lal Yadav | सटत नईख राजा | Rea S | Shilpi Raj | Satat Naikha Raja | New Song 2026",
-   "channel": "Trimurti Music World",
+   "id": "obeiBq5iao8",
+   "url": "https://www.youtube.com/watch?v=obeiBq5iao8",
+   "title": "52 Gaj Ka Daman 8K | Pranjal Dahiya | Aman Jaji | Renuka Panwar | Mukesh Jaji | New Haryanvi Song",
+   "channel": "Mahra Tora",
    "category": "Music",
-   "published": "2026-12-06T06:59:09+05:30",
-   "views": 3331734,
-   "likes": 159609,
-   "comments": 36234,
-   "views_per_hour_lifetime": 16844,
-   "views_per_hour_since_last_run": 6597,
+   "published": "2026-12-08T18:00:25+05:30",
+   "views": 1269108,
+   "likes": 3953,
+   "comments": 27,
+   "views_per_hour_lifetime": 9143,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
+  },
+  {
+   "id": "fkLmUBPFnA4",
+   "url": "https://www.youtube.com/watch?v=fkLmUBPFnA4",
+   "title": "Cute dog #dog #shorts #shortvideo #short",
+   "channel": "Huy Duong Quang",
+   "category": "Entertainment",
+   "published": "2026-12-13T11:45:15+05:30",
+   "views": 32471424,
+   "likes": 135300,
+   "comments": 55,
+   "views_per_hour_lifetime": 1295816,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
   },
   {
    "id": "hGP3VBb9-hw",
@@ -2966,56 +3494,41 @@
    "channel": "Colin Amazing",
    "category": "Entertainment",
    "published": "2026-12-01T00:52:42+05:30",
-   "views": 412092516,
-   "likes": 2288561,
+   "views": 412094286,
+   "likes": 2288681,
    "comments": 0,
-   "views_per_hour_lifetime": 1272236,
-   "views_per_hour_since_last_run": 1009263,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "RRbyC5BeAgw",
-   "url": "https://www.youtube.com/watch?v=RRbyC5BeAgw",
-   "title": "Sheru Bhai Ne Dara Diya 🦁😂 #funny #comedy #shortsfeed #trending #sheru #lion #viral #youtube #fun",
-   "channel": "Parvez Akram",
-   "category": "Film & Animation",
-   "published": "2026-12-03T06:00:37+05:30",
-   "views": 97028529,
-   "likes": 716164,
-   "comments": 0,
-   "views_per_hour_lifetime": 358330,
-   "views_per_hour_since_last_run": 879936,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "aHQSl0ZDbHc",
-   "url": "https://www.youtube.com/watch?v=aHQSl0ZDbHc",
-   "title": "Allah Tala ke madad 😭 #ytshorts #news #prayer #today #trending #emotional #shorts",
-   "channel": "Deen unfiltered ",
-   "category": "Entertainment",
-   "published": "2026-12-13T15:47:16+05:30",
-   "views": 17023482,
-   "likes": 112109,
-   "comments": 23,
-   "views_per_hour_lifetime": 810545,
+   "views_per_hour_lifetime": 1272153,
    "views_per_hour_since_last_run": null,
-   "new_in_chart": true,
+   "new_in_chart": false,
    "film_related": false
   },
   {
-   "id": "nQqXMxtyaxc",
-   "url": "https://www.youtube.com/watch?v=nQqXMxtyaxc",
-   "title": "Different people in winter☃️🥶🤣 #shorts #relatable #funny #trending #winter",
-   "channel": "Adarsh Solanki",
+   "id": "JNIydty6L2A",
+   "url": "https://www.youtube.com/watch?v=JNIydty6L2A",
+   "title": "#trendingonshorts #youtubeshorts #viralvideo #comedy #funny #shortvideo #laughter #fun #enjoy #love",
+   "channel": "PR PRESENTS",
    "category": "Film & Animation",
-   "published": "2026-12-13T14:15:31+05:30",
-   "views": 13036144,
-   "likes": 133359,
-   "comments": 316,
-   "views_per_hour_lifetime": 578570,
-   "views_per_hour_since_last_run": 780968,
+   "published": "2026-12-11T20:19:34+05:30",
+   "views": 70261844,
+   "likes": 479062,
+   "comments": 281,
+   "views_per_hour_lifetime": 1089555,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "JNIydty6L2A",
+   "url": "https://www.youtube.com/watch?v=JNIydty6L2A",
+   "title": "#trendingonshorts #youtubeshorts #viralvideo #comedy #funny #shortvideo #laughter #fun #enjoy #love",
+   "channel": "PR PRESENTS",
+   "category": "Entertainment",
+   "published": "2026-12-11T20:19:34+05:30",
+   "views": 70261844,
+   "likes": 479062,
+   "comments": 281,
+   "views_per_hour_lifetime": 1089555,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   },
@@ -3026,26 +3539,56 @@
    "channel": "Quang Hung Andrew",
    "category": "Entertainment",
    "published": "2026-12-12T10:46:19+05:30",
-   "views": 52414297,
-   "likes": 245326,
+   "views": 52415121,
+   "likes": 245379,
    "comments": 244,
-   "views_per_hour_lifetime": 1047901,
-   "views_per_hour_since_last_run": 668714,
+   "views_per_hour_lifetime": 1047446,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   },
   {
-   "id": "fkLmUBPFnA4",
-   "url": "https://www.youtube.com/watch?v=fkLmUBPFnA4",
-   "title": "Cute dog #dog #shorts #shortvideo #short",
-   "channel": "Huy Duong Quang",
+   "id": "aHQSl0ZDbHc",
+   "url": "https://www.youtube.com/watch?v=aHQSl0ZDbHc",
+   "title": "Allah Tala ke madad 😭 #ytshorts #news #prayer #today #trending #emotional #shorts",
+   "channel": "Deen unfiltered ",
    "category": "Entertainment",
-   "published": "2026-12-13T11:45:15+05:30",
-   "views": 32471141,
-   "likes": 135276,
-   "comments": 55,
-   "views_per_hour_lifetime": 1296971,
-   "views_per_hour_since_last_run": 657977,
+   "published": "2026-12-13T15:47:16+05:30",
+   "views": 17026950,
+   "likes": 112354,
+   "comments": 23,
+   "views_per_hour_lifetime": 809841,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "yHeKiFMx_PM",
+   "url": "https://www.youtube.com/watch?v=yHeKiFMx_PM",
+   "title": "Allah Tala ke madad😭#ytshorts #news #prayer #today #trending #emotional #youtubeshorts#shorts",
+   "channel": "Magic words",
+   "category": "Entertainment",
+   "published": "2026-12-06T07:33:12+05:30",
+   "views": 143881822,
+   "likes": 827656,
+   "comments": 7602,
+   "views_per_hour_lifetime": 729404,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "0h792vBsa0w",
+   "url": "https://www.youtube.com/watch?v=0h792vBsa0w",
+   "title": "Kitty saved  🌭🐱",
+   "channel": " Anka_ Gold",
+   "category": "Entertainment",
+   "published": "2026-12-10T21:30:34+05:30",
+   "views": 62915951,
+   "likes": 455951,
+   "comments": 2197,
+   "views_per_hour_lifetime": 720659,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   },
@@ -3056,251 +3599,161 @@
    "channel": "Luvi Relax",
    "category": "Entertainment",
    "published": "2026-12-12T17:57:36+05:30",
-   "views": 24944333,
-   "likes": 92245,
+   "views": 24946605,
+   "likes": 92277,
    "comments": 62,
-   "views_per_hour_lifetime": 582399,
-   "views_per_hour_since_last_run": 618975,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "9j-c8kcRfL0",
-   "url": "https://www.youtube.com/watch?v=9j-c8kcRfL0",
-   "title": "Beta and Bhanji Ke Gudda Liya🤣 #shorts #tiktokvideo #funnyshorts #ytshorts #shortbeta #youtubeshorts",
-   "channel": "Sukhasan Ka Star",
-   "category": "Film & Animation",
-   "published": "2026-11-30T17:11:06+05:30",
-   "views": 42039270,
-   "likes": 362925,
-   "comments": 0,
-   "views_per_hour_lifetime": 126775,
-   "views_per_hour_since_last_run": 558757,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "9j-c8kcRfL0",
-   "url": "https://www.youtube.com/watch?v=9j-c8kcRfL0",
-   "title": "Beta and Bhanji Ke Gudda Liya🤣 #shorts #tiktokvideo #funnyshorts #ytshorts #shortbeta #youtubeshorts",
-   "channel": "Sukhasan Ka Star",
-   "category": "Entertainment",
-   "published": "2026-11-30T17:11:06+05:30",
-   "views": 42039270,
-   "likes": 362925,
-   "comments": 0,
-   "views_per_hour_lifetime": 126775,
-   "views_per_hour_since_last_run": 558757,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "JNIydty6L2A",
-   "url": "https://www.youtube.com/watch?v=JNIydty6L2A",
-   "title": "#trendingonshorts #youtubeshorts #viralvideo #comedy #funny #shortvideo #laughter #fun #enjoy #love",
-   "channel": "PR PRESENTS",
-   "category": "Film & Animation",
-   "published": "2026-12-11T20:19:34+05:30",
-   "views": 70259051,
-   "likes": 479009,
-   "comments": 281,
-   "views_per_hour_lifetime": 1089893,
-   "views_per_hour_since_last_run": 465907,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "JNIydty6L2A",
-   "url": "https://www.youtube.com/watch?v=JNIydty6L2A",
-   "title": "#trendingonshorts #youtubeshorts #viralvideo #comedy #funny #shortvideo #laughter #fun #enjoy #love",
-   "channel": "PR PRESENTS",
-   "category": "Entertainment",
-   "published": "2026-12-11T20:19:34+05:30",
-   "views": 70259051,
-   "likes": 479009,
-   "comments": 281,
-   "views_per_hour_lifetime": 1089893,
-   "views_per_hour_since_last_run": 465907,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "lCMWJoSWuQU",
-   "url": "https://www.youtube.com/watch?v=lCMWJoSWuQU",
-   "title": "​An Unlikely Bond of Love ❤️🥺 | Wait For End #Love #viral #yt #Friendship #Emotional  #Shorts #Reels",
-   "channel": "Bulbul Ji 😍",
-   "category": "Entertainment",
-   "published": "2026-12-08T20:33:51+05:30",
-   "views": 43070368,
-   "likes": 466024,
-   "comments": 2924,
-   "views_per_hour_lifetime": 316168,
-   "views_per_hour_since_last_run": 323921,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "KeFg0Dl8vYY",
-   "url": "https://www.youtube.com/watch?v=KeFg0Dl8vYY",
-   "title": "BTS ARMY + BTS Members Energy = Perfect Moment 💜✨ RM Jimin V Jungkook 🫂❤️ #BTS #Shorts",
-   "channel": "ZL button 65_",
-   "category": "Entertainment",
-   "published": "2026-12-11T23:17:04+05:30",
-   "views": 16779793,
-   "likes": 442883,
-   "comments": 641,
-   "views_per_hour_lifetime": 272816,
+   "views_per_hour_lifetime": 582146,
    "views_per_hour_since_last_run": null,
-   "new_in_chart": true,
-   "film_related": false
-  },
-  {
-   "id": "LApnlhJJglY",
-   "url": "https://www.youtube.com/watch?v=LApnlhJJglY",
-   "title": "#edit",
-   "channel": "Soft Dullness",
-   "category": "Film & Animation",
-   "published": "2026-12-13T18:00:05+05:30",
-   "views": 5038118,
-   "likes": 0,
-   "comments": 116,
-   "views_per_hour_lifetime": 268143,
-   "views_per_hour_since_last_run": null,
-   "new_in_chart": true,
-   "film_related": false
-  },
-  {
-   "id": "y5_tDa7ZBZI",
-   "url": "https://www.youtube.com/watch?v=y5_tDa7ZBZI",
-   "title": "أين ابن البطة طريقة ممتعة لتعلم الأطفال من هي أم البطة 🦆 #funny #shortvideo",
-   "channel": "Hmada tuber",
-   "category": "Entertainment",
-   "published": "2026-12-06T12:00:11+05:30",
-   "views": 49277491,
-   "likes": 293194,
-   "comments": 0,
-   "views_per_hour_lifetime": 255606,
-   "views_per_hour_since_last_run": 253306,
    "new_in_chart": false,
    "film_related": false
   },
   {
-   "id": "_VuEVqTpZsw",
-   "url": "https://www.youtube.com/watch?v=_VuEVqTpZsw",
-   "title": "They Used a GIANT Inflatable Ball to Escape a DEEP Pit! 😳😱",
-   "channel": "Excited Bro",
+   "id": "nQqXMxtyaxc",
+   "url": "https://www.youtube.com/watch?v=nQqXMxtyaxc",
+   "title": "Different people in winter☃️🥶🤣 #shorts #relatable #funny #trending #winter",
+   "channel": "Adarsh Solanki",
    "category": "Film & Animation",
-   "published": "2026-12-11T13:40:32+05:30",
-   "views": 21769715,
-   "likes": 111601,
+   "published": "2026-12-13T14:15:31+05:30",
+   "views": 13041099,
+   "likes": 133480,
+   "comments": 316,
+   "views_per_hour_lifetime": 578211,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "-jOX7CtLQDc",
+   "url": "https://www.youtube.com/watch?v=-jOX7CtLQDc",
+   "title": "The ultimate craftwork flex😎  #haslebhayi",
+   "channel": "Hasle bhayi",
+   "category": "Film & Animation",
+   "published": "2026-12-10T19:09:22+05:30",
+   "views": 51244975,
+   "likes": 548610,
+   "comments": 1004,
+   "views_per_hour_lifetime": 571569,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "-jOX7CtLQDc",
+   "url": "https://www.youtube.com/watch?v=-jOX7CtLQDc",
+   "title": "The ultimate craftwork flex😎  #haslebhayi",
+   "channel": "Hasle bhayi",
+   "category": "Entertainment",
+   "published": "2026-12-10T19:09:22+05:30",
+   "views": 51244975,
+   "likes": 548610,
+   "comments": 1004,
+   "views_per_hour_lifetime": 571569,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "9Cm2VWA0K-s",
+   "url": "https://www.youtube.com/watch?v=9Cm2VWA0K-s",
+   "title": "Celles de papa étaient perso 😭 Commente « MÉLENCHON », « MACRON » ou « LES DEUX » 👋 #melenchon",
+   "channel": "TêteàClaques ",
+   "category": "Film & Animation",
+   "published": "2026-12-08T19:28:16+05:30",
+   "views": 70784780,
+   "likes": 185460,
+   "comments": 318,
+   "views_per_hour_lifetime": 515392,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "9Cm2VWA0K-s",
+   "url": "https://www.youtube.com/watch?v=9Cm2VWA0K-s",
+   "title": "Celles de papa étaient perso 😭 Commente « MÉLENCHON », « MACRON » ou « LES DEUX » 👋 #melenchon",
+   "channel": "TêteàClaques ",
+   "category": "Entertainment",
+   "published": "2026-12-08T19:28:16+05:30",
+   "views": 70784780,
+   "likes": 185460,
+   "comments": 318,
+   "views_per_hour_lifetime": 515392,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "QiWzXbRwyto",
+   "url": "https://www.youtube.com/watch?v=QiWzXbRwyto",
+   "title": "Teacher Found Everyone Sleeping in Class! 😂🥤 | Funny Juice Surprise!",
+   "channel": "zila fact",
+   "category": "Entertainment",
+   "published": "2026-12-12T16:01:02+05:30",
+   "views": 21245681,
+   "likes": 69902,
    "comments": 20,
-   "views_per_hour_lifetime": 306121,
-   "views_per_hour_since_last_run": 243732,
+   "views_per_hour_lifetime": 474280,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   },
   {
-   "id": "U5YdSm8mM9I",
-   "url": "https://www.youtube.com/watch?v=U5YdSm8mM9I",
-   "title": "Kab aaye tum 🥺",
-   "channel": "Wander Shiv",
+   "id": "l7V0UhKsO90",
+   "url": "https://www.youtube.com/watch?v=l7V0UhKsO90",
+   "title": "They Turned Into SIDEWALK STATUES… Then He SPRAYED Them! 😂",
+   "channel": "Plot Riot",
    "category": "Film & Animation",
-   "published": "2026-12-13T07:29:23+05:30",
-   "views": 8721287,
-   "likes": 161355,
-   "comments": 746,
-   "views_per_hour_lifetime": 297649,
-   "views_per_hour_since_last_run": 235207,
+   "published": "2026-12-09T14:57:45+05:30",
+   "views": 55885471,
+   "likes": 241428,
+   "comments": 147,
+   "views_per_hour_lifetime": 474207,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   },
   {
-   "id": "-jOX7CtLQDc",
-   "url": "https://www.youtube.com/watch?v=-jOX7CtLQDc",
-   "title": "The ultimate craftwork flex😎  #haslebhayi",
-   "channel": "Hasle bhayi",
+   "id": "l7V0UhKsO90",
+   "url": "https://www.youtube.com/watch?v=l7V0UhKsO90",
+   "title": "They Turned Into SIDEWALK STATUES… Then He SPRAYED Them! 😂",
+   "channel": "Plot Riot",
+   "category": "Entertainment",
+   "published": "2026-12-09T14:57:45+05:30",
+   "views": 55885471,
+   "likes": 241428,
+   "comments": 147,
+   "views_per_hour_lifetime": 474207,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "1zC47D6hae0",
+   "url": "https://www.youtube.com/watch?v=1zC47D6hae0",
+   "title": "viral couple comedy video😊😍 #comedy #humorvibes #funny #love #fun #shorts",
+   "channel": "Sristi Misti vlog video",
    "category": "Film & Animation",
-   "published": "2026-12-10T19:09:22+05:30",
-   "views": 51244273,
-   "likes": 548580,
-   "comments": 1004,
-   "views_per_hour_lifetime": 571705,
-   "views_per_hour_since_last_run": 227647,
+   "published": "2026-12-08T11:27:53+05:30",
+   "views": 68469404,
+   "likes": 267767,
+   "comments": 361,
+   "views_per_hour_lifetime": 471072,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   },
   {
-   "id": "-jOX7CtLQDc",
-   "url": "https://www.youtube.com/watch?v=-jOX7CtLQDc",
-   "title": "The ultimate craftwork flex😎  #haslebhayi",
-   "channel": "Hasle bhayi",
+   "id": "1zC47D6hae0",
+   "url": "https://www.youtube.com/watch?v=1zC47D6hae0",
+   "title": "viral couple comedy video😊😍 #comedy #humorvibes #funny #love #fun #shorts",
+   "channel": "Sristi Misti vlog video",
    "category": "Entertainment",
-   "published": "2026-12-10T19:09:22+05:30",
-   "views": 51244273,
-   "likes": 548580,
-   "comments": 1004,
-   "views_per_hour_lifetime": 571705,
-   "views_per_hour_since_last_run": 227647,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "BVcpwYbj0ac",
-   "url": "https://www.youtube.com/watch?v=BVcpwYbj0ac",
-   "title": "#monkey #trending",
-   "channel": "Mohabeen Ahmed Ahmed mobeen (Mohabeen)",
-   "category": "Entertainment",
-   "published": "2026-12-10T22:49:45+05:30",
-   "views": 27464261,
-   "likes": 110116,
-   "comments": 175,
-   "views_per_hour_lifetime": 319496,
-   "views_per_hour_since_last_run": 224378,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "hwTFeyR_Y-M",
-   "url": "https://www.youtube.com/watch?v=hwTFeyR_Y-M",
-   "title": "Zero Down Payment on a ₹1.5 Crore Defender—Until the ₹2.5 Lakh EMI Turned It Into a Goods Truck! 🚙💸😂",
-   "channel": "Gyan Animation",
-   "category": "Film & Animation",
-   "published": "2026-12-13T10:00:12+05:30",
-   "views": 6318762,
-   "likes": 0,
-   "comments": 116,
-   "views_per_hour_lifetime": 235889,
-   "views_per_hour_since_last_run": 218743,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "O1RAUOLTzBc",
-   "url": "https://www.youtube.com/watch?v=O1RAUOLTzBc",
-   "title": "Vailiyaan de Sardaar (From \"Avengers: Doomsday\"/Hindi Single Version/Shashwat Sachdev)",
-   "channel": "MarvelMusicVEVO",
-   "category": "Music",
-   "published": "2026-12-11T11:00:14+05:30",
-   "views": 13010901,
-   "likes": 121950,
-   "comments": 6264,
-   "views_per_hour_lifetime": 176332,
-   "views_per_hour_since_last_run": 187645,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "Oe_GOKA7twc",
-   "url": "https://www.youtube.com/watch?v=Oe_GOKA7twc",
-   "title": "ఎలిమినేట్ అయినా ఫ్రెండ్స్‌తో ఫుల్ టైమ్ స్పెండ్ చేస్తున్న రామ్ ప్రసాద్..",
-   "channel": "Tara Media Telugu",
-   "category": "Entertainment",
-   "published": "2026-12-12T22:10:33+05:30",
-   "views": 9097607,
-   "likes": 78938,
-   "comments": 177,
-   "views_per_hour_lifetime": 235601,
-   "views_per_hour_since_last_run": 185050,
+   "published": "2026-12-08T11:27:53+05:30",
+   "views": 68469404,
+   "likes": 267767,
+   "comments": 361,
+   "views_per_hour_lifetime": 471072,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   },
@@ -3311,101 +3764,41 @@
    "channel": "Janhvi Hasani",
    "category": "Entertainment",
    "published": "2026-12-12T13:56:18+05:30",
-   "views": 21515645,
-   "likes": 104803,
+   "views": 21515964,
+   "likes": 104814,
    "comments": 103,
-   "views_per_hour_lifetime": 459226,
-   "views_per_hour_since_last_run": 183111,
+   "views_per_hour_lifetime": 459012,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   },
   {
-   "id": "EpP4L-hrQA4",
-   "url": "https://www.youtube.com/watch?v=EpP4L-hrQA4",
-   "title": "अजनबियों के साथ लड़की की आवाज़ का प्रैंक 🔥 उनका रिएक्शन देखो 😅 #shorts",
-   "channel": "Dev Sharma",
-   "category": "Film & Animation",
-   "published": "2026-12-12T17:25:31+05:30",
-   "views": 10516022,
+   "id": "7q5NpDxz92w",
+   "url": "https://www.youtube.com/watch?v=7q5NpDxz92w",
+   "title": "पापा खुफिया गुफा में घुस गए #RM💙#jimin#V💚#jungkook💜#viralshorts#trandingshorts#shorts",
+   "channel": "Facto Glide",
+   "category": "Entertainment",
+   "published": "2026-12-13T15:43:25+05:30",
+   "views": 9638586,
    "likes": 0,
-   "comments": 363,
-   "views_per_hour_lifetime": 242500,
-   "views_per_hour_since_last_run": 179532,
+   "comments": 9,
+   "views_per_hour_lifetime": 457038,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   },
   {
-   "id": "jmw6Lr7E6Pk",
-   "url": "https://www.youtube.com/watch?v=jmw6Lr7E6Pk",
-   "title": "एक इंसान ने पाले खूंखार शेर, लेकिन उनका प्यार देखकर सब हैरान रह गए!",
-   "channel": "Aysha Kanwal",
-   "category": "Film & Animation",
-   "published": "2026-12-11T18:36:33+05:30",
-   "views": 11328972,
-   "likes": 206947,
-   "comments": 110,
-   "views_per_hour_lifetime": 171181,
-   "views_per_hour_since_last_run": 167945,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "Li0T-B72wkw",
-   "url": "https://www.youtube.com/watch?v=Li0T-B72wkw",
-   "title": "Pati Brahmachari | Full Episode 492 | 12 Dec 2026 | Full HD #Newepisode | Dangal TV",
-   "channel": "Dangal TV Channel",
-   "category": "Film & Animation",
-   "published": "2026-12-12T19:30:17+05:30",
-   "views": 15697012,
-   "likes": 211889,
-   "comments": 4579,
-   "views_per_hour_lifetime": 380206,
-   "views_per_hour_since_last_run": 166787,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "Li0T-B72wkw",
-   "url": "https://www.youtube.com/watch?v=Li0T-B72wkw",
-   "title": "Pati Brahmachari | Full Episode 492 | 12 Dec 2026 | Full HD #Newepisode | Dangal TV",
-   "channel": "Dangal TV Channel",
+   "id": "mCBrMR0Lb0E",
+   "url": "https://www.youtube.com/watch?v=mCBrMR0Lb0E",
+   "title": "Funny Clay Grapes Prank on Sister😂 #bts",
+   "channel": "BeingChicken ",
    "category": "Entertainment",
-   "published": "2026-12-12T19:30:17+05:30",
-   "views": 15697012,
-   "likes": 211889,
-   "comments": 4579,
-   "views_per_hour_lifetime": 380206,
-   "views_per_hour_since_last_run": 166787,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "SxhnKcqY9l4",
-   "url": "https://www.youtube.com/watch?v=SxhnKcqY9l4",
-   "title": "Wait for last #shorts #viral #trending #comedy #thimingalam #whatsappstatus",
-   "channel": "Thimingalam ",
-   "category": "Film & Animation",
-   "published": "2026-12-11T18:00:05+05:30",
-   "views": 26608284,
-   "likes": 206177,
-   "comments": 120,
-   "views_per_hour_lifetime": 398394,
-   "views_per_hour_since_last_run": 137581,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "SxhnKcqY9l4",
-   "url": "https://www.youtube.com/watch?v=SxhnKcqY9l4",
-   "title": "Wait for last #shorts #viral #trending #comedy #thimingalam #whatsappstatus",
-   "channel": "Thimingalam ",
-   "category": "Entertainment",
-   "published": "2026-12-11T18:00:05+05:30",
-   "views": 26608284,
-   "likes": 206177,
-   "comments": 120,
-   "views_per_hour_lifetime": 398394,
-   "views_per_hour_since_last_run": 137581,
+   "published": "2026-12-12T13:00:07+05:30",
+   "views": 20547129,
+   "likes": 0,
+   "comments": 66,
+   "views_per_hour_lifetime": 429758,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   },
@@ -3416,11 +3809,11 @@
    "channel": "Keshav Shashi Vlogs",
    "category": "Film & Animation",
    "published": "2026-12-11T15:19:19+05:30",
-   "views": 29673556,
-   "likes": 339131,
+   "views": 29674276,
+   "likes": 339186,
    "comments": 854,
-   "views_per_hour_lifetime": 427152,
-   "views_per_hour_since_last_run": 133080,
+   "views_per_hour_lifetime": 427024,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   },
@@ -3431,11 +3824,71 @@
    "channel": "Keshav Shashi Vlogs",
    "category": "Entertainment",
    "published": "2026-12-11T15:19:19+05:30",
-   "views": 29673556,
-   "likes": 339131,
+   "views": 29674276,
+   "likes": 339186,
    "comments": 854,
-   "views_per_hour_lifetime": 427152,
-   "views_per_hour_since_last_run": 133080,
+   "views_per_hour_lifetime": 427024,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "uGhrvtREylg",
+   "url": "https://www.youtube.com/watch?v=uGhrvtREylg",
+   "title": "Man Who Cheated Death 6 Times 😱",
+   "channel": "FactoHolic",
+   "category": "Entertainment",
+   "published": "2026-12-12T18:00:15+05:30",
+   "views": 18163279,
+   "likes": 454447,
+   "comments": 4048,
+   "views_per_hour_lifetime": 424290,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "SxhnKcqY9l4",
+   "url": "https://www.youtube.com/watch?v=SxhnKcqY9l4",
+   "title": "Wait for last #shorts #viral #trending #comedy #thimingalam #whatsappstatus",
+   "channel": "Thimingalam ",
+   "category": "Film & Animation",
+   "published": "2026-12-11T18:00:05+05:30",
+   "views": 26609573,
+   "likes": 206204,
+   "comments": 120,
+   "views_per_hour_lifetime": 398279,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "SxhnKcqY9l4",
+   "url": "https://www.youtube.com/watch?v=SxhnKcqY9l4",
+   "title": "Wait for last #shorts #viral #trending #comedy #thimingalam #whatsappstatus",
+   "channel": "Thimingalam ",
+   "category": "Entertainment",
+   "published": "2026-12-11T18:00:05+05:30",
+   "views": 26609573,
+   "likes": 206204,
+   "comments": 120,
+   "views_per_hour_lifetime": 398279,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "7KeU46fc2L8",
+   "url": "https://www.youtube.com/watch?v=7KeU46fc2L8",
+   "title": "😭 subscribe 😭",
+   "channel": "TRY AYUSH ",
+   "category": "Entertainment",
+   "published": "2026-12-11T08:17:03+05:30",
+   "views": 30435397,
+   "likes": 541483,
+   "comments": 15582,
+   "views_per_hour_lifetime": 397699,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   },
@@ -3446,86 +3899,146 @@
    "channel": "Top Pakistani Dramas",
    "category": "Film & Animation",
    "published": "2026-12-12T21:30:17+05:30",
-   "views": 15571488,
-   "likes": 191772,
+   "views": 15583456,
+   "likes": 191795,
    "comments": 9988,
-   "views_per_hour_lifetime": 396367,
-   "views_per_hour_since_last_run": 117459,
+   "views_per_hour_lifetime": 396444,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   },
   {
-   "id": "5gy3Naj4QlQ",
-   "url": "https://www.youtube.com/watch?v=5gy3Naj4QlQ",
-   "title": "Ma ka ladla 😂😂 #trendingshorts #youtubeshorts #viralshorts #funny #comedy #indian #shorts #short",
-   "channel": "PK DHASU ORIGINAL",
+   "id": "cgjB2Hr8LKU",
+   "url": "https://www.youtube.com/watch?v=cgjB2Hr8LKU",
+   "title": "Surah Al-Fatiha ✨💞 Prayer for Guidance #quranshorts #surahalfatiha #quran #shortfeed #shorts",
+   "channel": "Card Vexa",
    "category": "Film & Animation",
-   "published": "2026-12-10T19:30:34+05:30",
-   "views": 28698696,
-   "likes": 103792,
-   "comments": 31,
-   "views_per_hour_lifetime": 321443,
-   "views_per_hour_since_last_run": 116372,
+   "published": "2026-12-10T14:20:10+05:30",
+   "views": 35932879,
+   "likes": 0,
+   "comments": 110,
+   "views_per_hour_lifetime": 380336,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   },
   {
-   "id": "5gy3Naj4QlQ",
-   "url": "https://www.youtube.com/watch?v=5gy3Naj4QlQ",
-   "title": "Ma ka ladla 😂😂 #trendingshorts #youtubeshorts #viralshorts #funny #comedy #indian #shorts #short",
-   "channel": "PK DHASU ORIGINAL",
+   "id": "cgjB2Hr8LKU",
+   "url": "https://www.youtube.com/watch?v=cgjB2Hr8LKU",
+   "title": "Surah Al-Fatiha ✨💞 Prayer for Guidance #quranshorts #surahalfatiha #quran #shortfeed #shorts",
+   "channel": "Card Vexa",
    "category": "Entertainment",
-   "published": "2026-12-10T19:30:34+05:30",
-   "views": 28698696,
-   "likes": 103792,
-   "comments": 31,
-   "views_per_hour_lifetime": 321443,
-   "views_per_hour_since_last_run": 116372,
+   "published": "2026-12-10T14:20:10+05:30",
+   "views": 35932879,
+   "likes": 0,
+   "comments": 110,
+   "views_per_hour_lifetime": 380336,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   },
   {
-   "id": "9aWaraWrfBI",
-   "url": "https://www.youtube.com/watch?v=9aWaraWrfBI",
-   "title": "She Thought the Monkey Stole Her Bananas… Until She Followed Him❤️ #shorts #kindness #funny #viral",
-   "channel": "UnknownFacts",
-   "category": "Entertainment",
-   "published": "2026-12-12T20:00:09+05:30",
-   "views": 12587239,
-   "likes": 57863,
-   "comments": 37,
-   "views_per_hour_lifetime": 308603,
-   "views_per_hour_since_last_run": 110563,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "07S02tY8Dg0",
-   "url": "https://www.youtube.com/watch?v=07S02tY8Dg0",
-   "title": "90s magic trick😂😂 #comedy #explore #shorts",
-   "channel": "Vishudilli01",
+   "id": "Li0T-B72wkw",
+   "url": "https://www.youtube.com/watch?v=Li0T-B72wkw",
+   "title": "Pati Brahmachari | Full Episode 492 | 12 Dec 2026 | Full HD #Newepisode | Dangal TV",
+   "channel": "Dangal TV Channel",
    "category": "Film & Animation",
-   "published": "2026-12-08T13:33:50+05:30",
-   "views": 37096963,
-   "likes": 239995,
-   "comments": 189,
-   "views_per_hour_lifetime": 259009,
-   "views_per_hour_since_last_run": 106449,
+   "published": "2026-12-12T19:30:17+05:30",
+   "views": 15697012,
+   "likes": 211916,
+   "comments": 4580,
+   "views_per_hour_lifetime": 379998,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   },
   {
-   "id": "07S02tY8Dg0",
-   "url": "https://www.youtube.com/watch?v=07S02tY8Dg0",
-   "title": "90s magic trick😂😂 #comedy #explore #shorts",
-   "channel": "Vishudilli01",
+   "id": "Li0T-B72wkw",
+   "url": "https://www.youtube.com/watch?v=Li0T-B72wkw",
+   "title": "Pati Brahmachari | Full Episode 492 | 12 Dec 2026 | Full HD #Newepisode | Dangal TV",
+   "channel": "Dangal TV Channel",
    "category": "Entertainment",
-   "published": "2026-12-08T13:33:50+05:30",
-   "views": 37096963,
-   "likes": 239995,
-   "comments": 189,
-   "views_per_hour_lifetime": 259009,
-   "views_per_hour_since_last_run": 106449,
+   "published": "2026-12-12T19:30:17+05:30",
+   "views": 15697012,
+   "likes": 211916,
+   "comments": 4580,
+   "views_per_hour_lifetime": 379998,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "OJiSfOAwW5w",
+   "url": "https://www.youtube.com/watch?v=OJiSfOAwW5w",
+   "title": "Neeraj Sidhi Par Kaise Chadta Hai 😍 #shorts #ytshorts #viralvideo #balloon",
+   "channel": "Lupin Life Vlogs",
+   "category": "Film & Animation",
+   "published": "2026-12-13T06:57:55+05:30",
+   "views": 10761889,
+   "likes": 41609,
+   "comments": 8,
+   "views_per_hour_lifetime": 360562,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "OJiSfOAwW5w",
+   "url": "https://www.youtube.com/watch?v=OJiSfOAwW5w",
+   "title": "Neeraj Sidhi Par Kaise Chadta Hai 😍 #shorts #ytshorts #viralvideo #balloon",
+   "channel": "Lupin Life Vlogs",
+   "category": "Entertainment",
+   "published": "2026-12-13T06:57:55+05:30",
+   "views": 10761889,
+   "likes": 41609,
+   "comments": 8,
+   "views_per_hour_lifetime": 360562,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "RRbyC5BeAgw",
+   "url": "https://www.youtube.com/watch?v=RRbyC5BeAgw",
+   "title": "Sheru Bhai Ne Dara Diya 🦁😂 #funny #comedy #shortsfeed #trending #sheru #lion #viral #youtube #fun",
+   "channel": "Parvez Akram",
+   "category": "Film & Animation",
+   "published": "2026-12-03T06:00:37+05:30",
+   "views": 97030550,
+   "likes": 716250,
+   "comments": 0,
+   "views_per_hour_lifetime": 358307,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "NJ6Ko7Xboxk",
+   "url": "https://www.youtube.com/watch?v=NJ6Ko7Xboxk",
+   "title": "🐶🐔 Dogs Found the Hidden Chicken Food! 😱RM 💙 #Jin 💗#Suga🖤#JHope❤️ #Jimin 💛 #V 💚#Jungkook 💜",
+   "channel": "Najiya Noor-e-Islam",
+   "category": "Entertainment",
+   "published": "2026-12-12T14:15:16+05:30",
+   "views": 15886568,
+   "likes": 55327,
+   "comments": 18,
+   "views_per_hour_lifetime": 341218,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "If_c-IZ9dNQ",
+   "url": "https://www.youtube.com/watch?v=If_c-IZ9dNQ",
+   "title": "🏧 ATM Locker 🫣#RM 💙 #Jin 💗 #Suga 🖤 #JHope ❤️ #Jimin 💛 #V 💚 #Jungkook 💜",
+   "channel": "Facto Zorvix",
+   "category": "Entertainment",
+   "published": "2026-12-13T09:00:26+05:30",
+   "views": 9340827,
+   "likes": 0,
+   "comments": 7,
+   "views_per_hour_lifetime": 335933,
+   "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
   }
