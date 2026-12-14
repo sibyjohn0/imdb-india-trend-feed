@@ -39,6 +39,13 @@ NEWS = {
     ("mr", "IN:mr"): ["ट्रेलर चित्रपट when:12h"],
     ("bn", "IN:bn"): ["ট্রেলার সিনেমা when:12h"],
 }
+DIRECT_RSS = {  # entertainment sites' own feeds: usually faster than Google News
+    "Bollywood Hungama": "https://www.bollywoodhungama.com/rss/news.xml",
+    "Koimoi": "https://www.koimoi.com/feed/",
+    "Filmibeat": "https://www.filmibeat.com/rss/feeds/filmibeat-fb.xml",
+}
+INSHORTS = {"en": "https://inshorts.com/en/read/entertainment",
+            "hi": "https://inshorts.com/hi/read/entertainment"}
 SUBREDDITS = ["bollywood", "kollywood", "tollywood", "MalayalamMovies", "IndianCinema"]
 FILM_WORDS = re.compile(
     r"trailer|teaser|official|song|lyric|video song|full video|movie|film|cinema|bgm|ost|"
@@ -120,6 +127,56 @@ def fetch_news(status, now):
                 status[key] = f"error: {type(e).__name__}"
             time.sleep(1)
     return items
+
+
+def fetch_direct_rss(status, now):
+    out = []
+    for name, url in DIRECT_RSS.items():
+        try:
+            n = 0
+            for it in rss_items(get(url)):
+                p = it["published"]
+                if p and now - p > timedelta(hours=24):
+                    continue
+                out.append({"lang": "en", "query": "direct feed", "title": it["title"],
+                            "source": name, "link": it["link"], "published": iso(p)})
+                n += 1
+            status[f"rss:{name}"] = f"ok ({n})"
+        except Exception as e:
+            status[f"rss:{name}"] = f"error: {type(e).__name__}"
+    return out
+
+
+def fetch_inshorts(status, now):
+    out = []
+    for lang, url in INSHORTS.items():
+        try:
+            html = get(url).decode("utf-8", "replace")
+            n = 0
+            for art in html.split("<article")[1:]:
+                link = re.search(r'itemprop="mainEntityOfPage"[^>]*itemid="([^"]+)"', art)
+                head = re.search(r'itemprop="headline"[^>]*>(.*?)</span>', art, re.S)
+                when = re.search(r'itemprop="datePublished" content="([^"]+)"', art)
+                body = re.search(r'itemprop="articleBody"[^>]*>(.*?)</div>', art, re.S)
+                src = re.search(r'read more at <a[^>]*href="([^"]+)"[^>]*>([^<]+)</a>', art)
+                if not (link and head):
+                    continue
+                p = parse_date(when.group(1)) if when else None
+                if p and now - p > timedelta(hours=24):
+                    continue
+                clean = lambda t: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", t)).replace("&amp;", "&").replace("&quot;", '"').strip()
+                out.append({"lang": lang, "query": "inshorts entertainment",
+                            "title": clean(head.group(1)),
+                            "summary": clean(body.group(1)) if body else "",
+                            "source": "Inshorts" + (f" (via {src.group(2).strip()})" if src else ""),
+                            "link": link.group(1),
+                            "original_link": re.sub(r"[?&]utm_[^&]*", "", src.group(1).replace("&amp;", "&")) if src else None,
+                            "published": iso(p)})
+                n += 1
+            status[f"inshorts:{lang}"] = f"ok ({n})"
+        except Exception as e:
+            status[f"inshorts:{lang}"] = f"error: {type(e).__name__}"
+    return out
 
 
 def fetch_google_trends(status):
@@ -215,7 +272,7 @@ def main():
     seen = set(load(f"{DATA}/seen.json", []))
     yt_prev = load(f"{DATA}/youtube_prev.json", {})
 
-    news = fetch_news(status, now)
+    news = fetch_inshorts(status, now) + fetch_direct_rss(status, now) + fetch_news(status, now)
     # de-duplicate by link, mark items not seen in earlier runs
     uniq, links = [], set()
     for n in sorted(news, key=lambda x: x["published"] or "", reverse=True):
@@ -233,7 +290,7 @@ def main():
 
     latest = {
         "generated_at": iso(now),
-        "about": "Free public signals for the IMDb India Trend Desk. Leads only: open the source before using any fact.",
+        "about": "Free public signals (Inshorts entertainment EN/HI, Bollywood Hungama, Koimoi, Filmibeat RSS, Google News in 8 languages, Google Trends IN, YouTube IN trending) for the IMDb India Trend Desk. Leads only: open the source before using any fact.",
         "counts": {"news": len(uniq), "news_new": sum(n["new"] for n in uniq),
                    "google_trends": len(trends), "youtube": len(youtube),
                    "youtube_film_related": sum(y["film_related"] for y in youtube),
