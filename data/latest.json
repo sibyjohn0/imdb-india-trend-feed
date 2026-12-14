@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-14T10:53:00+05:30",
+ "generated_at": "2026-12-14T10:54:30+05:30",
  "about": "Free public signals (Inshorts entertainment EN/HI, Bollywood Hungama, Koimoi, Filmibeat RSS, Google News in 8 languages, Google Trends IN, X trending IN by hour via trends24.in, YouTube IN trending) for the IMDb India Trend Desk. Leads only: open the source before using any fact.",
  "counts": {
-  "news": 518,
-  "news_new": 192,
+  "news": 538,
+  "news_new": 27,
   "google_trends": 10,
-  "critic_videos": 0,
+  "critic_videos": 20,
   "x_trends": 0,
   "youtube": 130,
-  "youtube_film_related": 24,
+  "youtube_film_related": 22,
   "reddit": 0
  },
  "sources_status": {
@@ -17,16 +17,16 @@
   "rss:Bollywood Hungama": "ok (5)",
   "rss:Koimoi": "ok (20)",
   "rss:Filmibeat": "ok (34)",
-  "news:en:trailer OR teaser bollywood OR": "error: HTTPError",
-  "news:en:box office collection when:6h": "ok (71)",
+  "news:en:trailer OR teaser bollywood OR": "ok (27)",
+  "news:en:box office collection when:6h": "ok (72)",
   "news:en:IMDb rating OR IMDb india OR S": "ok (18)",
   "news:en:cinematographer OR \"music dire": "ok (10)",
-  "news:en:indian short film OR documenta": "ok (34)",
+  "news:en:indian short film OR documenta": "ok (33)",
   "news:en:OTT release this week india wh": "ok (42)",
   "news:en:red carpet OR trailer launch O": "ok (1)",
   "news:en:review site:filmcompanion.in O": "ok (17)",
   "news:en:movie review site:thehindu.com": "ok (100)",
-  "news:en:review site:onmanorama.com OR ": "ok (84)",
+  "news:en:review site:onmanorama.com OR ": "ok (83)",
   "news:en:movie review critic rating whe": "ok (27)",
   "news:en:india site:billboard.com OR si": "ok (1)",
   "news:en:india film site:rollingstonein": "ok (1)",
@@ -38,30 +38,23 @@
   "news:ta:டிரெய்லர் when:6h": "ok (1)",
   "news:ta:பாக்ஸ் ஆபிஸ் when:12h": "ok (0)",
   "news:te:ట్రైలర్ when:6h": "ok (5)",
-  "news:te:బాక్సాఫీస్ when:12h": "ok (10)",
+  "news:te:బాక్సాఫీస్ when:12h": "ok (9)",
   "news:ml:ട്രെയിലർ when:6h": "ok (2)",
   "news:ml:ബോക്സ് ഓഫീസ് when:12h": "ok (0)",
   "news:kn:ಟ್ರೈಲರ್ when:12h": "ok (0)",
   "news:mr:ट्रेलर चित्रपट when:12h": "ok (0)",
-  "news:bn:ট্রেলার সিনেমা when:12h": "ok (3)",
+  "news:bn:ট্রেলার সিনেমা when:12h": "ok (4)",
   "google_trends_in": "ok (10)",
-  "x_trends_debug": "294487 bytes, 0 hour blocks",
+  "x_trends_debug": "294487 bytes, 3 blocks, 1212 trend-link, 33 trend-card, title=India — X (Twitter) trending topics and hashtags today | tre",
   "x_trends_in": "ok (0)",
   "critic:Film Companion": "ok (0) Film Companion Studios",
-  "critic:Film Companion South": "ok (0) Film Companion South",
-  "critic:Galatta Plus": "error resolving: HTTPError",
-  "critic:Sucharita Tyagi": "error resolving: HTTPError",
-  "critic:Rajeev Masand": "error resolving: HTTPError",
-  "critic:Mayank Shekhar": "error resolving: HTTPError",
-  "critic:The Hollywood Reporter India": "error resolving: HTTPError",
-  "critic:Cinema Express": "error resolving: HTTPError",
-  "critic:Behindwoods TV": "error resolving: HTTPError",
-  "critic:Cue Studio": "error resolving: HTTPError",
-  "critic:Baradwaj Rangan": "error resolving: HTTPError",
-  "critic:Prashanth Rangaswamy": "error resolving: HTTPError",
-  "critic:Unni Vlogs Cinephile": "error resolving: HTTPError",
-  "critic:Hindi Rush": "error resolving: HTTPError",
-  "critic:Pinkvilla": "error resolving: HTTPError",
+  "critic:@FilmCompanionSouth": "ok (0) Film Companion South",
+  "critic:@GalattaPlus": "ok (10) Galatta Plus",
+  "critic:@SucharitaTyagi": "ok (0) Sucharita Tyagi    ",
+  "critic:@MayankShekhar": "ok (0) Mayank Shekhar",
+  "critic:@CinemaExpress": "ok (0) CinemaExpress",
+  "critic:@BehindwoodsTV": "ok (10) Behindwoods TV",
+  "critic:@CueStudio": "ok (0) cuestudio",
   "youtube:Film & Animation": "ok (50)",
   "youtube:Music": "ok (30)",
   "youtube:Entertainment": "ok (50)"
@@ -78,12 +71,21 @@
   },
   {
    "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Salman Khan’s Monster teaser out ahead of his birthday? Here's the truth - Mid-Day",
+   "source": "Mid-Day",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRzB4bjhwbG1tSTlkSTNqX085YWdidFk1NTJyejdpVll2a0pPYXlQbTFHRHJWTzA1eWhKNVdiclhheUhKVEJxZVBfcjhYY2p1YmJQRXJ4bXNrSnhqb0NTUUR0RXNiRDcwYS1yRDhtYTY5dUp6b3RHZWRjcUMzMjR2N2tyQ0ZFRVRrSFY4NkhVbUlub25MUUhpSWVoM1l2V0tEQkw1cjZfTWNITjBJSTBHazBEQ0hFMk9POERpVEViTV9xNlhsMzM0QXhPaVlqMW5haHFzMG40enBpMEU?oc=5",
+   "published": "2026-12-14T10:46:00+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
    "query": "IMDb rating OR IMDb india OR STARmeter when:12h",
    "title": "Film body hits back at Pak actor Sanam Saeed after 'Indians are afraid' remark",
    "source": "India Today",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOWlzZzFqY25yeVhlaDdZZVAxaTN5MUxrSUJERmtZb1hwazIybm1mcDJfSEEwYXJoQkVZb2J5Zk5kTHhPbWw1ZW1oaENNQ3l0dUcweE5CNUhZc2hsd0RRZDdTTHF6ZlkwSzRBUExqeEhrOEk4M1R3STNXNHIyNHloMkJzUVM5TENVVHFhZ1N6MTNtemFiYVo0T3phX2pVb1FhamtFQzVXR19RVmx5VWJ6SWRjNEJ3QUxOVUthV1dRYXdVNUdsTWFpMWs5YjNEUVIy0gHWAUFVX3lxTFBHbWlXMVcyZzh0ZV95VGNWNWd4RDI2cHdYVDl4bXBjU2NiY3pkR0MzWjI3d25BcDdYZEQ1bVlxMUJzM1g2MHVtbThZYnBCSzVxNFFXTkFhMTFlYmdyVWM4eHd1amloRVhUQzRDZHAxQXBkRXI5TzhWVDFseWtSb1ZpNVRTaDFzUTF3UDc4dnVFTzBuNWYzVXJ4RkROcWFiUWFBaVFvMk93b1EyY1FCR3lRU0NSWndWT3pHeEpvTGlOemlMeVVrZDhIbHZfX0E2SklFcEc4ZXc?oc=5",
    "published": "2026-12-14T10:45:35+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -92,7 +94,7 @@
    "source": "Onmanorama",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd2hwdXB3STJJcUttWkw0M1BSZG5GRW42RFpQZTJVdGhWM29BazFNYVE2WDVwUVlIemZ5dU1wOUZyWTB6dklZTGs5bmFXWTNrU2JrQm04aTd5OGZzWHA4MnRtMUd2b3JEejBPZFFnWVN1SDVrSTFNdGI4SmFQMFktNmRTVmxtbl9nNkxuRjlISlFZU1NyUnZVRUNORVdvR04wRDNhbzgtZGdpY3MxZ3lhbVJvT1gwdEFPQjJZVUN2Sk5mQzJjT2RmRC03bWhuYnFOb2dNbGhVYw?oc=5",
    "published": "2026-12-14T10:45:11+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -110,7 +112,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUWFJQWJTZjRlaGZmelZhSVNwQS1rOGJ2Ty04QzNRYUpkZzJVc0g0NEw4YndLOGVaT3VWSEFJVUhCUk1NVzNLTjR4cEFRWG5manlzRlJ1S1N5SnIyMXYwbEFwRFNaZERCRWNDTXN2SUpPU3FEdTdhQTVDUWptRVdUNmp6NDd1UWpCYk5IT19qVVFwdUhKR3JqUVQ1RGdYUHNxa3JTUXdKaktrWm5YeEYyT0RCSFdEVnNJWXh6MtIBwwFBVV95cUxPSC0zQVBVbmc5LUdKaDJYUzRtSHNCenR0aG5aQkRMV3NYREhPVFd1YzZtN2h6MmZEc2RyR2xyNDJNdGxOZURCWXJ0OUNZdXNsLUhRWFpqNnRSQmZYVnQ5QVZCYkhOaGNudUxZN3RCeUY1d214RFZsQk5nRi1fa1g3X0RYRHdqTm5vWjlDM0lic3FUMXdaT053X0tlbzNmSXRqM2I0RjcybkEyLXVMbU16aVRJMldGLUVqV3AtRTYxM1hueDA?oc=5",
    "published": "2026-12-14T10:44:04+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "ta",
@@ -132,12 +134,21 @@
   },
   {
    "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Entertainment LIVE News (Dec 14): Eetha Records 2nd Weekend Jump; King Trailer Out Today",
+   "source": "Filmibeat",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNenRNSW5FU3lQX2tJODRTejYwV2p3ZWhORFpLcHpYYkI2REg2VktubE5JeFZTVG03U1c4WVBGS1V6cVhuSTRzMUQ3MWFFOXBBNkl6eWZBaVpaeHJnVVBmTnc0aXhmWGVjS0VITDdRV1dvOUZ3QnFkM1p1YzN1aWd1anRwT1hZZURLWGdYdnZoNUlTcFB2VzN2NjVKV0NGeFFVdEoyLThvdThrRmVRWDVXUEVTajBieWdXeGIweTZYUnRfejg2b3QtZFZPT2NJTjE1Y2JmUVpteXZoTkp2VlBEUFFfdUg4Zw?oc=5",
+   "published": "2026-12-14T10:43:18+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
    "query": "review site:onmanorama.com OR site:firstpost.com OR site:ndtv.com when:24h",
    "title": "TVS Unveils Apache RTX-Based TR 300R Rally Motorcycle",
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUlVLYm9UMHpTRGdHRVYxMTNMZ1ZUV3RyUk90RDlGSm1LYWt3QXBkMXk2WldVNGFpQURjTXYtVTFhQzJSY2l6eWxKZEZ1ZDh0Q185ZnFEcl8tRHZnN2t4UHd2SGJUUVVQSGp6OTBGUVd5M0VRNnV6cVBpdGdKUVRILThaREY0bFM1bzJld3N6LWZzZ9IBmgFBVV95cUxQa3hxWG5jaVFyZjItMllwQUtnVHh3T1lkNWQ1UlFOZ0RkZnJxMEk4X3kwZDZtUlYxa19MRmVaajlldkRWSmdIdUZLWVUwd0RJVXZNUjFwZjRTQmhlYjV0WTRoTlBMUUJLUExyQUFfZkJpTUNHc2JCd2UzeUFrenRROVNnaWRQYTBfUEEyTFBNT1FaSmhxaDZBTWxn?oc=5",
    "published": "2026-12-14T10:42:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -146,7 +157,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVm9NeU9oZklNejhDODYyNWlkejI0Z0dib2QwWEVhb2dHcFN0QTRNVEJkSi1Ydld1MHd3QkdnNTE4b3plQ2VZcXJkRE01YUk3cERVQmZ0ZGlWYlRkcE43YXFOR2dfQXBQQUxXRkhRbExyQlM0X2poamhDZEZsUDVBZmVnbXZKbF9leGRyS0tGdnhMZHYxS3QwUXFBY3Z4bUQxWEZSaVdzd1l6Y2U5VldiQk1jbC1vdlljQldyZzdn?oc=5",
    "published": "2026-12-14T10:40:54+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -173,7 +184,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT1VWdWE5Skd2V1ZYRGQxb08wSHl5SzdTSHJZaXJ1Qm5BWEs2dDFnQnVROGxDb3RzU1pLR1lwR0hWVGZTemt2LUptYlU1eWVrOGhGMG1DN1d4Q212bzB4R2hRT1Y2cW90eF94bVpRUmdRaG4tX3g2Rl9zN2pKamRQVjJZdElmczgyRk85dGNMQzJ4STByVmxOWEhPMDhrLTFFTEUta0N1UEpka2pMN0g2R2hVNGZwYlU2NkpIOTVsMUtmVkNsajBxRUExR1ZRcUllVDEwVlBBa0s4UEQ4US14UFIwY9IB6wFBVV95cUxOS2lDVUtCSFh3MGxvX1Y2RHplQ3ljRzRmMmN0UVQ2U2thRjhDanFUZDVFbTNZZmpXX0YyUTJwNmNwdThEbThxUU5XZXpRcWpYbG9uUkVkdzNZZ2RaSmd4Z1lvLWlxSTh3aEZ2LTRkYzNJWmlSQ2xVejVwRXV6MTh6OExQekFNakpteUZ5Y0VRQzFjZDBwYlBxMmtWQjJ4cDZ0MjFMTThwSTl3VU1RWXo4NjZXZ0tTN2pmUF9MSDc1YjhReUl5WkVnS0NjS1VkaXhPSlRMSzFQTDRsc3JNSlktbmY1Ty1FbUNsMDd3?oc=5",
    "published": "2026-12-14T10:36:01+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -200,11 +211,11 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPalRtSU1JbzhjVXZvMWJ3M0E1YnpHZ05Ya0duLWV4MWJsMkVzTTAwdWRUVzlQNzdVQjREajZJWWUyTWx0TDNDMWJYUHNlYkQ5bUZtb1gtUkN4eW90VkJUNUh1eDhyLTYtMTM5blhTanlEbFVtcVZJYjFnbzJCdTYyVUU5ejJDRDgtVGpWY2luM19WZHdqNjdDTHZyWHdYRzhxYW9EdDczeGxnU1NaZ185cGhwNFZXbkZmQkHSAcABQVVfeXFMTjVidXJqZzF4eW0wN0piVXN0Q0xOU0RlV00xbmlMUTVzaTg4NnlOVElLOVZwOXBQNDVtUl91eDRIVDBOX3VEUDdJOThGSGprY2VMY2puOTNlOXMwLXA4THFwTmVEbUNLUkRJZm1mbHdkcDJ1cWE0dWREM3BTOWp2RzR3Z1NhT0d2Q0YyY3AyeVdacDJOZjNEQnZYTE03eXJNR0xkT1lOeXhlZmcwcUs1X011UHRBdGxpM2Jzc2FKRS1y?oc=5",
    "published": "2026-12-14T10:34:14+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
-   "query": "box office collection when:6h",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
    "title": "Ektaa Kapoor Reportedly Acquires Exclusive Rights to Zeenat Aman’s Life Story for ₹10 Cr",
    "source": "Baap of Movies",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LajdIaHBIeGVSU1ZadVBmbXY2anE5dU5iT1pNcGs0UnhwSi1LUUxNdkE2UzhQVThiUWFfNVdPZlpVanktdmRNalUwODI1ekZpeWpvaFE0NEY5aDd5N3VtNkhNRVg0NFJfbUtjU2lDOUEteS00MzIzRw?oc=5",
@@ -213,7 +224,7 @@
   },
   {
    "lang": "en",
-   "query": "OTT release this week india when:12h",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
    "title": "Generation Gap Season 2 Cast, Actress Names and Story",
    "source": "EkSukoon",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hM0xmQlBaTFpHbDNwTE1Od3FmdkNSa05qbG9BRXFvazZ3TWdsbDMyeWZ0S2tQZkNnTmFZN0VsRk1INHdIcUw2Y1pqUkRRQzQyNkM5UDVwdlAwR1NYeXhIeFdEWXlOTTR6bzR3?oc=5",
@@ -222,12 +233,21 @@
   },
   {
    "lang": "en",
+   "query": "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
+   "title": "Things that make Ethiopia one of Africa’s most fascinating destinations",
+   "source": "The Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORFNEOVVQbDl2T3FvMTdaTWcwQ21fd3lvcWFCekVPQjNTUTI4T0lta0o2UkotMkU4V3Fqdm1nVkRkWGszVlpZM3BHN29uYS1zR3VfQXJXdmFPc2lpWkNucHIyNHVoMl9FQ29ZZVRfTzFtNE81M054OV9lR29lZUNvcE5HMk9ZdTJHd2dhTUpFOFF4blVBWVZ0MmdWcm5hSVk1Z3kyRDU1YktLQdIBsAFBVV95cUxOdUlyRjhEWU9vbzFHR0hmSF95Nld5S3NIckROWE5hZDZaRy1JdXFkSFdzYllKRUZKeHh2M3JiWG96MFJWN181X3g1bGxfMzRuZ2VmU2l5bVR4OW04THAxN21nQzVDbkwtR25xMWpyRHVSU3VMa1puaU1FVUY0d3paVEowNTBBNDVXZWJyc3JFM3FucExuNkl3VzR1dTk0OTVnZTJKeVdTbGx2Um9fX2RlcA?oc=5",
+   "published": "2026-12-14T10:32:51+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
    "query": "review site:onmanorama.com OR site:firstpost.com OR site:ndtv.com when:24h",
    "title": "Kabhi Khushi Kabhie Gham Turns 25: Karan Johar Reveals Amitabh Bachchan Had Suggested Shava Shava's Melody",
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZlV5Z1FqcnI5a2Z6RDZyRW42RU4xc2VpZ0l4c19kZjFNQVEwX0RIVVVnZkdnVlNRSXk0TkdjRERlVFNUUnRQczBuY2ZFYXJsWmJCc3d2czB5YWo0UnU0T1dZUUNoTTF0M0tva2pGYV8zRmpvZGRoVFg3Ylg2dmxYQjlMYldyX09NbFFTTThQZ0tNak1jcVlWU09YN09kcVpUaThIb0hFaEpTNV8zN0RTTVU2cG5JV1l0WElKU0NHSGJfWDlCTURv0gHPAUFVX3lxTFBnMlltV3VwN3g3VEEtUm5vVEZDZXcxQ2JQSzNncmhlOTkzQmNMQlN1VldHVm5RVi1IRkcyWUhuV2FabXllN2p6alNHYVQwQXB6aWc5Qk5mT2hYdWRBR05VakRtaVpNVm5HU1hSUi1Ucko3bm9HenhkdFl6MTBxOXVvNkpNbG9YNTBJY1YzdmY2cTlKaHpINDE5NjJHR2ppVnh5bVBrdFVWMFRuMnZld3JIWlhZLXptMkI4ZXgwQUpQUzc4SmIzRWIxTGl0VTBPOA?oc=5",
    "published": "2026-12-14T10:32:04+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -290,7 +310,7 @@
    "source": "Onmanorama",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcG1fejBKd3JySmc3UjdsVDhXTkhNQXNjQjE3ci1tVWhGNEhqSmRMRUtnR3llS2FBcGFyT0JhSEZsU0c2YlB2NlAzN0RDZWIxTFhoUDhZeXJWS3lacHRfRldJdDZuMEJSeHZDOU1GY21ldE5tekhnb3NZQV9hV0QwblMxS1R0UUJXZFhTcGY2UDc4Z2ZWOXVsU2U2Z2stUGx2SUYzNEFRS1JzNUpSTU1RVkxrN1QxcTFRVVpwcQ?oc=5",
    "published": "2026-12-14T10:28:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -312,12 +332,12 @@
   },
   {
    "lang": "en",
-   "query": "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
-   "title": "Two Indian teachers among top 50 shortlisted for Global Teacher Prize 2027",
-   "source": "The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU2RhQUg4NFFpUlJpZDBlbGtsbTdTZVFtdVp0S1dYR08yWUhxN3IyTFRlS2pxRzdzelhzQlZhWTZiTnJ4MF96QXQxalY3TU9IR1hJdnBlYWtzZG1mMTl4UThfLXhsb2txS3pQNE1taVlFLWptbDdIZnlxSnZXTXYwdFYzLXFpbnNFaVVPTHN2dkV2VGltbFAzWEduS1lvM1hFSkQyeFo3a3ZRbG5tMV9jNVJ2eWhRR08tX0t6VzU2ZDN2ZlNWREpV0gHOAUFVX3lxTE9tNm92Sll1V2JzSjFrWmhSODJnQXgzeFdjUTBPNUhITjJkd2wwN3I0Zlh0RU95UlkxNlpWZ0czdFRmWFkxODRxUEhpR0w2RkxVT0E1R0VxUF8yc3NnMHJrd181MERjUHg2SjV2RFVXYnRWNk5UN05RVzh6TXQxUkNpRjQzZG1jV3RfQVcwREhhVkFad3hzMFQ1LUNtOXg1bS1DVGxMeEs2S3NyVkhhNGlhVUtKZ0VtM3F3UWtkU05GLXRiWDBESDJ4VzVaWDJR?oc=5",
-   "published": "2026-12-14T10:25:29+05:30",
-   "new": true
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Karan Johar recalls being compared to Yash Chopra after Kuch Kuch Hota Hai release; says his films made people dress better",
+   "source": "Bollywood Hungama",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNkJkUFVYWW5La0VBLTZ5Wjk1NkZHaUVUR1Nqekp1Q0RHa05sOWI0cTNCOUFvd2dWenk3a0xJOHk3bGhDSmZXQy1PUEZSUUppejBGT0ZmSkNRWm1uLTc3YkxDc2NrUmZiZWNvZ180X3NhNWVEVGlXUnQwVDlsLUR4SjZhSUoza194NTV0SDd4RWJ0YjJadmlaRmtQNkFVTlB3cTNqLWVNcGtReFd2SmJUVmtqNERaVFVJbmd4WnE4SDljVVozNjJNUVYzd3d1d1FOdkxWLWU1WkxURVg1Nk9sYlF2aTl6SWxVdUpOWkpZTXdNeXNodjdEVUQ3S1ZhemvSAYQCQVVfeXFMTmxucENzYnp2ckxyMmtWUzVISC03OFVBWmhHSTE0TUlxSkNpOWo4c3FSWGRSTE53Q0hUbG1yanBNSlR3d0lyNEc0UzVEMDdkQVFPMlU2bDN3a1cxOHh6UDhzTkVlOXdSVERYMU9nS2tNV2M0OUFoU29BMkZNZjR5c3NRd203VERIZ1Z1N18yTHp6bVFfZU1LTXJ4UmxjX2E4VjQ2NHI3Slo2LWlHUjBLVUotN0RGUkRVX0MzMmFlbzhGV1VpY2g5ajF1RDRKRGxEVy1qdG5ITC1LMEpOLVRIUVlMdDhqTFlJbDBfZnpXTW5ZTEIxMGl2UUUwekF1YnNsSXc5ODk?oc=5",
+   "published": "2026-12-14T10:22:03+05:30",
+   "new": false
   },
   {
    "lang": "te",
@@ -362,7 +382,16 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWnQwMDllOTM2WGk0SDdxVEJ6alZjWXVYZU9QTWZjcnBwZVZ2V3NVMW1HUVZfS0xUZFlpSkoyd2tUemJ0ZmI1Rm9tbklHOGZCZjdQbVowVUJCVTlRRzlidG9VbGVybWxaU193Qy1OcE5fT3NNN19SSGV1M3ktVEp1ZEFyeG00WEl5Ty1zY2Jubk9SeTRtWEVmNnNFVTFVd28yd2lNWVVwczhPTDFKR1VSTEZ5ZEk2TjBocVgwSjNGWDFoWXE0eG80MGVzcHRPN1dMZ09Fa3czWHZ5YmtpSlZEU2trRWlJZ9IB7AFBVV95cUxNOHpoVUFmdDFUVWh5bUVOd2k3eVpwa3d2WEtyZVR5bGlLa0FUMkxMUVdvbDl6QXRNbWhXSzV0ek5SMzVFVEhhX2VhTTB5TjRtaGloWnBYT3dFRDdUMFpBMmt5bWNGWklzdWp5Qlp0NjRaYlg1c2NrQldiX25kUFp1M2JLYWYwUWt4cEVzeWZwX25aN1E0S3FHR0E0R0dVbTRmODNaRE1QUkNUNEpWSG5mZ1JxS2hhUkNCQi1GMGdPTnh4bEo1U2xfUzhBSUxYSjFsM1ZManpoV1pJWGNnRGZ3RGtoWFZFV252YXNGTw?oc=5",
    "published": "2026-12-14T10:18:20+05:30",
-   "new": true
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Asareeri Trailer",
+   "source": "Filmibeat",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZFU2cFdXR1RMNTk0aTRxaWxNRlFobm1oSGdrSGdaX3pSRWVad3hhTUlvQ0lxQ3A5XzBsaGJ3ZWZXc1QxN21nUDRzRENTS0lFMFpNeFJESmNGMWx3cjNPMHZneXFmU1BxX3VCX09WdjZ1RTQtLU0zMVhGR0p6RzVYUFhybFlfNk1XVWo2d1FOV3hlb1Y3SktKdVpLaVljc3dUT19nX19IS3FZaFFlSndJTjdjMXp1d2ZVN0p6eHYzaEMydw?oc=5",
+   "published": "2026-12-14T10:17:19+05:30",
+   "new": false
   },
   {
    "lang": "en",
@@ -389,7 +418,7 @@
    "source": "Onmanorama",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZklnNEZiYVZ0WjVLZ003RF9uejM5dUFjbmlrUElydnFDT1ZnYWp1dWFhTElPMXJwVThTRjdYZnJHQzdhZHh6eGc4NUhacFU4blEtRFF2cnJRQVY2WF9pZEltTHdkMFFLRlh3ZGFqVWtNdzJ3QkJrWjdpeURwVzNHaEhGTDFvNlRsU0RCamljbDRlWno4Q19HdlFYN1VEblhqWXZqNV9OME1Bb3l4b3pzSDdn?oc=5",
    "published": "2026-12-14T10:14:39+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -429,12 +458,21 @@
   },
   {
    "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Koffee With Karan 9 promo: Nora Fatehi asks Tara Sutaria about thirsty celebrity DMs, Disha Patani reveals weirdest rumour; says, “I am a lesbian with no ribs”",
+   "source": "Bollywood Hungama",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQZXVMWlF2NVd6YnZqd3p6U3QxdEd3dDRnZVNZNlVuMEZxOEs5bXc3ZmxwcXhKMEVBN3VFT3JBNDFmNDFaVlQxWFRyNU01a3YzbHBnRUd4UlRtNGpxRXhMa2tBc1kzNUxzZmgyTHpYNE5lRmN4U0R2ZU0zNTRBY0hIamEyNlQwYVJacEpFU2hwOVRibGszY1l3a0tneFdCTHc0YXRlZ0JmVFhOd1BiRXUzR0hYamc0NWpZb0txY0t6bndXM0c0SUJfbzh1MGxHYVgxM1FkUHpuVjNUMWpPZkUyakgxdGVxQm9kalRTYllZcnMzLWJFS1dZcDF6NFp0UExFRjNBUFJJcnFqSnluUzh5Nll4a0tXcmRQYzUxcUxVRWZZcDl6V2VBYdIBrgJBVV95cUxNRExSLTZ4TGFpNWt0VFFYYW0xMWdEendSMDg3VWkxdkhvYnktYWNQS3hUMUwyMDE1ekR3YzVZX0NnWVVUcDduc1Qtc1pHZTQ4RFMwRkNueWFlWGJIMTFZQi1wVGpLbkdXRFpDdHdPVENyNWpqVG9NT3phT3RWTm13d2h6SVJ3emxPQ1pqZFNFSW92NVBTNlpFd2Z2cVlpU1JvNEtJOGR5ZEtsdjZUOXpZaXRtRmIxcDhFRnFLTXlKSFFfVVRxWHlpcHZDX3JnQlJYd05yMFNhUk05U3AwS0l3Vl95ZFZzQ0liWUc4TXlteXM1V0dpN1I0SjZGRTFnejdZWjRRNWNNMHV6TW5JVE9VRGh0a3hOdXJnMmdVV3RBN1dvNFlZeWRKdVBvNXlrUQ?oc=5",
+   "published": "2026-12-14T10:10:17+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
    "query": "review site:onmanorama.com OR site:firstpost.com OR site:ndtv.com when:24h",
    "title": "Nipah Alert In Haryana: Gurgaon, Faridabad Hospitals Prepare Isolation Wards",
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT21xeDJwcENFNlltZWFENmp3Ml9od0ZhaU5vX0VGd0pZLU80cWdHX0lUTUlNRHhKVDM4TzRQeU1EOUdkRGc5elc5X1JQTGx4bk92aEs4WFQ3STJ5ZjBhN3JHcUxmMExnLU9xSWEwaWx3OVN6UmxaRUZ5Qm1YWXQzUENUSmV6WFBCbnN6ZGxEMkdaNXBWcHlOTVVqcjFzT0lDLVBYbWhIcWwzQ2NmbVA5SQ?oc=5",
    "published": "2026-12-14T10:09:17+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -444,15 +482,6 @@
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOWpWUGRESWhDeTFRQ2ExaFJYekQtbF9WN2FHVDdfaHFDU0Y2ZUE5MFVnSUFMM0N5Y3JVU3ZfbXFKT0w2b01yakdYLTU4anVwT1VMRm1kMUszZEd3Vm8tU09zcDl0VXpfTjlzRUpMSHJGX01JMlBKLVhvcGVnQktQNkVVVGdVaUxHQjR5d0xEWENzNXA2Tnc1aU1tdEVseWNfZ2VWWkJNamt5dFlvU2haY1RwSzhfRGVUNXotZmVReHUzOThtMXh1WHFKaTBZVU1ZaHVFZEMwbVJHSnlTTXB5YkU4UGg?oc=5",
    "published": "2026-12-14T10:05:10+05:30",
    "new": false
-  },
-  {
-   "lang": "en",
-   "query": "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
-   "title": "More than 77% attendance, 138 misleading posts removed: How CBSE conducted CTET after three-month delay",
-   "source": "The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVUFzRmpsYkxTV1dJX2p0VG9QSlBYczVnS3ZnNnZEbmJKTEZMRzJ1c0IwODRWUmM3bHdUSEd3WkFYNkpYbVB6NkoyLWZnV3NvNHYyRk00SFNxYlg3UV9IcXZZSTZSWDJfZi1lTTdjdldKckVDUHNvTklHQ2IxckQ5MzZDOUNSV1hJUjJLNjdjT3pRUWxuRUhhN002SnM5RUdjdkk3bzhmZmUxMXpXUEg2VHNPSExlVHkzbEppNDU2TV91eXNrYkd0STdsdnVJUjI5RWdoQ191U1pIX1lCVHNrdWlzUVl6d3d0QWfSAfABQVVfeXFMTUJNWlpRQ29JbktoWVUydWVoM0tNd19vOHdrSFFVaXpzTjdhT2JySjAwaGxaNzNZZlF0ZFFxekZTcmxwY1M1cE5lNE1OeHF2MVV1WTRuS0tEM0FBQngwbjk1UFRkUFZJci1sNmxiR3N6UlFfMExDVmNFVHhNRDJiWTE5LTJZVEl5bkQ5dXM4bE9hVWRMdjB3Y1BWOVBCTURGTmhpeXhXaUp3WGltYW1wOXh3ZDc3Wm1lT2prZ2ZCb0t6eW42REl1Ui1NWWF4MnhtZlNER2hadVl5clBYRzlGVFl2WkEzU0xIQmJaZGpQTldf?oc=5",
-   "published": "2026-12-14T10:03:45+05:30",
-   "new": true
   },
   {
    "lang": "hi",
@@ -471,15 +500,6 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLTN5S2tGTzdpSEJGaU1Lam9KN2JzaXBVOGo0SUxucC1OdjVQMG9WUlY3VzU3VlluNWZpSE9WRkVlOEkzZ3hOLTVxeEVnQ1VRZ3Q5ZmNkekxCZ3JtNzFzVG9KYV9ZQlJ6aE5PVS00QXJPUGZhRlRqeld2UWJXaEIxcVY3NldORlQ4LVBRejd2ZS16TWJVNWU2ZlRwVXZITTDSAacBQVVfeXFMUF83bDQ1ajMwN2Q2a2xOQkQ1YmlJUlc1dEVwbGVqTVM3aGhjSXR3UjM5UzlyM0I1Sy0tSDc2NmZmajEwTHY0cmlpV2RodlNkNllZbVZneHdKSFdzTjVSNk1ybTVXcTQ5MTA0MWRLMFpnNl9kVERZZlBJS0R2TVpXQ1c4U1Q4LXJnSXVHMGdhY0kzMm1jalR1SjNDOTlINGxDMnlGV21wbTQ?oc=5",
    "published": "2026-12-14T10:01:00+05:30",
    "new": false
-  },
-  {
-   "lang": "en",
-   "query": "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
-   "title": "Samajwadi Party stakes claim to 58 UP seats, adds to Congress unease",
-   "source": "The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMmh6Um1CX2NieHVQN1htcFUwMWY2RFRnMUJXZVpTZExFRURQR1lTQnhSbDd5SlJQM3FZOWhJQ3FpejZkTEdneUk2cG1wNV8zTzFWUlY1RXJrRlpNbkpIYVc4VHJncDQ1ZjdTclM1YzZibm9nREVIanYwcDJtc3VxZkZfcUExTk1iRkt1RUNFQmdITzJPNERUNWh2aktidEh0YzU2dHp1SzhQcTNpWnBUUGdldFplOXllQ24yUnVoTlNINlE3SUdwNEVB0gHQAUFVX3lxTFBwQXFTV1NsWVRRdlkzcEgzcUxicW1KSzZBSTlJX2RHZ3VWRDR4Zjk1V0pTclVnMkEyemE1VW8xQVZPQXJIeVpqZVd3YURIVUFYQUZ0U3JyNlJGTXItZ2dRX3NwbHJMTTBxOWRXVXVVanQ4bGFnNjZFemI2U1F3RVEyMVhKZktra25nVDNISWtTbVdhOWF1Vk00SWJGX3J3bERNMGlWR0lpTS16YzFpMTFsQlZEdnFBdVhYdGFySHBFaXZDaDhIclZXMGdHU2tuZ3I?oc=5",
-   "published": "2026-12-14T09:59:34+05:30",
-   "new": true
   },
   {
    "lang": "hi",
@@ -506,7 +526,7 @@
    "source": "NDTV Sports",
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRVk4S3dnX3d4UHpoUjhvVElqM1pOZ3NvNG0yYVVBNmRqNHN6akxnMENYTGNWZUdRelFCLUh1Ty1FbnJCVTlrUG5GWGEydGxZelFpekdzU000dHdiZGNuVG4wQ1lici1iN3VpdFpyeEFPel9XVThfOGo1bXk5OG9jWS0yYU9kWlZKaDBlWFEzMC1RQjBrV2VJSGlkTFZvNWhIUVlENUJ0d1ZwNUlKT3JBUFJleGhMRlV2cnB5ZzRwWThXVXBHbmF6V3ZMLVdFd2pvSGdud1N2TjNXVk12RDZ4U18zdmpGTS05cWI0cXBfa0FHcmotUTNBRWxJYXJ2N0FpbGc?oc=5",
    "published": "2026-12-14T09:55:07+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -536,6 +556,15 @@
    "new": false
   },
   {
+   "lang": "en",
+   "query": "OTT release this week india when:12h",
+   "title": "Sharwanand’s Bhogi: Brutal Trolling Continues",
+   "source": "Telugu360",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16MVhxUENZZDNkamFWTkhXRVZsWXBENjJaZG9jdTVDcXRZekR3R2pfOUlZbTV6MmxzTnF3ckM2ay03T2dFNlV1LVRpaUQ0NDlRUWsyRTdkZzRkdmlyNTRGM093Q1RqSHJ0N0lvVFViTFQ0RWdxd0owNnh3?oc=5",
+   "published": "2026-12-14T09:51:58+05:30",
+   "new": true
+  },
+  {
    "lang": "hi",
    "query": "बॉक्स ऑफिस कलेक्शन when:6h",
    "title": "Maatrubhumi box office collection day 10: पहले दिन श्रद्धा की Eetha से आगे थे सलमान, अब 10 दिन में मातृभूमि का हुआ ये हाल",
@@ -551,7 +580,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQT29Qa183VGNIY1ZtYUZFWmJDeTMwaThyUXdFVkV2akZpTVJTd2d4d0lRX0V4MFdQdE4wWE1DM1VqYTgyVGJDQkVJcWVBMjUzSk5qTExvRlNIZHk4elR5enV6S2xiUzlSSEg2aTBIV0t1MmREcmJPeklXSlJqLTRmQnZuN3h1OUlqMDFqX2w1c0tfZ05weXRydUNPbWptdXoyYlliM3d6Q2c1SXV4SWg5RE5HRTQtVG92LXVmYk56d2txMlR4UlBzaTVULWEzaUY4OG43R2l5Smt4MTdjaTA0Z0ZCdEtqMXduMGdpNVFfejc1Q2dvOEphRDU3b21wVkpJLU4xdVU5d9IBjgJBVV95cUxQRlEwUlRmS2gxbnFIN1h3aHBWcU4waGFtODZCRnE2S3pFQkc5LVFxNjBBUkhsWXA4NkVMZW1heVZpWU43LVBSQ0FBM21YYWZFQ0s2ZUxpa3ZjbGRraXpzbEc2eTk1WmFxR0k1Q1g0dzY1V3hSM0owSDNMbk0yeFhjLUF4ZU0yc0wteVJXYVV3TGNnZVdyV3BCbzFaZFA4eGYzR1FkRFFMdWRBd2dPRWJCRHdDb2xqY2JWdjV0QkhDM21KWk1RYnF5bURoMFVOQ19EOEVCV1YzRDVHa3BERzNsb2tpUml0emhQWURCY1dVVDkxY2hyRjliTWhyODhkRXNHUno1U001b2lWRXExS1E?oc=5",
    "published": "2026-12-14T09:51:21+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -596,7 +625,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRWU4dm1fLWhJQ1NZWFVhTEZJdHVGdzFIZFUtWEloYWJLQW93WUlZR3B6aXc3OEdaT3pEVXRBbGZXN1BDNFpBcFUtbGVQSWpLamIwbVZGUm1aU3dtSnhBZlZjMUltN2dETVJkTmY3LXg5TGoyZmloU2IyWlVqaEFFSWQ1c2w5ZVlDN2VrLXlXRFMtc1NxMkowdHJHaDYzeC1HSm1OSkI2UVRnWmF3SjJQWWp4X1lqcUc5X3VLdXlUNXlpTHo1MnNOMGFTY3EtYjlXVWtxTmpxMDVMcXNmU19XMlNxNFdSVGdz0gHvAUFVX3lxTE9lYWJVMjM2blFfVHI5dE5OeURWaXoxUE85eWJjdThBTGZHS0RDOWJWV3JuYlloVzZ4NXdsQ1F2a1ZzdFlILWtrVzlyaVRTekRMdXZXOWZTcDZOVlI3ZzNsMkM3N3ExMEtZM1lsWTZuYWlMRFNLOXdXNFZMeUpJNnlxMjRpV2pmWTdRTUthVVFIZUhpVkZTRWNnaXJia2JoRXJ6Z3o4REZhTU8yVFdyS0thOFoySkU3anNpeTdfZmVhOXN4a2dEcWlPRnFSWmhZWmxSaUdzR2J1Z2MwS2dnMnZpUXZhaEdkZUVFaEJfMW40?oc=5",
    "published": "2026-12-14T09:45:50+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -617,15 +646,6 @@
    "new": false
   },
   {
-   "lang": "te",
-   "query": "బాక్సాఫీస్ when:12h",
-   "title": "ఇడుపు కాయితం.. నైజాంలోనే సగానికి పైగా!",
-   "source": "Tupaki",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTzlRNGRhUlpjVjFBWnFzUG8wNnNkT01JenZ2YTJ6R3Y5dFZKX1pUcHJQWEhxVkN0UjhMQ0RDc3BCWWxnQ0VheGRxdWd2a01IN045Mk1tMVpIQVFCYjRURHpMY1hJcDcyTm9seVc2NE5jd214bndnUDVxMjdfOXhRUHBIN3VpNDZmT3FpbTRR0gGTAUFVX3lxTE9wMy1FYVFCNWM4dlhmYk9HN19VWlhPd3ZvSVpnZEdKSEt0VkhQbXNqNFMtcU9VVzk4Q2QxSkxqYm5DNmlzXzhZdlJLSTcyTHFERUQ5bmFhM2dXUk5IUGFReWdoUXZKVFdzOVRDY0xnc3hiOXFFelp1T3ZpQWhLaXR5VHNDWmNBaGZIS0w2MDJiSzRMNA?oc=5",
-   "published": "2026-12-14T09:45:26+05:30",
-   "new": false
-  },
-  {
    "lang": "hi",
    "query": "बॉक्स ऑफिस कलेक्शन when:6h",
    "title": "Maatrubhumi VS Eetha: सलमान की ‘मातृभूमि’ को पछाड़ आगे निकली श्रद्धा कपूर की ‘ईठा’, 10 दिनों में पार किया 100 करोड़ का आंकड़ा",
@@ -636,16 +656,7 @@
   },
   {
    "lang": "en",
-   "query": "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
-   "title": "India, Germany discuss ‘ambitious roadmap’ for bilateral strategic partnership",
-   "source": "The Hindu",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQjRFQ0EwcGppTF9Tc1dNaVdiM1RiMWVpV2FaMUNHc3BkXzVPWktBM3B6b1gtUjhDd3FHd0NaWXpsNktKR3JKLXU5U2F1YUk1VDNxRS02Tmt2SmQzMlZoSy1hS0xlSHRhVVlGYTF1bmlwTEFFMTJ2OE95LWh4OGh5YkItUjctNUthMG5NMGpNWDE1dElUMXBvVl85dURscU1iZG9YNksyaHRXWS1Bc01HZG1xTTJMOG5oNXliZzJCb2lDZTZSX2hzNElRdy1lb1k?oc=5",
-   "published": "2026-12-14T09:43:25+05:30",
-   "new": true
-  },
-  {
-   "lang": "en",
-   "query": "box office collection when:6h",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
    "title": "Eetha Global Box Office Collection Day 10: Enters ₹100 Cr",
    "source": "Baap of Movies",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sZDVNU0Z6bXV4OVAtRWI3enB4SldjTmRyVmZNdnFGZkxXQ3EtVXdwaEZ5SC1NalVFQkVocXpfZ1Npb3dWNW85ZGZKYWJ0YlUwa202WmpXZjhtQXRmbVl3M0p5OXJLWF9iQWoxbEdONmVZczBzM0E?oc=5",
@@ -663,30 +674,12 @@
   },
   {
    "lang": "en",
-   "query": "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
-   "title": "Shraddha Kapoor names boyfriend Rahul Mody as ‘secret ingredient’ behind her brand’s success",
-   "source": "The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMGlIWWNCRWxpSlBWekdqbEdVaFc0SVlzNG9UWndSN2tGaHozamdGc3REMWI4OXlZRHoyVThIQW1KRUMzR0FBUkpMU3g3dVFXSXhHMzEtVUJmd09oUktQOVJNVU9FTWVFN2MyWThaRDR2ODljNFR3RkFudjJaMzdFRWhxRTlaMVBKci1oQ1dOdndfanpKWVVWVzlmUnhCRHNuR1NYaGlrTkVmd2QtU2xEVEt1cTh3X0dFRjlkS0gyN2padFR1NVhqWk9Zb0hRUmpucnBGZDZuUngza3JZUDd6R3pscU1NRzdOVGJWWnlvVEJob0RxZE1KRjZfclXSAYMCQVVfeXFMUExCV0NGcnN4aVRmYWNoV2tIOE1NVHJUMV9KTmhLTUFQUWNzVXgyd1dFa2pUMG9NRHI1NVlrRkFhUFZXQmRWR2tEaElXdG5HVmtiUDZJZEk1aHk2TnNPMng1YXBWMXp3SlcwV2Y0SjQ1VzZQOVhUVFIzSFJyby10U0lJMTZfUC1IX3htVkZ2ZGI1TmZuQl9ZVVhEUVlzSVRyRjhxcjVxek8zc0ItN1o5WkZUT0FGTmZ2dWgtQnMxd0Z5UURkSXhiMWM0aG5YY28wUERhdnNzMkJ4WXlJZ1c0LVR4OUJGdDd6N1k3QWZWSTIzT25lWVNUVFpVVXNaaTZkb2Z6bw?oc=5",
-   "published": "2026-12-14T09:40:56+05:30",
-   "new": true
-  },
-  {
-   "lang": "en",
    "query": "billboard india songs chart OR spotify india top OR film song chart when:48h",
    "title": "K-Pop Makes a Strong Showing on Billboard Japan’s 2026 Year-End Hot Albums Chart",
    "source": "TechnoSports Media Group",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYN1hRQy1PSDBWbWR6VHh3eks0aHlZWXRVa0JZX28tNUV3aWN3TVpwMW84U3BJejJVb3Y0SXRqNjlrTHoyVzVrZmd1ZF9ZVGhoTktraWFkc1pFcV9GRmwwZ29KUE0?oc=5",
    "published": "2026-12-14T09:40:39+05:30",
    "new": false
-  },
-  {
-   "lang": "en",
-   "query": "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
-   "title": "Shot dead while riding with children: Lawyer killed in Karnataka",
-   "source": "The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT2hVbHdpSEh3ckF5MjdDVUtfQzlyWUpfVENLTFBscHItYUNsLVlkVXIwcS0wek43UTJ3Z1RGMVBNRjdDaExtMnh3clQ3NFp2RmpHS01WNG9BM2lua0xUTUVYZTFkSUI3UGZNcFo1UXQ1QV9lZWR1MjN3QnUyQ2I0N0pjZlhYSGExT1lNaXVnV2llUk1JMjgyNXhJTkR2YXpXNDF3TS1hRHZxYXhPd3JIWmVMOWNmd0VaTXlZ0gHCAUFVX3lxTE1IaHhNRHhBM0tyTkM1eER5SW5Id2hKakphRkZJczU2SGF6bWgtQ09ILXo2bm82NkdMcGFqRWpROEo0dWIwSFFUdUFxU2xqY1p1WXVoRk04bTFMbzg1X2ZvMHVpQnBFdmUxSFR1dE9IMTlvQThWNXFlSXpLMzdJblNObGE4X2dHb1JfdVo5cmloenFLTVU5aGZ3MkNTQ3RuRjNDX1BpZ0prUlVpci1oZXhQXzJ1SDE4TVppMVpMUWlvX2p3?oc=5",
-   "published": "2026-12-14T09:38:59+05:30",
-   "new": true
   },
   {
    "lang": "en",
@@ -717,7 +710,7 @@
   },
   {
    "lang": "en",
-   "query": "OTT release this week india when:12h",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
    "title": "C.E.O Web Series Cast, Actress Names and Story",
    "source": "EkSukoon",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kbmVvNmVWQ3N4cjZ5OTRKUWFYTW9BQ2xFSDBMUGI1RTM2aXUtQWJjbDN5ZHRvWmhWUDBjV3RxTVhJeXVYZl9TTVYxMW0zeGhuTnVxamE5YV9HN0xBejVz?oc=5",
@@ -758,15 +751,6 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYVVSS19hWXZJWjBneURCcl9YU2sySDJnUHNBUzBVeG5UcG40dVJReVpYVGN1cFZCQ0VZOFVMczRKMHhXaDZncHR4cTFNeFFsb19ydW4zTGdnekRWb2tPQU1KSDVoMWJNbzdnUXoySGtiTHV3R2JYbm9rMU5WNTZqWFFBcEY3RnN0bmRrTkNqOFBWVmhhU0o1RnpWdGk0UlgxNTFPaksyUVdQQTZmUmluMjBfQloweEZORU9ial9iSjA?oc=5",
    "published": "2026-12-14T09:31:15+05:30",
-   "new": true
-  },
-  {
-   "lang": "hi",
-   "query": "ट्रेलर रिलीज when:6h",
-   "title": "विश्व जगत में 'धनवान' बनी Eetha, संडे को बायोग्राफिकल-ड्रामा पर वर्ल्डवाइड हुई नोटों की भारी बारिश - eetha worldwide collection day 10 shraddha kapoor biographical drama movie good earning run carry on 2nd sunday",
-   "source": "Head Topics",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OMDJpYzRpZWJ3OWdVNUotbWhFVkRQWlVodTlWQy0yQ2ltcG15cU9aR0VjYWtBZ3JENmh2QVVYaXVfXzg2WlRtbmJqYXJUY0cyRHpFak1iU3BIaVlSc0FzSFF4SlV5VklzSmQtYQ?oc=5",
-   "published": "2026-12-14T09:31:00+05:30",
    "new": false
   },
   {
@@ -776,6 +760,15 @@
    "source": "TechnoSports Media Group",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UdFF0V084czZZdGtxcXRhTEJjTnlLVWlNbnZtZnZ0ek9aa0ZGZ3JERlAwaGVRYU5feXNCM1dlV0hLSm9lQVNqMGRlc1g5alZ4ZFFQV1NQY1hXbldHcUxMendkUXE5RkNCOGc?oc=5",
    "published": "2026-12-14T09:27:52+05:30",
+   "new": false
+  },
+  {
+   "lang": "hi",
+   "query": "ट्रेलर रिलीज when:6h",
+   "title": "विश्व जगत में 'धनवान' बनी Eetha, संडे को बायोग्राफिकल-ड्रामा पर वर्ल्डवाइड हुई नोटों की भारी बारिश - eetha worldwide collection day 10 shraddha kapoor biographical drama movie good earning run carry on 2nd sunday",
+   "source": "Jagran",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUU1RMDVlZTFISXlSWDVrMzVhN0tFZFRyUzUzNGFyZFRqZ0ZsSEZUSEZzc0doSnNtRmh4WnlBSXBzWnNleFV5cGRtVERRUzYzNkVBM0ROUV9TazBSUmZwQUNpWkJQZ1l6ZXlSS3hpTTVPdERXT09UT29HUm5zM0lxRVBtV2FuQktjNERBZklTQ1VyWWFxZ0tLLUtfXy1ZWlcwNnVBQlVFY0d3VDNEcGJuWE9zZ0xDSHpOc1l4RWZDZ1hERmRrbkx1ci1aZE11OWhhaXpDUUF0LUR5eFhGOV9RcFJ1U1VvMGxpYjJucFllZFRvamdEVEFwTlBsY1lLS3VJcFM0?oc=5",
+   "published": "2026-12-14T09:27:00+05:30",
    "new": false
   },
   {
@@ -816,12 +809,21 @@
   },
   {
    "lang": "en",
+   "query": "box office collection when:6h",
+   "title": "Train Box Office Collection Day 10: Second Weekend Earnings Plunge 83% As Film Crosses Rs 12 Crore",
+   "source": "شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mU0pYc3ZtdW11QXlpVDAtV25xQjA1X2tqTmh3aDdvelNmYmJUWDBzcEFzMm9rNWUtY3Niby1DTzd4TU1aM1d1ZHVvVnBsWnlTR0Fn?oc=5",
+   "published": "2026-12-14T09:21:51+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
    "query": "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
    "title": "‘My blood pressure readings were 134/67, 145/82 and 165/87: Should I go to the doctor?’",
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdzZWQloxMURwQXh4WEhraGk1NmNNOExLQ3g5Sk5ZUXZwNHhGS1pKTE5ZVjJKbDdYYlZyMUwwR2lkTExaTUtSVWVLQlMxMlNUNTRvMFNUY2F2anN1SWgtSXFoVW5UOXZ3ZGtNMl9FWUQ1MzBwMEE1NnZ0TkVDN1ZVV0Q5TmxyTHpIX0VEN0lmWEszYThVMFNxUHVoRTNMcWNfWllVMmh1ZFRua0dRS2wzZDNNbzR5QWc0NnVWUGFxR29fN2dlRUFtNDZJM3BsNGJQNVpjanQwMnlmMDTSAeIBQVVfeXFMTzZPQlJVamdMTE5aSkVPUndUVm50V3N6dFcwaE14OU43bWR1VHctLVhZNVpKUjg0bTRlaERFMzBpVUhTZzJQck4yQjIwWk9lWUhlWjJUbXdhN244bWhIU0RKakQzRFFkVWZiNUx1eFk3QkJGUm5UcDc1Mk1jRk5JMzV2T01Ib1dZQ0dScXROd2NuSGJ1NUYxaVJoZHo1R3RvWlJGZkdpSk54bHg2NFhKNnJoN09xb3VsbFhSUTA1ZWRFVW4tUzF5SEpENmpsVzd4bjFZdEtvR0RPMlRYUUZ4cExoUQ?oc=5",
    "published": "2026-12-14T09:21:21+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -830,14 +832,14 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZkhRZnowVW55VFlxeHR4dW1mY0d5Tmt4cW5RdjNMXzVuSzFmSVFVWmt4WDB4enVscnNPMDI2M041TmxqQ2U3V2JYajZvT2pQdTRNcHZkdlhFWG5PRTVSNnM3LWVmem9YZC1aRHFFamVhdENLejRMeXRXcmo2aFExVXlydExHWGZKMHBhZVBpN1huWWxJcjU4RG43R0thS2IycjBfTTZ6UDNQZWpWSkM0dlBjbmxWdld1QkhuX3g1US1iTU5MVXNQYjFUM1lWaWVzdTFXcGhYb2J0dWx4Y0ZLUGZCMlpRaGttQUlVMzBwdTg1NlBfa040aUg5TURPaU1DYllR0gGLAkFVX3lxTE8tMV9VLVZ1MUF3UnEyUjE3cTJ3dXlsT05FS0dyVjMwSDUyLVlMX2RhRDhRdEJRT0I1bUNMRXdmRHlDb3lzMDkzYmNxNjQ3Z3pTNFZFR3ZDZTNNTGhPMUxoaXc2bGFleWMzRVlSd213RmE0eVJkeDdCM3VWUlBLSlJEYUJiRFZHNDlXNGNfY3BuRHNrTFBhTGJOR1JhUlpjbjcwTWRObkVrS2wtTGNtZTVua0pvLTNLLU5kUm1JdHpnV29ZS1lOcFRhMTBmZkpERWkyUkFvbDk1UUxKWlRaM1FXeWZPUlhxdk9oTHp2VV9sVGFXaUVtRmdLWlpnODhCcEd0QVRZYUp1SkZqQQ?oc=5",
    "published": "2026-12-14T09:19:38+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
    "query": "बॉक्स ऑफिस कलेक्शन when:6h",
    "title": "संडे को ईठा का बजा डंका, मातृभूमि की भी बढ़ी रफ्तार, रामायण ने फिर चौंकाया, जानें-",
    "source": "ABP News",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPazNqc3ZCWTd3R2VpUWlNTnFVV25lNGtYSWxkYlN3bV9pY3pTT0EwbVRsTDVTSV9BUE5PejVtQm9rQ0JmUW14NXpWbmZLbWhMSjctU0NVVDMzd2lLNm9IT2ZYcllmSDJMLXA0MTBfandVNkVGTkV6VHBBV0J5MEhwVk40eHZFMWtubkxDekh0R0puVk5YdFY3SkwxUm5SZGZwY3pBeVF6M0NoaTNQV2xVWTZOUnhzemx2M0sxVHUxRU10R2Z0TGlnQUdmY0prUUwwSXFmYdIB2gFBVV95cUxNb1NpZ3FoTnN2ZC1MaXpHOFNOcU00aWRnVTNJQUtQRnlYTGJNRDJCcnk1Y2NfaVV5SUIxVW0yWjZSTzVvbk95b2lpenFkZXlnQS12RTRoREVWU0FtR293aV9xU1RQNnRxQ0xScHBwWWtpWTg1LUQ5UG42N00xMUtOcFhPMlVPM3RzVzhuU2pGVW92Rk5uZ1ctZ3prUGRVVEVudEZCdWNMWVAzVmNkRjR3WXZ6ME1ISmp5U2t2V1B0U1ZBSUsyc0Z0bDN4UG03Rk10enJsc29heFg0dw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb1NpZ3FoTnN2ZC1MaXpHOFNOcU00aWRnVTNJQUtQRnlYTGJNRDJCcnk1Y2NfaVV5SUIxVW0yWjZSTzVvbk95b2lpenFkZXlnQS12RTRoREVWU0FtR293aV9xU1RQNnRxQ0xScHBwWWtpWTg1LUQ5UG42N00xMUtOcFhPMlVPM3RzVzhuU2pGVW92Rk5uZ1ctZ3prUGRVVEVudEZCdWNMWVAzVmNkRjR3WXZ6ME1ISmp5U2t2V1B0U1ZBSUsyc0Z0bDN4UG03Rk10enJsc29heFg0d9IB2gFBVV95cUxNb1NpZ3FoTnN2ZC1MaXpHOFNOcU00aWRnVTNJQUtQRnlYTGJNRDJCcnk1Y2NfaVV5SUIxVW0yWjZSTzVvbk95b2lpenFkZXlnQS12RTRoREVWU0FtR293aV9xU1RQNnRxQ0xScHBwWWtpWTg1LUQ5UG42N00xMUtOcFhPMlVPM3RzVzhuU2pGVW92Rk5uZ1ctZ3prUGRVVEVudEZCdWNMWVAzVmNkRjR3WXZ6ME1ISmp5U2t2V1B0U1ZBSUsyc0Z0bDN4UG03Rk10enJsc29heFg0dw?oc=5",
    "published": "2026-12-14T09:19:13+05:30",
    "new": false
   },
@@ -855,8 +857,17 @@
    "query": "box office collection when:6h",
    "title": "‘Avengers: Doomsday’ advance booking: Robert Downey Jr and Chris Evans starrer sets record as it crosses",
    "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxNMzduWHMwZjVYdUJFNGZiQzBJOEliOXFMYklBNWZwR3V3aHlMdlRjYm9vYjdULXQwUERYeW4ydmxwR29sWGpnaFBXVENZTXJqMHRVS2kzYS02Q2wwcnNRNWc2VGxfcjNqTmtWcVJMSnV4QkFlYU50VWtBUm84VU82SnJNU2VjQy1naFN1bWF5U0pXQjZYWWFtMHhOTE1JSWtsdlFKSUhDQmF4NmhjVkhVYmJMWTlPNGtROHpNZHQ3R1hKVlBrRm5EZFNOUEtITXo3OXBXMkNLbWtDYmlaczVEVTc0bkZVVkdtaUVhb25nd05yaHp6WjZwdHo3VXlYTHNuWWktcHZMMXNqbk1JWEJQSGpIei1pNTFiODY1S2xVelhlLU9USFZTRExIQWVLVjRHNE1NTDNURDlZOWgteHpsWlVfajEzSHdBbWhRblNNSFpjQ2lqbWdic1hRYXNDWEstZXUwZkllNmpNdkdmd1gxalJlVlBoN0Y1ZlJUTGFRWG5fUEphUTVMNtIBiANBVV95cUxNMzduWHMwZjVYdUJFNGZiQzBJOEliOXFMYklBNWZwR3V3aHlMdlRjYm9vYjdULXQwUERYeW4ydmxwR29sWGpnaFBXVENZTXJqMHRVS2kzYS02Q2wwcnNRNWc2VGxfcjNqTmtWcVJMSnV4QkFlYU50VWtBUm84VU82SnJNU2VjQy1naFN1bWF5U0pXQjZYWWFtMHhOTE1JSWtsdlFKSUhDQmF4NmhjVkhVYmJMWTlPNGtROHpNZHQ3R1hKVlBrRm5EZFNOUEtITXo3OXBXMkNLbWtDYmlaczVEVTc0bkZVVkdtaUVhb25nd05yaHp6WjZwdHo3VXlYTHNuWWktcHZMMXNqbk1JWEJQSGpIei1pNTFiODY1S2xVelhlLU9USFZTRExIQWVLVjRHNE1NTDNURDlZOWgteHpsWlVfajEzSHdBbWhRblNNSFpjQ2lqbWdic1hRYXNDWEstZXUwZkllNmpNdkdmd1gxalJlVlBoN0Y1ZlJUTGFRWG5fUEphUTVMNg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNQkRPQVl0OGczRzFGeFp5VTM5N3A2V1BVY3I5eDhRdm03QnZ1T18wOXBGTUxQMWVlMmJqYk00cmRqbW1RV1JVZmxZdEdCX0RWZnB2M2N2S19ZMDNLNkRYZFE4OHU5T3pFaVg3MFNXTmFBaW5Bb1RMY2Q4YjZrX2NwVTVQVDd5amloT0dSZVNjTDNNVVA2VG5uei1BMEhqUUdZdnN1bVFDNVR4azZEVEZ1Y1dHbXF0SkJpbDBXa3ZmMjU2OVYyMzZSM2V2UUwycmRGcmFsbnZvb3ltRzFmVmI4dTBPVTZxQjIwZW1JOHE3cGd1VllMZzFzdUdoTmJVaWIzUlNKZ0wxYzludnJTTzBxRXNQcXFZN3ltbGY0R214Nm9abkQxOExncmhsd2Ytd0JxZjltd3BuLVpEbzdJR2w0cy1KczctMFYxSTVTaW42NmFwOUNfTlk3U1VaeWVPX29hVlc0bm5ucF82ZDJqWEpIMm9fSkNxY1ZjWnVrVDhHcUZUYmPSAYgDQVVfeXFMTTM3blhzMGY1WHVCRTRmYkMwSThJYjlxTGJJQTVmcEd1d2h5THZUY2Jvb2I3VC10MFBEWHluMnZscEdvbFhqZ2hQV1RDWU1yajB0VUtpM2EtNkNsMHJzUTVnNlRsX3Izak5rVnFSTEp1eEJBZWFOdFVrQVJvOFVPNkpyTVNlY0MtZ2hTdW1heVNKV0I2WFlhbTB4TkxNSUlrbHZRSklIQ0JheDZoY1ZIVWJiTFk5TzRrUTh6TWR0N0dYSlZQa0ZuRGRTTlBLSE16NzlwVzJDS21rQ2JpWnM1RFU3NG5GVVZHbWlFYW9uZ3dOcmh6elo2cHR6N1V5WExzbllpLXB2TDFzam5NSVhCUEhqSHotaTUxYjg2NUtsVXpYZS1PVEhWU0RMSEFlS1Y0RzRNTUwzVEQ5WTloLXh6bFpVX2oxM0h3QW1oUW5TTUhaY0Npam1nYnNYUWFzQ1hLLWV1MGZJZTZqTXZHZndYMWpSZVZQaDdGNWZSVExhUVhuX1BKYVE1TDY?oc=5",
    "published": "2026-12-14T09:16:00+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Photos Manushi Chhillar, Neha Dhupia, Vedika Pinto and others snapped at ELLE Graduates 2026 (15)",
+   "source": "Bollywood Hungama",
+   "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOQnZiNENmRHBqOFFLVk1qWm1DUUs2MlBzTDFIWjNLbF9NbWJsMWxjbHI0SWgxYXpJMHdUVDJkakJtdzFzdWtWRmxKQThpcTI1X1M1QzlmSHl2Vy04bzZGeWNiWmRrSU9rUFFMYTRYclBqd3JZMDV0VDBvUFhDdjBtXzVic2tjRGhiVHRBNzhOU1dnWjhDVWVwLWhnVG1tRFIwUDVyVnI1TW9DY2hCLWZoZ1pCSGhYaks3dmRUdHNVVjUwd3FhYmM4WHhQVkxfS3ZLa0pHNmxoMTA3eFVfOFlSS3ptcDBSLU5pSjl3Sk9VWkJTaGFQMlEtNlZnQzdTMGNtNHczT3VfN1J1S2NtdnF2dVdwYnZQY2RUdy12bVcyQ3J0WHl1cjZaVTE2UzMyLUdRaGppcEZNZWhicmFmWU5yQWpTRlVXNVRlMEZvVmp6aFZoaGZEOC1SVEtWcWxLZw?oc=5",
+   "published": "2026-12-14T09:15:46+05:30",
    "new": false
   },
   {
@@ -866,7 +877,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNkxkUXRKSFkxeVRQZzZKWDZIWGY0NThoQWhwbDhPaWVtZjh1Y2dJaFBFNTNJdHYwM2FFZ3p1WXFpNk13OVdvd1BzdXRnRHBHMlFsdlU1S29sS2M2RG5FQndzM2xvb0ZVcmVXWUxXYTQxcXRxelVEc1NLQmJsMDkxd0NVby1ldm9WeUFkdHNNSHJWOFd5cDBkWmRKR2hrYzdkY1JqR1pxVVJqcnfSAbMBQVVfeXFMTnJCYkVzM2VPSmItc2xaU2VpUDN0UGgyM05nb1pLODN3aUUxSDNKNl9FcDdiUHZOdnFUWEtXa2doNXVhSTB0SWFUOXJfdkxpa3ZZNm4tYlgtUkVVZk5ERmVjaHgtX0g1ZlJPQUdTZjB6SlVoVGgxa2t5NFhRNW43V3hGRTFRVkpFallVZTIwbFFJN3pveDRCRzZnLUxOdktYdkt1NjBqQ18yZm1wSEwtNTRfT3M?oc=5",
    "published": "2026-12-14T09:14:40+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "te",
@@ -897,6 +908,15 @@
   },
   {
    "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Bigg Boss 20: Yashvardhan Ahuja makes appearance on Salman Khan-hosted show with father Govinda ahead of debut film Hero Ki Horrorine release",
+   "source": "Bollywood Hungama",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQTGFwRUxVWlAwTVc4ZWQtTzNJMHJyMm9sZWh6WGxMRHFzdnBkbjZ1TXN4YVR4TDl6QlRJSGRXWHlNTElwNlNleXNLUk1HT041Tmszd0c2QnY1Z2pEaXkyZzFqZmlhRlVUR0pEeGNOTGlFazFtaDllYU1jclZTWDRwMjRMSVNvRDFCbE9aWm9uOThGSHRRc0VKSXVMelRsZVlEeVVRX3hJSkZzMGpfU1FiYUxQTGpkYzZWR3dvckF3SkF0dDRhaEpYZm9EdEpic3FSNXRFVHZycHgycXFzVEFoc2V3T29naHp6cmY0THBWTm4yNmVUSWFwS1NIcEpyakw4OTZDMzlFRzZWOVRqNGhNWTByMDdoVGfSAZwCQVVfeXFMUHpzSmw1MTZKVzNMN1BEYWswSnEtUDFKeGdpclhNb1BYOFF4MkRrc0pyTUFHd21SbUdEbkVrSUZCdDJBSEtsU0IxSkdoMVlGcnVQMWtDTTB2ekFsTDFzYXdXV1dmMWlDVzY4UWQzemZfUW0taWM4SjlaaDM3OWlpeHd1NjB3cE1WamQ0VndBWDFTZUI4NkRZN1FBdzhxbXNzT3ZNN01XdWlkVTMxMWZlUDQwNDV6TXN3bktqUXVlb3k2Z1V2akpVR2ZucWJZRHBIdTYwRVZVQndFWEtaZjcxaVVSeThfeWVrMlk5bjhSRTRuUGF3eUVZV1lCQVBaUmoxME1DaktZMDRMakNvMzZXNm80WnIxeHJtaVpoWU0?oc=5",
+   "published": "2026-12-14T09:07:26+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
    "query": "OTT release this week india when:12h",
    "title": "Aakasamlo Oka Tara OTT Release Date",
    "source": "Deccan Chronicle",
@@ -920,6 +940,15 @@
    "source": "EkSukoon",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WY2Z5a1VRSGQtVUY1SF9RMG5xdDRSMVlISnpDTXllMUZ1cTFRX0F3Y0ZyRmpKQTdHb20tUFpZVUdDQzFucWlDaDMwRm55b0VlalZLY19abUhGV0pBMGoyZQ?oc=5",
    "published": "2026-12-14T09:03:00+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Koffee With Karan 9: Disha Patani Breaks Silence On Rumours About Her Sexuality, Says 'I Am A Lesbian'",
+   "source": "Republic World",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRkFzSms1SGV4RTkwbkk3MFNFNHhscEZPWDZqRXhCVG93ajd6NzQ2V3N0a0x4QnI0Q1ZycEVlNnlBRDRaRGNpbWxKM1JBVUdpOUdMRFVfNXgydVdRc2MzNFNEOWx6Z1BJRHZjeEN5aFpUUnBtcV9BU0lLQ2hCZTVEUUdYWHNIUXQzSW1RU2RwUGk3aWhzbHlPSEtEVEs1bUxlS0w0R1FXVXVNcGE1X1RBYnFxUWRPRVZCaU1ZMXRLbFdxLURVZzZhVi1LUVZIdnpiaFdLS0FIZzllZGVZLVNoSF9qbllkR3MySlgta1FDVC1seC1BQ08w0gH8AUFVX3lxTE5xTW9ZWm93a2ZZOWVHWlJPSXJpRGc0bWRYTUdKUl9zMGd1elNGazJpSThTNXNldzJkYVFWZUdFRDhPdEFwaWdDSnJ0ZjB4V1JRSDBESUg4Vkxrai10ZWN2NW5pRzNKeFdIS05sRUdTWVRhYzhaekRhLWpWaFB0dmxXbEZlR2JjeHFadGdPYXNkZ0MxcDdHRHczMnlGQnJRVmZyNjR6M1ZkTlNJYll0cjNkR0F4cXVacFplZUJaU2h6QlVjMEo4bDdNM1E5emhiNERWOGVPbkFYVU9VVWdObTBZQXRiODVDZGhWY1lMLXc3MzJ2T3VCSXJ5TXVXTg?oc=5",
+   "published": "2026-12-14T09:02:13+05:30",
    "new": false
   },
   {
@@ -951,11 +980,29 @@
   },
   {
    "lang": "en",
-   "query": "box office collection when:6h",
+   "query": "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
+   "title": "Hilda Lobo",
+   "source": "Scroll.in",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAzeDNiN2JPYnhvTDQ2OVI4SlNQODBGVlB5bkF3bnk5dWMyaHFVLVl6ZGFTMHVIUTRxcUF4WXk3blpIenli?oc=5",
+   "published": "2026-12-14T09:00:00+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "OTT release this week india when:12h",
    "title": "Train Box Office Collection Day 10: Second Weekend Earnings Plunge 83% As Film Crosses Rs 12 Crore",
    "source": "NDTV Profit",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWEV0T0piUzdIZGhsQUpBcXBYMUljS0gtcWh6WEMxcEtfSlNzUWZPVXo1SGphUC1zbVZoT3h3SU1kRzkzT3l1V3hXeXpYVTl6ZnFEZFZ6eUFLUzBYcFVFdmhRWjljemJSaHhweHY2ZzB2blBsMTZjeV9vaVlSSktjZFBlSjVvVy1yZUNBOGxWMkJFLWk0MDN1cFNoYjhPVDVFUTJ3Zm1sY2ZZSzZUWWRYbnRsZ2xSLTVBY1N6aEItYUVxWi1JZXhzak50TGxmTU5BZ2VrbmI5S0ZSY3FRYUFz?oc=5",
    "published": "2026-12-14T08:59:42+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Shalini Pandey",
+   "source": "Bollywood Hungama",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa3VTb3d2cHNycFRWdFFLbVpmc2RXdkxhUkVKYlFESlJ3X19UZlZjQmtqWkRjdEhrYnlOOTZKRC1PM0c4aldoN1NhaDJTUGZvd0pnR1JMVlRDS2NuQ1FXN253Xy1jc1JZQUYwcE1pS0IzY0VYZk9JeXBFSFlvMkZJUTZET29mV2lJOC0zQlRWenpjQQ?oc=5",
+   "published": "2026-12-14T08:59:19+05:30",
    "new": false
   },
   {
@@ -1010,7 +1057,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcENHbzNpYUVxUmRnbEpfUVRIal9ZUE9lcmRXQXQ4a2dnNXhLQ05Nb21nQVh5WlRDdWNZSFlZc19tNktGTl9FUHNRZkZsVnpXZ0JabmxoVDNaWi04WkxwNDA4MXBORXduNTlrR2tacGxGcHZvXzgtR1BzdWdueUhQcEVXZnRTTEoyV2xXbk1aSUQxYUpsVTBMdmd3d0lyZ002SVprV3UtYVMyU3BaNjUwRkdYMzExa1pSYjN6WE82ZmV4cWdLYWNRcGEtWG5XTnVsMEcwRjBGcGplbTg1T0s0T9IB5wFBVV95cUxOSG0wMmtXdFhua3g3Nmc5dnRsY0tGYm9uanZUX29hNUw5QjhtZXczTlptRFdfTWZhVmZHLVJGR3ROcWVCMmZpc0p0MDFqSUNWVnJmcm05a2YzV25neC1WcW1VcXh5Q09mTVRTWUk1YTcwZERjc1l4aFZBY0hKVDV3MzVWT1JORGN2ZElOUnRnLWZLaUJXdmJ6eGIzVXk2TGxWSG4tdkFzc0hzaEkxN0lia09rNGtSVUJUdnpEYU81QnVKSFRDOWFhSXFrV0J5ZlZRT3h6WGwzaGFIRG9hTHl1eDhmQTZVX0U?oc=5",
    "published": "2026-12-14T08:48:01+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1019,7 +1066,16 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUHBBU3FHQWJsTFozanVwMksxWjk4T3FQNDhBUWxXQXFPSFpoSVJGaFZRRFFJbU1TZ0p0T25mSkpFam8tOHh6RTJXczlwMnM1bEJHRkNxbXJUd29HclZwLWNrZWVqdzAteDBQRldfd1NmMGtMZUFDY1Vjb0VPVXlGUVlVeXd6ZUlMNHl6a1lJdFA3ZzRuUDZuRHNGX1FMckhRNjhnUl9iNi1ZR0ZvQXM4dHZyZEpYSzZZY18tWFgwbGJoTjVSS1Vwd01OMG5lQW5yX09ndTVuYzVwMWV6YU5Jc1hQalIxbG5Yemww0gHzAUFVX3lxTFBYMUJ0Y0xVc1Z1clIwT1VRVktORVdYRlBVblRYa2FxS0diUjAxSHRQb19QZkR1aWE2MjJqR2JWeXFXVnVEeTlPMDUyYlIyOG4tc1gwcFNqOW9pa0xIVFFWR1gtWGIzcl84Unc4R1lhd3RLWE5EaGhTVlFBVTJ5OGJyQW1KTkNjb2Z3ZGI1NllyMmtsX0o5cjJVVVFFNjN3TGxaVE80Zk1DR1IxRGdRSE9hWENzOUQyX1ljUGVPYkx4XzM1UlFiYXhPd1hoLU1OY2ItNUE2MUxZOFcwT0ZvRkpGUjNRcThqSHc2NjVOWUtsekdLVQ?oc=5",
    "published": "2026-12-14T08:47:38+05:30",
-   "new": true
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Yashvardhan Ahuja Prepares for Bollywood Debut in Horror-Comedy Hero Ki Horrorine",
+   "source": "Zoom TV",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdGU0eUwwX2M3NE9JNFZXRmxzQ0ptM0VnOVU0SmU1WmdBSE1ucWJiLWdPUDJNWURSRTJqLXJCbU1YN1BybmpIa2FuY2Fnd0RXSWhDRVJ2cGNWaTFTRGg2U2dONjdBcGNPSUd4UWR0Zm1Cd2hMd1JsMDB6UzVzU1JRejV5eG83cWNxRjM5NzhDUkJCY2dOSGhOVHc1bU1fWWF1dEQ2THpxNkZaMkF1ckpSS1dKckZMdw?oc=5",
+   "published": "2026-12-14T08:47:35+05:30",
+   "new": false
   },
   {
    "lang": "hi",
@@ -1028,6 +1084,15 @@
    "source": "Moneycontrol Hindi",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaE5MajVQMC1NZnEtYm1XWEttQzE0aGtyZW1uUnN2QlBfdFVjVHN1bzg5ajQ4YklMRTI0Z24wYngxZ00za0tETmctUjJIYW1KOFVRUWVUQVZMcDQ2MGhiVGI5cXR2bExnUV9hdE9yUGp6aEJlNUJXV3NUanFFUEJyWGFmZkRWTUlFSVdFZXBwZmtKYzF6LV9lUFpnRjc5c0VUalpjWmdfcFhEX1Riem9paDBvaHVBWl9aTXU3YTJ2ZFVQeTV5MlBYM9IBzgFBVV95cUxPaGYzUmtVN01zSUowMG5LMnFHS0t6bWlhaEJtV2tLUDYtQ1owdnJ1RTBDM1lia2xzenM1Tno5LU1wMjcwRlJOTXc5TWc2WDJ1U3hCRV9XZkpQZG1UUy1HbjJ5UmxKcHJEODJtU2Jiek5jYVNsWEttMVhsc0VfaFR0MUZLRGt2VVRBZ1JGUkthNkVKOUd5cXpsV3BrZjJHMlpFd1pEbjRvNlBxRVVjVXM4Z2J0LTU1aks0c3FPMFBQRFJBd21iY0p0aFZfcEFiUQ?oc=5",
    "published": "2026-12-14T08:46:35+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Photos: Manushi Chhillar, Neha Dhupia, Vedika Pinto and others snapped at ELLE Graduates 2026",
+   "source": "Bollywood Hungama",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc2x2c1VZbV9sX2hTZW11c3M2RTU1cENrY0laTEdmQUY2T0FmRTZGU0Jwa0NZMWJLR2Q4TjhuYmJNUTF3RTQ0bGtCWUNnMkJfVWRHQXNaa2J4dGFaTGpPSGwzMUJib3dkQjVDeVpMVzFuc0lCdlNxVjhHUGx4MlE5ckNLQWEtQkVCZnk3T05yQng1N1NwSUIxR1pqUGJJM0JGaEowSHZmc2lCQ2hHQTNlclF0M0g3S3htZm44TEJubjhQeFJoNHI3aUI2NmNLTTZfQXZmNXBZMFN1dnZnbTd6UV93?oc=5",
+   "published": "2026-12-14T08:43:42+05:30",
    "new": false
   },
   {
@@ -1073,7 +1138,7 @@
    "source": "NDTV",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQWUwV2ljN01LVE1QUmZEVWw5TUo0eU9qektoRHFvWnBfbW92WTNNaUpvcE5jNEFyWTBxaWRNRnpsQUhrYVphRGNmTy1vSW43WjFsUVUyVk1nMFNienlyWDR5cmxiX1J4Y1JGS0RRY2docEhtQ18tazlNMy10UDVSdXVCUjFkQUwzMzdlbWE3a2VQMk5MelpmWlhaTHJFakkwMjl2d1FQSDZmTl9XYXZtOUhWQ3k2VklsSXhVU1V6SXcxT0V6a0RQcERtVmhldw?oc=5",
    "published": "2026-12-14T08:36:23+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1095,7 +1160,7 @@
   },
   {
    "lang": "en",
-   "query": "OTT release this week india when:12h",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
    "title": "Audacity Web Series Cast, Actress Names and Story",
    "source": "EkSukoon",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zWkRKckhLcE9IM29VWjdGLVpMZEk5S1pMZEVRejlQN3NZVDV0T0JRNXMySzRiNDBodmtBQjJ1ZHIzbDJQVUhhV0NUWDdaQ2lKYnVmVXFlVnBVZ1ZpN2NJdy1LVFltQQ?oc=5",
@@ -1130,6 +1195,24 @@
    "new": false
   },
   {
+   "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Aryan Khan May Feature in Shah Rukh Khan's 'King' Trailer as Action Cameo Rumors Surface — TrendKia",
+   "source": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pNEpFdmYwS0dmNVk3MnFNc1k3cklScG01ZEVxeVJJcjBBRkhpSXFWVjNudEY3RlF3OWZN?oc=5",
+   "published": "2026-12-14T08:30:36+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
+   "title": "What does ‘run-of-the-mill’ mean?",
+   "source": "The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSk1RNzJNa0xTdndSV0NzLU9hSjM1NXFsNWRuV1QyLWJjQl84dzliaVJDTHRGMGVnbEh6OS1jcjJnUTFveTFnanJfSkg2bVR1UFJ6amE0dGQ0R1VMUnFtT0lQTldhLXZhNVh2Nlc4U0lxQlNpMThQME9PZmFTS1VDbHo5TGVSVXlvbUlrRGt30gGUAUFVX3lxTFAwaHlGUjJOZ3JUQ0ZRRVFDdHNMOHNOZWJmMTRoeWJWTDdoY0NKNkFKei1pOHFOa1lFam1ScTlNOFZwOGc4QXNkcUIzajBPMUg1WlU2TUhNVEFqcHB0VzFjcUhrcE1ZaWV2MHlXcE85eDlVV19Ib1RDa3NBSDV5Vk1wNVk0OGFNT0wyM2k0NUxZRWJvRnQ?oc=5",
+   "published": "2026-12-14T08:30:00+05:30",
+   "new": true
+  },
+  {
    "lang": "hi",
    "query": "बॉक्स ऑफिस कलेक्शन when:6h",
    "title": "सलमान खान की मातृभूमि को पछाड़ श्रद्धा कपूर की ईठा ने मारी बाजी, 10 दिनों में 100 करोड़ पार",
@@ -1145,6 +1228,15 @@
    "source": "Howl.Link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE91OTVTdXZlU3Y1MXQyd3VPcm9LcXo5V3U2ZUdPLTI1YXVaMnRwRC1YS2dZWUQzUzNBemVJ?oc=5",
    "published": "2026-12-14T08:28:30+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Shah Rukh Khan's 'King' Trailer First Review Is Here: Is Bollywood Ready for a 2000-Crore Tsunami?",
+   "source": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE51cU8xQnpxYjhfb0ZvRjRrSkJrWnlvVlpSb3FoSTR4MnY2aF9zeWRvUTlyLXFDZlJYaE1v?oc=5",
+   "published": "2026-12-14T08:28:06+05:30",
    "new": false
   },
   {
@@ -1204,20 +1296,11 @@
   {
    "lang": "en",
    "query": "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
-   "title": "Tajpuriya ‘killer’ was target before Delhi realtor murder over politician’s land",
-   "source": "The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY3dUNUJwbWlaS1Y3Rmo5Z0QzUXp3WVJSUGg1a0xVMlBNaTZiMUQxZWhhaS1yQW8yNHp1bF9Wa2hud0d3M3FGVXk5bXlCSnlubkZyQlR5ZldxZ2lnMFEzVEN4ZkZJZGNhMGo5dmdzV0N2ME12YV9lQTFsRkJKV1FkUHpNTWN5SndOVEF3RU16a3g5YmhDWFV2WGVYQVd4dTJLUGdVYlQ3dzY0dGllYXVJ0gG2AUFVX3lxTFA3ZnFxWXE0eXRBTmhIUTM2TEdmRWJ6VXZTWFh0TmNRSUVra0xiclphbDdnbkJpSXl5TGtWMG9KYVNKTVBLVkg2dDBEM2hTWWMzSGd5QU5zb2lORFhRb2dXSk55N3h2WDVraUthWkMyVzl4cnFueV9ybkNFUGhzNzhESkRVb2lPc0ZIMlhyOVRRUnlTN0RkTzVLTXd1MkExZmpRSjNQX1ZGRWlrLXItYXNxN3EyM3hn?oc=5",
-   "published": "2026-12-14T08:23:13+05:30",
-   "new": true
-  },
-  {
-   "lang": "en",
-   "query": "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
    "title": "For 7 yrs, he brought world cinema to Lucknow. His arrest brings screenings to halt",
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYWVnYWhMU0pKTTlOY05QWkNCYXFfZ09WRFUyUWRHbTgtNzVBUHBlZWtNTzVrTmdMM2pEY0tvZjY2OWVBWTFkUHBvVUpVaEpUOVhzM09NSkRoT18zb25kT1lhN2VDcjNtVHJWbWhyM3lnWVlObjBDcEUzcVJoaFVVbDBEX0t5enJYNUxiYVpLdkVnWWJMazVNWUtkdGQxMVNGdEp4UTM1TGdQeDNuWmhmVWkxZERweXhnMy12SU1JTTZvaHVHaUtvSmlLcWN1X2lTdzBjMlBOZnZSZ9IB4AFBVV95cUxNd2sxNk5kSDdHNzFNcnFCcG53TDczRm5yR3NXTm5qcHN2WXdxRnNsaUQwUVk4Zk5rZUg3X2lOZ0V2SnZMUjJ2eEQzX0lsWU5OMDVYQjRGSzUtRUh2clVtbVVUeEdMTnFwN096TUFSRUl1N3NqUGxSVzVTdTFjdkhsWkQ5aDFYQ2E5Z0lFM3NUbGhBeHFaSk1kTEVsY0ZuN091dTc3TExkRnMxVURTZXFWTndhZFZvRXJrNkhWT3NTS3VqYnhYeHRrNUFELUdxYmM1X0JvNFVBNGtpYUFzMG1idg?oc=5",
    "published": "2026-12-14T08:21:58+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1235,7 +1318,16 @@
    "source": "The Hindu",
    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5faDBiWWpLa3cyS3BWYU1RQ3BrQmt2b0d4dnp0ZjRvTWZPdndZeGNzdzV0OTF3OXlCa3A3akhB?oc=5",
    "published": "2026-12-14T08:17:55+05:30",
-   "new": true
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Shah Rukh Khan and Deepika Padukone's King Trailer Generates Early Buzz Ahead of Release",
+   "source": "Zoom TV",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEVrZTRXV3hHVGMzU1M1eHhqRlR5RUVlTDQ0RHFnSkhHc3N6bFNTZTFuYURDc3pOVGpJanQ2ZnpPLXBOMGhXQ2JaVlFUbTJhcml5dUxVOXNRNkZHeEk1NlNrdmZaakFUWUd0NWJhRjFyYnphWGJiYWk5dFJWc21TREdvV01uZkI2N29LWV9KSV9vdUFLQmhTWXhHanp1U2dFb3ZSQzFPNmFFRkN1RzhHS3BvNA?oc=5",
+   "published": "2026-12-14T08:17:48+05:30",
+   "new": false
   },
   {
    "lang": "hi",
@@ -1253,7 +1345,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQN0cwMnVLY3gwaVFkZEZXcnpnTzZ0Q2NqRUdMOEdmdWdTWHRTUzZrNjYtcnlPRktEdXVHLUV6UjFpQmY5VDczYmpwZ202dzc0R0pxck5WYnBfWm5LTTBjdXFCWEYtOWJKWjJ4VlJLOVRkektBUDRlUTMwb1EwQWtuX1g0bHVKSFFOT2N6Tmk1eE9LQ2lSanRWX3JQTlF6VW13TGFqQ1BZSjRIQkRVX2lJeGw0LVoxbi1lcUd2N2ZDYmliNDZsU1EwSWlzYUpPTm91bUFvQUwwVTREenRFWmN6Q2pTQzVId0ZTa0tLYtIB8wFBVV95cUxNYl9qMGxuTUtkdXRIYmE5RVhJQl84WlFuQkVUWHNoU2Rlb1p1SVhsR0o3bGFPbEsxVjU5NVA2ck1Ob2VIQ185YVF3cWJWdXExXzB2ZzNqdlEyb2FSUjRBY2dnZ1lNWXZFQWI1SGNPNEVKeXNpbjRoeUs3UGIxZTBpeEtsRDJrY3BId2kteEd1R3hwdXJMeE0teUlXNmhwaEt1ZjdaQjV3R1pMSG5VWFllbi1xaV83NXdjZTlOanFqajJjc3V2MkZ3ZXRTa3ZGZGltMjM0UEh0WmNFNDE4bXdNRG80cEp3U09VZXBpRTR6SGoyQlU?oc=5",
    "published": "2026-12-14T08:12:21+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1280,7 +1372,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOWV4WlVHSklaVDVLbzI2RFRiZ0lMd0FBdzBBMUxXWGZ3UzNxREFnQW85YnVDeEg2ODk2dnRYZjhKWW9XSm5rV0dlMXZZQkxaZTY2ZEZaZ0ZkVVRzQTZpUFk2SWJuWElhZWl5QXZ3Wkg1bGJKTURkWXVyVExYMFF2TzlxS2lHZ2NsaEt1MWZOeGYxSVgxVnhocS1XSEt2dnpibGJVTzhKVU5TZjZsOGU4eWVZSW40UGktSmNNbUw5T1hadHMtUDU2RGZ3bFdISUpVZU8xYUdTY2VzSFFBU1RjUlM3OWhXN05KdnNuNVJ3MG1kY3IzS1cwUnFPY9IBggJBVV95cUxPOWFYa0pjbUpZVEM5bnZWeER1Tm54VTFrWmRpZVJ1b1RvbERfTWotbHdEQ3lBSmlXOFY4YzU3eXg1RFczbkpKUVlqbVVHYWdNU1ZqaE5wSW1qeFZ1WDFMZ0ZNTVdoQ1JzcW1kVlRUUzFQVnpPMzRJTTZiYWc0bWR6MS16bkpDX19JYVpFTkpJdDhaVXhxM3loeEJxQzRKYnhEcGtNTGFDdjNZeGM0d0xiMGdsZTU0bTVzZ3p3eFAteDdMMWpDc1l3bGdsWVBPQTQ4UWRXSDhjWTZMQy1UOVY5YzVGTmxKLWNUZldNeXhPNDFOeWV6S0VCQVNlcjdGZGFwVXc?oc=5",
    "published": "2026-12-14T08:08:25+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -1290,15 +1382,6 @@
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMGptakZoT1lYT3h2LTlmb01CcVV1Y1duYnBwNllvZWlmckVKdFZvUVhVc2RkczNJS2xMV1p0MW4xT29MOGxQRDc5aTlxNHRadk45dEl6OHBvV2NVTVB1eTVCdVE0cHU2eC1VanhaN1Mtb3FZWWJnaEh6ZnJDRWFadHhhNmhrdnkyZ1ZuUTlCYnhwOWxwRndGMXBiTFBUODdRdG9VUDZodEhtaWpYT2hTNDBUTC02b0N2aTdzNnNTUHB2dWJPNGpJZzE3VU5JRjFQckRYbVdmc1DSAd4BQVVfeXFMUFhiQ2ZOTlh2eE81cGhuT1QzOU5pQ005aUV2VzZESnpCLWpwdGFSMnhobnJkX2pSblpLZWdlbEh3V0hwZTRoTXRZLXBFblZJcWszNzhEbC1mVmhJNWZmZDdFWHI1MmUwMDRkR2lZbnh2M2tXcjJmcExuaXhIc3Fid09IZ0Z0SS1aUGlGVHQtR3BsYXRfSk1xVVVRb1hZYkV5TFFPeXQ3bF8tTzNET3ZYTlFEUUkxRXZRUHZpTFlUTzJiMzV3TmlPbkZHakJoUFhwamh3S2JPZlh6NnRJTFBB?oc=5",
    "published": "2026-12-14T08:08:22+05:30",
    "new": false
-  },
-  {
-   "lang": "en",
-   "query": "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
-   "title": "For 25 years, Karan Johar has basked in the K3G glory, and struggled in its shadow",
-   "source": "The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWXZhVWFxbnQtQXJIeU9INWRDeTl2UWM2OG5ZaWZrU0l1LWpoV2p1d3RTZWRwbnVXRGpRcC1waF9WTzdxQnRKLS1SZEJiTDAtbFYzb2ZZSU5VYTF3Zkc0dkFDWVRfX3Vwb2p3aFdzLW1JTFJ6VXFzb05fV3RCRjRtNzdVeVdHOEZhcTBZQlF5ZW9qR29KdFBid2U4dGwzdHIyQTJyQmhDWGxkS3M0U3lNdnYxMVA1bmppVFRIT2FBakpma1FsdXZocDdZUDJTT0dObHpzdE5sbi1UMVk4c2ZaNWt4aW5Eck5yaExZ0gHyAUFVX3lxTE9oNVhSNzlOYUkxbGx5dVVzMy1fcGcxN0N6emc2aHU5Z3NYSlpqVlc0Q3JFZmJZRkowSGpsczVXUWhYZlkwaUF3VnFxWjktV0lvU3RjeklvcUlaMlc4bkJqck80ZEo0UV9SQU1NeVVWamlpYWRNYmtvMGF1a3BFcld0R09HZFRIZjFUVTIxeFNGVW90SnFMcnFXZnlxT3FvVkkzcERQbDNFY2VCWnp3VnJVeDFORWg1ZXp1TTdIZzFkcldaVURBaGt6eWl4eXpCcldZeEdiYjk1RWhwMFp3c2QzNmx0NU1Ienk0LUc2MkJtRFZB?oc=5",
-   "published": "2026-12-14T08:06:34+05:30",
-   "new": true
   },
   {
    "lang": "en",
@@ -1334,6 +1417,15 @@
    "source": "India Today",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYXhxRXZmZjNyZ0JsV1pPRGdPeGoxcjFlbmRSOTF3c0M1R0Z1MnBsRDJFOEtwVTU2TnhySUJfVUJBdzNsUy1ZZ0Y0QVdScG50SENqUVRpSk5vNDNUWUpmZVV4N3ZKS3N3NGJvWUNKcElPSGdGanhydEdpcUZNTHBkN2o0clNiZHUzTmlJX21DQ3FfQlN0c29OOS1tTFFjNFd1eEpEUXBRbHNuMXVWUVh2OUlVbVdHdVl1QnprOGhBQXU5Uk1GUThwVzhlLVVCcGVhaDJncnpTNjVJVndpV1HSAeMBQVVfeXFMTjNHUFVoMGgtQ1JieGp2V2p1Y2c3d2ducnJMTnZBWlpadlpDaUVWb2ltR0ZDREhsWlFDQlBTVHczOHRqU0syOXF2b0YzX2E2eTRqdERxVHlOTjZwdk5KNnltTW5GY0ZqWGxmRHo1YlZXRks1SVlUVXAyZm1kRF9OUVhLN1pCbXdER3VzMG9sOEZ2NnhPbDFRX0FWVDVJMXVFaE1rdWNydXZVcHhfRG8xaHVuR1NBNGtNc3B4SWZJaTh3UzZuWEx4dzVrNjNFRkVXTWg2c3NYS1pvMzloQ3FEaHU4ZGs?oc=5",
    "published": "2026-12-14T08:03:21+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "AI-generated fake 'Monster' teaser trends amid Salman Khan's ongoing shoot",
+   "source": "NewsBytes",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSTdMVHR4WnNKR2dONGtTbzRRYmtwcWxFOFRRajV3VzJhakgyTmEtaU9Zd0JkYnkwX0RIUjhDLUNlNWxhVkE1Wm10UDhvTzVWLUJKM2FzczA2NmxiV1lJeTkzWG1qWWVzbWJna1oyTmliN05mWl9ldkpLRS0wWkVmVFQwRW45cWI5Q3FuRGRvbUhILXZ1R2RpMmRtTE9FMkVSY2dHNUhwNGNqOTcyS3I5eDl5ckY2LVlmcFZSQm5yWVozdw?oc=5",
+   "published": "2026-12-14T08:02:17+05:30",
    "new": false
   },
   {
@@ -1379,7 +1471,7 @@
    "source": "Firstpost",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTHJwb0EwVWpNcDBISG9hbGFNN01oekhwclFXTDl1RFVobnhwdzVKUzA5dDJGQzkwUFhqRWpWYW83dU9ReS1BWlZ5dGI4ekF6ZjdKd3dBMzBOekJCTk9IZ19wakZNTWpPRFNqWjVwNXdzYnFBT04wc0RnSVpwR1VCdUE0NWNHSF8zTE9lbDF4Y2R5bFQzbC1oNnFfMF8yNVE5bVZubUVUaTl4c0g5X2l6adIBtgFBVV95cUxNeW9Ub1VubjJ5NE5lWTJyMk53VFdxYThMWW9sTF8xSWdiUk1JcXZkdTNXZGFYTXZIVGhwLUF1c2Z0VTU0cWpFdkFsM3BtZkNIMlVDM1FVZ05yeVhaUldHalZrM0hRZ2czWTJ6Sk9iNmljNHl4MkphYkppSmQxQ0h1T19kQzdOdVdHcS1uamNmdF9BXzBreENLNVM0d3dpazFpMy1OOEJJRXduMkFzd1FacVJXMlhPZw?oc=5",
    "published": "2026-12-14T07:54:33+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -1433,7 +1525,16 @@
    "source": "Onmanorama",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcVp2Y0FUMTFEZE85Q1BQanlfY3lpd1U3U09JTXFfLW5mcVE2QXNPYVhwdjl6WkprWUdHZ0hURzdhbmZxcV9HZ05MZlZFbHNEaTU5TldjSXd2eU42N3dPWHBQZ0p1dTVqb1dIa2xJMnVQbWs3SW5QaXY4QnVNaUt3dWFxUHlUa0dnSl9NbVN3OXc1TmhHRF9iLWMxdG9Tb3VfVDJTejMzdF9tRDNHcmp4ZnlXOXlWYTZxZ2FDTWRVR3dEWTlBVzlmbTlRcG0yOGJPSnd4eHhDT0x3NG50SzhOX2hLSQ?oc=5",
    "published": "2026-12-14T07:46:56+05:30",
-   "new": true
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Fact-Check: Did Monster Teaser Leak Amid Anticipation For Salman Khan's 61st Birthday Surprise?",
+   "source": "Times Now",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMG5IRTBZY3ZUSjFBcjZzNG42Q1NmamV2T2dFakQwaUZBdm5ZeTRSNjdHTFdValc0aXB5Vk5EZ25JbHVYQkNVN3M4TUp6V1lsT3FxaVFQdnItZGR5RGVSMUVsZHRTejdSWExOcE54NVlnUmNsZ1dtWGpOMWVWMjc0MmQtbGloTVBiZTRkc1ZIQ1JGWHBaeHZ3X2xLZU82RnlWemg5RktaMXhUX0ZhdGZmZmh4NWNsVVd0UlFCN3BRTW5JRGVZMi1aSDhFUVFPS09aMnZQN1p4MlE2X0EzV201RUxsSG03bUU5aFR5M1ZqS0szVVo4MkVRRGQ2QS3SAYICQVVfeXFMT2NMbVNLcjNQUW9iYXl1emJMdmk0SW9oS2h6eDc5Zklwb2pabjY2SFlZQU5uMnBJdGY3WGcwS1p4VHk2dzU0VkdvclZndmxkampNdUJZNDg2d0pBQkVoVkZOdjNqdkNIeVlyR1dON2czS0hVS3FoU2hnRUlITmNLcDRXQVlwTHEzY01UWExjYXZHNTQ4a0t0dm9XVUZxREM1N2J5ZVdrMXBJb1dGaFp0Wk12cVE2bzdSbnZXSzVtU2F0TDZLNDAzT0I1LTA1aVQ4Y3JtZjdhbVZhUF91ZFh4VnQ0b2N5RDhQX0NoLTExbzFyWFpXanVoMm5aeXdMa2oyTmtB?oc=5",
+   "published": "2026-12-14T07:43:21+05:30",
+   "new": false
   },
   {
    "lang": "hi",
@@ -1455,6 +1556,15 @@
   },
   {
    "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "King Trailer Release Time: Here's When Shah Rukh Khan's Crime Thriller's Trailer Will Be Out",
+   "source": "Filmibeat",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOUgzdWoyMUdBcWFBcW1RcWJUVFZQaEFvOTZMRlJHUGNSTlBqaFJOSGdBci1JWEtNWVB2Rkt1TWpDdmlFTnA1UE1QazVQWjB1eEZlazFGcVhscXUteHo5NXBUN0FFdUY1OGxBRS16elZHNXBXWUExaGhJNlluV244bV9IMERCMUNqNXRfRmRQMjNHV1JzdlFoMXN6eDk3WGFEcmk1ZFdsYVZ0Q1UyT2hjTTgydU1naGtNT0VNb0ZyWWdjWkgtR3ZOX0hmbl8tM19GSXFNUFpxcFk4SUtHbnM0?oc=5",
+   "published": "2026-12-14T07:30:12+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
    "query": "box office collection when:6h",
    "title": "Eetha Box Office Collection Day 11",
    "source": "Sacnilk",
@@ -1469,6 +1579,15 @@
    "source": "Sacnilk",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdEVsbF9WMUQ2Vng0Y1hTYVIwenRLUmdXRDZCZnNnbWVaeUJvRUllMW1yTFpFbmxRS0hOZi00QXN3LVhRYmY4R0ZaMDhwVTcxelVvTEJTM3ZQVmZYNFc5WG9HS1lKT21JcGdwVC10d3RRekEyS2JCeGpwZWpjYlVQYURLOHJJWXpLVndqQ3hNOXRJNlZyWm5pTQ?oc=5",
    "published": "2026-12-14T07:29:35+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "box office collection when:6h",
+   "title": "Eetha box office collection day 10: Shraddha Kapoor’s film sees stronger 2nd weekend, earns ₹86 crore | Bollywood",
+   "source": "Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOOTZkaERyUU9UajBKekN6cWluam9Ucm11OHdRbnFIU0RoQW5lclFIblJPUHp5UldUQl85eVFWMXhicU1tTllsaEN0c0Iyc1JQYkF4MGdUclQ4d2R4QkJEejBiYkYxVzdLeGh0Y0lQVUtUWUJvbzVadWkyZl9hWFJITk9RQXBKVUdQRjBodzRCaW1FZG8zc1BKX0s5UmFmNjRpNWtVbWUtQlV4RzNHcTdkVE5ubzRyQUplVldjN3hkUUxxYlYxbUVRR1R6blFFQnpfUW9Xa3FST0JNall3elpNRWV1aGJDRnlXN0ctU3FQSkdBdkdZckpEQ1g5d3l3dWk0eFVHbmFielFDT1lV0gGSAkFVX3lxTE15UHU1YURJSV96V0FRSjdnejFUMmI4SGkyZzlMZmRGMDhMRk5vU1VENFRkOC1nZEtlUkpQZVVJengzdThoNmljQ0dUbDkwV3ByOEtLTUY4MG5zMndKcVRJUzZ5bl9SdjRzN0NBcUV1MnVnbFpLeFRhZWZtMDY1bVlCWDRaVWxYY0RIcWtqNTF3SFJ3bjZmN1p1THVYTFQ2YlE4b2M1M0FoZlpvV0ZLLUxmdXV0aW1MT09vTm02Z1R5Q0oxZTUxam9xMzRQMFh3SmJaOVNCeElIQUpMdjA1QnFFRXktRmZ3OVJlVUoxazVZSDdrZi1Dck5VN0FWZHQ2V1d6T1VjRjNwcENJYV9ZNGN0UGc?oc=5",
+   "published": "2026-12-14T07:24:58+05:30",
    "new": false
   },
   {
@@ -1523,7 +1642,7 @@
    "source": "NDTV Sports",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYms0bC1jTXdDaUtZdGJlR0JmRm0xeHQ3RjFNeTJfVngyMDlrTEluNzFGc3lkVUJPb3JPTWRmRGhzMzRCUUJYeWhTaEdnRjhucTNBUEdDRFpZZG55M1NNTDFzd3hZSWpJa29ERERLUkkzRnpsMjlMX1g2MnVoYnVVTS1VN2MzRnEtakEzZjZ1Yw?oc=5",
    "published": "2026-12-14T07:23:26+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1568,7 +1687,7 @@
    "source": "NDTV Sports",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdVlBSVp5N1h6cm5kRm55S2NySmRnNkQ5S1RrN3RZaWVEcFR5a3c2TUtrcEcwaE4zZWxhTHZQeXlfbnkyX1pUNGFEaUYxcG9SVVBDNm9oTmJWQXhwbG1Iejd3UHVsODNsNTRQa1Uxc3JDQXdYcFlxcEs3MWJ1NjlBQzgtNm02Z2xXNUhteFRxN2NnQ2ZvUDBFZW9YYUpGZnp5NDVfd1VMbUZ2OTFiMG5KUTl3Z2VRVkpOQ3JzSms2eVc3cHMzbVE?oc=5",
    "published": "2026-12-14T07:17:37+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1622,7 +1741,7 @@
    "source": "Firstpost",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV0Y3WUxBdnY4R0NCSnZHV0tJVlZEWWhWOVd1NGpQeXhpOEVEcEJiRlhFWHFlSlRiRU5iTEJMWkRDZ2RIMmJpSFpMZTAxTF9lR3JicTVuXzZDLXNWX2NodkgtZ0lUTHItUVdPRm5yU2QxUV9GbXJiYkgzVER4bkJud29XY3BDeGVTT2NIOF95NjXSAZYBQVVfeXFMTVZhTEgtcDdvcDRYdklNTllSa1F5dWM5czRlbHprTGxTZ1BnY3Q1R3RzMVM0eHcxVG1tbmlIOVZUZFNjRkIxVU45NDVQSkhzNGVCb0hBQW50Y2VhWEFGOGpnQUJiOXhZQU1PUWg3bHYwZTFXVXN4Ym11X0RVTjdJd2VCTHJkS0szWmtNbWNzUjNzZWxiTlFR?oc=5",
    "published": "2026-12-14T07:10:17+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1672,15 +1791,6 @@
   {
    "lang": "en",
    "query": "box office collection when:6h",
-   "title": "Maatrubhumi Box Office Collection Day 10: Salman's Film Earns Under Rs 2 Crore; Check Total Earnings",
-   "source": "شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VZzhyNGpDRkswdExmNm9Mem52TV9KX0FhdUtUS1FldHRwMTdScjI5bXQyMlJOUHhUWFNBZWVqNklyd1ZsVXF5TVJ5SjBEN3VOdWkw?oc=5",
-   "published": "2026-12-14T07:04:48+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "box office collection when:6h",
    "title": "Amba Box Office Collection Day 4",
    "source": "Sacnilk",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKQnhlQkdvVS1GZzBBRUV6VTIyZWplSDJhMDN4X2xiYy1Da0NQV1Rjc0FLcl8xM1VMZjB6TEtyUGNodHpHcFM4Q0c0Znk0VEh0M0lBdHFLZkVuTDFYYWg3RHJBSUdaQS05eklKUi1PdDlFRUhDelhwVEtHcw?oc=5",
@@ -1712,7 +1822,7 @@
    "source": "Onmanorama",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdnJfb0ZVWEhIZDVSbDRkYVpkRkxaR3dUYVg2T05OU3ZYT0R3YldRRHpWWkpBbkh1R1pWRVB0ME5GUU5kNHhfZlVJbk1SM1pQcFZZRjZST0hvcS1TNEN0ZHgzNFdEYXRmOXdOQnp4RzNQSFl0Unc3X1FtakxuT09rOVRFYWNBUDJnRWptM3FrM0xBbFd4elZzcnJLeVo4aktXVXNIZHV3VkJrZk1DcFowT21B?oc=5",
    "published": "2026-12-14T06:58:42+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1730,7 +1840,7 @@
    "source": "Onmanorama",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTjREQnR3VmMyM2lScXFqWGtrcFZCYXU5aTZaeXFORTdhWVpCU09pMmxBeTk5QTQ5TDBycHYzd2FhOExtRmpvTVViY1FZMmduVHE3YnFpSG80UkVTUG40Um5YZGhFc3NacnM0Qm1pdGtfbWZSLWVRbHRaOWxTMC1JMTlxaGh6dXFIc1hoOW8xYUMwckxoTUVITF9xQ3o2a1RRdi1r?oc=5",
    "published": "2026-12-14T06:56:59+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -1740,6 +1850,15 @@
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYXZKaVZVZUtYWnZYemZQWks4RVRVUGw0OUlMWnpYODFGamNPX0tqT2V0QVRsTFJ2dDZhVXVmS1hQMU5uWEVXUFU0TEZvNW03TWx5bUNpR1ViVDRMcmdpNG5JQ0hwQTl4VVNSLU40ZlRPMG1mX2lVaXJJZVhuZXdReU9NMjB1SngwWG1KbUc3djdfQWhzN3BqWHNiTU9JVkZvZDdBX3FoTzB0SUt4WU0zaFZfa2FKNFFMY2doU040c2E0SFVDS0lGam5pRlJUTFRaLV91X2hkZXlkU0k5SmczMw?oc=5",
    "published": "2026-12-14T06:56:52+05:30",
    "new": false
+  },
+  {
+   "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Kiran Abbavaram’s ‘Reality’ wraps up shooting",
+   "source": "The Hans India",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYzJUQm1WZHdSd0lfNmQtWVlyajZfQlZIY1E4d3hBT0gwV3hhSHFtZnJxTmduRld1enlhalRNQ2YxM3F2Z0pmYldrWUVFa3VFVkZTU29sQkY0dnBvN2huUWtjSVppNWN2ZHhuaE1oem5FVUhCai1YZWZNcGVtZ1dWSG9RRXZyelZLZUU3RnpxeFNUM1J4ZEZxZ01WT2o?oc=5",
+   "published": "2026-12-14T06:56:31+05:30",
+   "new": true
   },
   {
    "lang": "en",
@@ -1757,7 +1876,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV3R0OTB2ZDJ3N0xFbU1SM0U3VHJ2T1AyVk0ySGJFQzlPV183c2dYZGNxM0JrdXdQOGwzNG5QT2hRRHM2VGhTbXVnZHZ5VTY2b0ZhU3ZtVGNLVnk4VWRIdjZXcUpjM2N1QnJpMmFzRkg4MEN6dzUxMGJrei0wYzVhYm1wV1hLcXJQZXBaV2hvZ2FwdnYxMVJPZFNoVkdobjROa2RuMnZHbEd1X1hKemJEbmtPLVFZby1LMnp1dmNnUE94YjFLbkFRV19B0gHKAUFVX3lxTE5XdHQ5MHZkMnc3TEVtTVIzRTdUcnZPUDJWTTJIYkVDOU9XXzdzZ1hkY3EzQmt1d1A4bDM0blBPaFFEczZUaFNtdWdkdnlVNjZvRmFTdm1UY0tWeThVZEh2NldxSmMzY3VCcmkyYXNGSDgwQ3p3NTEwYmt6LTBjNWFibXBXWEtxclBlcFpXaG9nYXB2djExUk9kU2hWR2huNE5rZG4ydkdsR3VfWEp6YkRua08tUVlvLUsyenV2Y2dQT3hiMUtuQVFXX0E?oc=5",
    "published": "2026-12-14T06:55:41+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1779,12 +1898,21 @@
   },
   {
    "lang": "en",
+   "query": "box office collection when:6h",
+   "title": "Maatrubhumi Box Office Collection Day 10: Salman's Film Earns Under Rs 2 Crore; Check Total Earnings",
+   "source": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcWFmT1lhVnJqamxiMXQzXzFmUlRRM2E4Um5Vci1oNGZBeElqNW9XMFBmUGllYkk2dlY1bGdsaTdIdl9LSXhhWExjclQzRGlvLVpGZElJTjd4Z0dneGFTOEktTl9CanV6cmo0dFJwLVUzYzRMTlFJQTZLc1VhcUVMWGdFQlp4czdUakhjbklSb1JJcENOUDFxSlFSNnFEYU1rRWFLZHRXcDZHZ0tUekVWMnMxR2ljMU40UGFGbjRfUm1LNjc3Ymg3dmNmSElzSzVMaFNMam1mcEtsTUJ0LUxiVQ?oc=5",
+   "published": "2026-12-14T06:50:38+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
    "query": "india site:billboard.com OR site:variety.com OR site:deadline.com when:24h",
    "title": "Nithya Raman Urges Los Angeles to Drop Its Cynicism as She Becomes City’s 44th Mayor",
    "source": "Variety",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZmJRQ0ZmM2psZDduZFc2bnpJekh0LU9vaXkxSEhxTW95a054SGZlX2RoQVdYb3ZzTUxraHVLSi1LWFVNOUd2eTYzN19PM2I5RmlqQTRsTHJKNnNnQ09tdGxlaktMRjdvQTBQT2I1WEUtUjVhNWV5S3BoZUxKSGpnZzdsb2Y5WlVGZXpaLQ?oc=5",
    "published": "2026-12-14T06:50:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "hi",
@@ -1833,6 +1961,15 @@
   },
   {
    "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "King Trailer First Review: SRK & Deepika Starrer's Trailer Is Fantastic But Last 30 Seconds.....",
+   "source": "Filmibeat",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOXzF2YncyVDdMZTBiWlNqandfbnlVb2FfR2ZRV01tYzFNVUJFUUVBeTAwaUNCVVJmdkpKaXVYWl9qRE93cHFXdVNzYVFTT29FZEIzQklrYm9lVEF0cUtXSXh2TW9TSUJNSzRUcFVaMUxveVpLT2dMLTc5Si04OWNZbElEU3BCM1hmTGc0WEx2dGpKRHZ5QVpfRkljTzVaV0w1QVA4Nm9zd01SNU9JOThsMTBmR3VhUmx5X3N6TmxMbWlTdjRHMEFlQm1MejhIYk1idlI0bVMycExJYkNranc?oc=5",
+   "published": "2026-12-14T06:45:24+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
    "query": "box office collection when:6h",
    "title": "'Mayan - Beyond The Shadows' box office collection day 11: Jayasurya's film crosses Rs 60 Cr worldwide; J",
    "source": "The Times of India",
@@ -1842,12 +1979,21 @@
   },
   {
    "lang": "en",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
+   "title": "Abhishek Bachchan says 'King' is 'for Suhana Khan'; reveals Shah Rukh Khan hasn't shown anything of the f",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxONkVkUlQxQnVGaFk1YW1qUTNPVkYxVDRaakNPYVBlS3FVMm1qTGFLbDFZSHA1M1huMzRtUmZrd1Nkd3I3MFRlWWZ3TV84Z0JhNDYzYkV2V2F4TFc5b0NFMjBqTlhiMUtsTHNUaUhKdmRTbjRyZWRlV0xPWWdCOERkQVBwSHNoU0M0S3ctQk4xWU5Ra25OZ1ZwTS15T0pHRmtfMkkwT21qNGJ2LWtsdlRIdlY0bFFVZ3A5ejZfN1NsQ1FOWldvTjJrZVU5U3pDLUplZC12UzBtWUdqTXRJdHFsbE1aWWcyN0huODJYZ1VINmZpUlc4YWlneFpxb2lvbU4tbHlOdU9yMHE3RjRCX2dxbnpGdi1rN0t6b3JXWlR2eVJjN1VUcmstNDBIONIBsAJBVV95cUxQVEhTNUprQXhQSXJYTllxM2RvMUdKcWtubERkY18zMk5mZzBkZWVXVi1JSlNiOU8tNGFESDhqbXVNU25fNVdReHRzRkpybGJGY1luU1VTV29lNF8xN2tGbGc0dVBVRTNzelNVX1dUM1BrM2QtLTdSTTRleko1eVdaYzk3bnRFX3N1czNCUzl6bHg0Y1NjbDFGcG0zZzJzODdmWjF2Q2pxeFVacnpDN3B2WV9VYU1zUnMyTnlua1RCODNFV0M0UHVyM2RSWWUzcUctY1hacW4wUTR1ZzRDdHNySm1zNlg3OV9xUnZWLXZXUjRsdURidDEwVFVQc0cxTjg4czRvOGxNWGNyUDZFUDFDTTBhTVlRMERyakhnTnpaZFhER1BuRVhOVlZwY1NXQUpp?oc=5",
+   "published": "2026-12-14T06:43:00+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
    "query": "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
    "title": "Mini Crossword",
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPblhlSFV5N1EwN052X1AzT0w4S2gtSkkxQThPMWZGeWNEeHREb2Jjbnh1dkdjOWZKZlQyakE3MjVMVFItZlJXN3A3MHNhdThaR01PdW05V2tkOFRUWHlEdnI5WVBvSFRfLUVtQjBXSHJZejA2Y1pob1MtY2JHekRzTDdn?oc=5",
    "published": "2026-12-14T06:42:54+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1869,7 +2015,7 @@
   },
   {
    "lang": "en",
-   "query": "box office collection when:6h",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
    "title": "Sadhak Bamakhyapa Hindi Release Confirmed by SVF",
    "source": "Baap of Movies",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkSkRKMG5QcUNENmg1T1NMSXJwUEJjMFEyaVZEbG5GOWVNUjZmemxOTXVPMjNxb2xrdFJLT0NpWXU2U3dXbS1VRGdsbm9oV0lxekxITHJWd2RwdEpfYTZkVUlsWFl3RExi?oc=5",
@@ -1883,7 +2029,7 @@
    "source": "Onmanorama",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUjFNMkpWM2JzZWVXUUt6TmNnN1ZVUzdpQzJPdjlCU2IwSWJlVnNVNXNCREtlM2lKdk4zWHVnY2tMSkpVMVBLbC11U2Z4QzlscVhpcmc2QXR0V1N3YVl1WFpoLThNV0hRaTBNZnNhakExOUhOWVdqS0tDNlZRY0lyX0NCYjRBS2c1c2t5LTVNaFNzSHVCX0UyNXBTcHBaYzF3TEpPc3J3Q3k4Zm9KRlNwejBhRFJvNW5ubjl6N0pCZkpwVVhRTHBjeEs2MFNjNlpPMXc?oc=5",
    "published": "2026-12-14T06:37:55+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1913,24 +2059,6 @@
    "new": false
   },
   {
-   "lang": "en",
-   "query": "IMDb rating OR IMDb india OR STARmeter when:12h",
-   "title": "▶️ The Apprentice",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51Q21yN3BlWHFzZnJYUG9WelgySVVMcGJlcmc1dEhQYlVsSjRVZ1I0N1NnVGJ4eGlzU3pGMHdaMjNabHkwY1JFSjN1RmpkUjFranc?oc=5",
-   "published": "2026-12-14T06:15:18+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
-   "title": "Weekly Horoscope, 14-December to 20-December-2026: Explore our weekly horoscope and navigate the week ahead with confidence",
-   "source": "The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN2xPY1ZkUnlTek40Rlc3NUF4YTVScnIzRVdhVlF1RXNNM2JJV3VXQjlzUG90Y2YwVG9aTmlmUGp1NnpzM1Ffenl3b09qbUZlaUN6WFhSYV9SekhjZVNBbF9ZcjllNjJTR2lFOG5QVDF6bGJUaWdySlJYTnhvc2p2VUlwVXJwMnpmZlNra2wySXV2Q3JlVlFtbVMydkQ3VWlZam5vQWQzNmhjUWRuR1g4X1pVWGkwdGh6WnJJbjVsWmlaV3hhQkVReFlKUk9veXdremxZLThuU2V6Zk0wbWfSAeQBQVVfeXFMUFBOa2FLRUZMNUpEQmx1NDJPcVZkVC1PZFMxMTFmY0F6UGgxMlJJZE9sRzRqUGFzdWV1YUZXZVoyWlAwZnJRWDc1b21QSEhRM3cwY3k2M2tTZzRsQ0pvQWx3UGRNU3dwanZtaGY2ZEpQdnVDaUdjcUdsZTdnVklaNWdXSE1JNXhQWmxHaGt1VHF2NXZPUWpfQzF6Tk9OR0UtMnM2NVBWekZuc3RtOUJfZm9CaHdpVXBwMVQ0TVM2ZmZncUMyc01qYTFZd2FFUmY2X0oyZUphaUVJd2lLN2pBRDl2bHpQ?oc=5",
-   "published": "2026-12-14T06:15:02+05:30",
-   "new": true
-  },
-  {
    "lang": "ml",
    "query": "ട്രെയിലർ when:6h",
    "title": "ബിഗ് ബോസ് മലയാളം സീസൺ 8 വിജയി ഷിജിൻ എസ്; മുഹമ്മദ് അസിഫ് ഒന്നാം റണ്ണറപ്പ്",
@@ -1955,7 +2083,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWmxwTk1vdldJSUZKdHBBTW00aWFwN3ptakF3UzU2c0szMThFWnJ5WThFQUZZWmRRNHhHQk5rcGxJZXlpSHJyRFFELVhiR0VOcG1HQjdZV1RGRENiaWFFNEw3MDRTNXdURUtTV1liUUdjZVJzOWtrYzVGeUpCUHg1VnozQTl6cDhUVGdaQ0ZYWFVBank3dmJmYjZyUjFxRWswaFJDYkt6Vi1nd1N0TTBn0gG2AUFVX3lxTFA5Um9hTWxjaTBHd2IxWnRUNEZEdy1UY3VkVWZqdUQwc3RMU0k5Z0EwTllCOGtGZzU1SVNrbV94NUZ0RWZ6aGdIbVE2U1htWWwzakRuMFNWTG1tSm1wbzRtazd6WXdxV1ZxVXVDUDFOdW5uV1FZLTYxOGtiRjlTdE9oOE5jMWJrOW9qTmhEbzU2ZjlsQ0xtdV8wNXYwWDc4dC1PVmlkMzVYWjdSOXB4ajdfV1lHMjl3?oc=5",
    "published": "2026-12-14T06:10:59+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -1973,7 +2101,7 @@
    "source": "Firstpost",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMWdtMWt3eG9tR1QxNTdWdGpfR0tDM2lvVzFNV2JGU1VISTU3aUwwZXNMelZTYjVsbDZuRVJkRWEtU3FFdWNPZHR2d0hqVlVyZGQyenVQdHQxQ1RYVzB4cGdhN3BoVUN0WFNrY0dpRDFXRGtHdHZYS1FrTnN2RW9pRXFBMnNnMGVFTGVvMXdpMW8xeW4wekNJUXI3SWtTeFZqejdxSUFYRGd0ZGRYUk9vWDFGNFFJNzNHNlQyT1FWT2lNejlDQTBMejZSZnZaTWk50gHWAUFVX3lxTFAzdUdCWXBOdEVoSVNJYnJvWEVNdEZVanJRbGEzN0cyMG43bXRoN3RXY2hxLXlnaGpiUFFoMnB1Tm1nWk4tcW9LMVlFOTdzelp6YTFhNE13MkFQWUJYT045VzliX1dkbXpPRjEzSkVmSXVoSlFGdk1OZ3ljNlYyT1Uwc1liRGlxYnVTc0hjdXVYXzU2UHB6VDByU2JxV09zTlNfVnp1ZzczNEJ1YmtlaHNET2NqSC12Q0xpaHJqdXJFVWhsR1Y4dERtbTljTDIwYVFudklkZUE?oc=5",
    "published": "2026-12-14T06:08:00+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -2018,7 +2146,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMXNGVVFfYXZhMmxlY0Y5Q3NrMVJ5ejl4WF9qTXZRdlYxdmRIcm04ZElCdnMzR1FzWlkyQnhULWZGQ3lOeFpaQVBEU0I2ODd5WE1HWlM2bzY5LTNBVlNJUldxR1NXS19XT1MyWFpaZzFJb0k1LUpZYWg0QWhPMU5IT09ya3Zldkpwb1RDLU9BZV9nM1BSWHY2RHNEQXFpTGFZeGgzNjIxTzd0eUpWT1NWSnltd1lzVU9HQTJFaWlwcFNybHAtQ3V6UkpCM2pHcW9KeDA3MlJ30gHcAUFVX3lxTE8zd3F0N3VOc1BzaVhzUVBvamhNcVlJbU1VdmJGMndZc3otUWlTWElUZHNEeXk4cGQzTjBwajVhR1NHMnMzRkRfbFFOU3RlUUE1akVTMzVPSzBfdmtDVlFNOWtzXzlVY2pYaEdyc183X1FXSmdSUS1TRkxNbG9TRXNHUC1WUVJUZGduNm9fODJJWXJ4Z2R4QnRsN1FkYXlOeXpTTFRCX21zWkY5bGdYYnVwYXl3RS05dHdta2s0ejhEUTd1Qk5pR1hRSURSLVpHbk0zU2J3ZVZJNWFacTc?oc=5",
    "published": "2026-12-14T06:00:34+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -2027,7 +2155,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOC15OWlGamdQU2t0X2UzVEg0eEJKN1BYYktPUkRWSGVwMXZRN0E2amFVZG00NU54VklMbVZ2eHItTDNDNzdHNmRDVEphWS1mZHlZUTAxWVhvUzNheWRpQ2lzek9pTElwN3ZFWlBBeTlBTUJ4OEIzOVBnUUxMeUZZb2lEajV6UVZCY2JMQUxXSmtXM2NwODdhVnVhYmgwLTRLZVJiUVV3dGRGNzhWdk1wdThqU0VibWp6?oc=5",
    "published": "2026-12-14T06:00:30+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "te",
@@ -2037,15 +2165,6 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTmRyMk91QWRrd195N2xjMm5GZGE0MHlhRWI4YlFvVHZPbHdfUEJTTy0ydTNpLXVhR1MwbmZpRk1VeERKbWI2YUl0LVpPanJ3R0lWcWpERHBrMkljNWxvam95akZmRHhSaVZnc1drSl9yNVBzYVJwdHgtOVdvMzZ6X3EzQllVSzVaa25jTzM4aXRhRXRRRHk1SGY5eGx2ck9uYmZWR1ptRVNTRlFSX2I2SFhicTFBR2REX3hTVGlnVExpVGRzVmJUWVd0aV96dw?oc=5",
    "published": "2026-12-14T06:00:21+05:30",
    "new": false
-  },
-  {
-   "lang": "en",
-   "query": "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
-   "title": "After India-Canada trade deal, raise the game at home",
-   "source": "The Indian Express",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWXNrMXRxMnZhNzdINkVpU0tyS05MeTV2YkZDMGt6TUt3TGoxNWVZUUpsZHJDZzl5blNCTGFGX3BqdUVZUDVHdkhxdVJjMF9SZl9KVzl2RXVTbUFpQThlVkZkN29rM1IxcHVhSWltZU84QXJOOEQyTGpycjdtVXUzYlowODNNY3RxNVRZVDhpdjFNU0dNeFHSAZwBQVVfeXFMT3J4YVNMYUN0WFRDdnNXTHo2dksxYnd4ZUZEOHQydkVicVVOdFdlSlE2aUNmYlkzLUxXdEdXSC11UGFQTkU3X2ROMExpTVhoTHlhQm9aaEtvRDFiOFJlTWJFSmRuNDhob29uQlBORHB1M0lVeGhJWHd6UEF6WlRyVmxBWjdyVE5jVzVVSHpmRTNGa2pLQm12eEdNS0ti?oc=5",
-   "published": "2026-12-14T06:00:12+05:30",
-   "new": true
   },
   {
    "lang": "en",
@@ -2067,7 +2186,7 @@
   },
   {
    "lang": "en",
-   "query": "red carpet OR trailer launch OR success party actor when:6h",
+   "query": "trailer OR teaser bollywood OR tollywood OR kollywood OR mollywood when:6h",
    "title": "'King' trailer: Siddharth Anand fuels excitement around Shah Rukh Khan's actioner with countdown to trail",
    "source": "The Times of India",
    "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQOGZtRU1WbmtkNVI0TGVkZjRvaFBPOTlhVEltMFlIVTJ4d2djSWtTQXRMUlNWOE00aEsyZnJxUFFhYThVYTJ4VjVVYVpKQmxqT3VwVFg4bndvYld5NUIwbVE2M0gyTUQzMTBZSU5lcEZRR2M3ZVRBQldfQmp3RG1vZlJrWF82LTRadHRsa1gzd1Y0T1R0OGlMQmh4Rnh1ZWtVeUphY3FQemJ0RUFNZ1NBLWNndlB5bjVHZXNqalVaU2hZaW5VYk9rRV9lYVVpWFlvUmNWTThpT0FXLVdJRjY0OHhGUWNIMHRVVVV2OFZBVC1mRWZhU2xZbWtHcThXSXpORl8wbGFmX0tDc0RnWXEteFYzR2NCV1pReTZGX05LdjFNYlhONTdFaXI4ZHF6VExL0gG2AkFVX3lxTE5fWmdUN3RqS1p1cGdaTjUxcTd2MG12cm5Sbl95MzFUeWpMcnhiYmxxU3N3Q2tpZzJpWktZY3RYalB6SEQtc3lzekhDeWlXdUs0Q1laLTMydVhRRG5SVHpnR2VlS200djFjMFMzWTlSWjBDUDlGVlZMRkdvWFVObks2Uk8zeWM2NW5jeWNVbS0ta0lKMGM3enQ2XzFweTZ4UE5rc3VRVmhpRExhSkdEdnAtZTRaTXFxeHpteE9JWWR5N3BsZFdQWC1tdkxZb2VqM2V1cnNTOU5EYnp0aXNaNDFXeXN6R3E2RjY5T1dkMi1UeGtHNWFKQWRnS25BR18ybElDcWxXc3k4ZWdaTWNyS1V0MnR3VmhCRGE0Nk5yX25lM3l2ZkVqZTJIV29BTXR5Vl9iMGk1ZFE?oc=5",
@@ -2117,7 +2236,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTHJ4Ykp0d1JwZTl1bkVXQUxwc2MxSjZMc0ktTEZtY2NRMU4tX01UeE01Z2ZxVS1tQzNTYXJTZWlXeXpTcll3ZElrYWNEczJWYVlGcUFLelBsWXNhdC1XbjVGQnlUX2RsWjBJSDhzWEFUZkJjVG1Tb3FrMFBMTFYtNmhnVzdEcEU?oc=5",
    "published": "2026-12-14T05:30:34+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -2126,7 +2245,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWTFka0tLa0N5XzRkLTNHNUtMZUdTcE8wZUF1MXphamloY3pKbGw3aGtPc2E5cm9MSUJsaVhmajc4WDhqa0pWZkR1U2ZURTVEcmVYYndZRjVudkhOSWdUZ3dzRFU3MFM5UjV0aE1xUzZFcUZGWkY5aFNpMlhtUDcxSzFSMGV1X0MySGtTNGdfWVQ5Q2p5aWx1MjdobjdsV0ZReFVxNXpmbTBScExCWjJDNTF4Q0pXTmVJdlltWlhlTDVJM1diTmZHenJ1bXpwWmt3LS0yQmxnM3RnLVRkU2fSAeQBQVVfeXFMTUhxSXRod3FMQ0JFRXNkTzB2OTEybjBHT2dTaUM0UFVuR0E5S0NwbWVzcUpPNURyay0xRWtIVG1lUzVVSklGZEdHSVNfNnpfN0dyR2UyM0V5Vm5iWmVuOC1id1J0blExWnBjckRkaDI3RHRPNHRtVUFEeEJaSndjQ1I1VlZVUnpNZXRtM19HbjBBOURvblRRSkdDcy1HNkFFckZHNmRVdmwtc0M4UWJOeXFyV0tTWk5kbEpVSzVLNkJ0Q0RIY283aWk2bGZxY3NwVWZfNUJOUkp5QUFXOGdac0QwVzND?oc=5",
    "published": "2026-12-14T05:30:25+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -2153,7 +2272,7 @@
    "source": "The Indian Express",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNelNkbk0wbnM0OHpORmpQTFprdUJhcmdzZm9nbmtkbzFMMFpZaUNaeGNldG5pRHRZZThlNGlZVVh6X1VwZzllcC1TQ0NwRFpuTkNSUDhyWHRyeDZkQkFWcHV5Z21vV0gtVVhnNlRMMTBxR1lfSTBxeXk5WG5MaFZVczkzOUliazNmNXpZclRwNkJqUVNZMFR0X1BraEQxM0pBSDY0U1Fla2YyaVIwZThJeDNxSms2cGxWRURJOGRpT3EzRC1aaTJ5dUZRczQtQVZpMWgw0gHaAUFVX3lxTE5wVGR2NFV2NzR0OHpUcF9lOXFMNmpXZTVmeGRCS0tXcVJhY1VXZENsYWxMM0V5QW56bzFkR19YR3BiVVBFTXlKdE5DdmNpQ1Z3VzlydF9zS3ZGNzlGZmxBVU1DS1F6ZklhN1NSSTg0Ujl6amxwVUJTeGh2ZjlNellydkN6YWpDSUZOamdkVEM5aXRtYktWOU80WmU2emZxbHphUmIybG1UYmJrX1hUUTdHMDZyNmktejd2ODA2Z3pQb0ViYmhyZHA4TlRTV19IdUN2eHBJZWR3MVFn?oc=5",
    "published": "2026-12-14T05:20:52+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -2190,132 +2309,6 @@
    "link": "https://www.koimoi.com/hollywood-news/6-avengers-doomsday-teams-who-will-give-doctor-doom-a-tough-competition/",
    "published": "2026-12-14T04:58:35+05:30",
    "new": false
-  },
-  {
-   "lang": "en",
-   "query": "IMDb rating OR IMDb india OR STARmeter when:12h",
-   "title": "5 Biggest Hogwarts Changes To Expect In HBO's Harry Potter Series",
-   "source": "IMDb",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VNGtZTmYzZUtfZVV4eXpkWnktMklCTHUweHZPaHp0WTVrUkhkOHNRcFY1c3dPMkwxcE0tU1ZwMVBBSF9pdDdkd1VKNEVXbGhhOXhOd2V5c0g5X01EOVdtSHJPZUI1QQ?oc=5",
-   "published": "2026-12-14T04:57:40+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "movie review critic rating when:12h",
-   "title": "The Gallerist Loses 490 Theaters After Weak Box Office",
-   "source": "Limapagi",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iT0lCUjhOODREWUp5cEYydE1COEFabDkzdkZISDNLaXBvdkVTNkJlTVhEWHI1T2Z2Nl9EOHM4aUItRjhkdEF5aTBkOGNkdDVHeXBxRGJyV1Fub2VZRDl6SFZNcEotQQ?oc=5",
-   "published": "2026-12-14T04:25:00+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "OTT release this week india when:12h",
-   "title": "'Avengers: Doomsday' and 'Dune: Part Three' clash to rake in over USD 1 BILLION at box office; theatres p",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQekFxdWNSdkVyOXJFY3o5NzRyOFdERmZYOEY2MWlOVkFVc2JuN1YyQnNVMWprR0lzdDhkRkF1WnlhZmxvVkZieGJnc2ppWFNRMkZGUWwydlRpQnVEU2RPMnQ3ZlhnSWduZkppQy1jRWp0TndHUS15Z20wTkxTQm9menE3M0dQdkxKU0pfbWo0REdtT1pHek01Q29iMGVyc0hyTFJ6RGp4RVZXT3o1WG8tcUJyU3FhaHQ3cmlWQ3ZwZW5BUkg1WVhGNDVOT2JyRnFHNTlsbld6OUltbFJnTFJlLUF1aEc5Q2JBUklwMUsxU01mTDJ0OGlNa1lfb0tTTHVFZHNuVVVuWmduYzgzQTBvdUVjMGFHM2NQbk1iS3VLTzc3LTk0UzNvbkJzdmFxQTRWYW5DOFVaU2xfXzdKbzlib1BSWlRkT3pPQ1ZCdmtrQ2JwYWk3UU1Eb3BWMTgzWlV1UVFfSNIB6gJBVV95cUxPWk43S2dSWFNVVEVCeDNtaFFnRm8xbzY1Y0p0c2I3Mzg0Q3ZyVURIalpJdXRPT203TW55SjNqZnZvUnhOUWV6UlRCNHZicW9OZlpQc0xRTHBiTDBYbmx2amExREVDeGdUeVBXN3ZSLVkwRVZnVkFBZFZULXVYTF9TT1pocUwzMXNYaFFyc1lnUmFlY19qS0hlbW9UY0VRdVZTTU1PbFBLU3ozNjFpaVFJZXhaU200N2lXc3NBZmdDbkQ3WThldXFjYUlLVHhVVjd6S1ZKY2ItUjZoUGN0ODFZUm5oTXdwOW5OeXNFdzZDaHFPUVRIYjhnbGhvc1Z5SXUzYUJUWk1wNkwwa3Rlc2lXX0VoQnB4cFlsTlNsdjk1b3FEcGd5SWhkczZKMTY0bUtWVEJwNzBrOENjMW0zWWw0RkNMSnNJUXY3RDJZWmlYRkdaWFVBOGFSZFlCV2kzMzdpeW83S1RlcE16UQ?oc=5",
-   "published": "2026-12-14T04:04:00+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "OTT release this week india when:12h",
-   "title": "Anirudh Ravichander vs Ashutosh Gowariker — Box Office Comparison",
-   "source": "Sacnilk",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oRDdRMnljLVV5NDdxaW90VjVtRGFwSmlLRlgweFNjWHE4eURhNzBlV0hWZlZ1Sk45dGQ4S3Nac3BPZDllNVl5TW9CVEZpei10aVRRb20wRkE2UXRJRmJzMzFJM012bWVYa1dvMGl3eTBtM09Xd2toelA1dWZQQQ?oc=5",
-   "published": "2026-12-14T03:48:55+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "OTT release this week india when:12h",
-   "title": "Atlee (director) vs Nitesh Tiwari — Box Office Comparison",
-   "source": "Sacnilk",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZWjAtVG00QzNmdlJlTkRNNERMOWg4eWp1SGZ0TzZzM29HVFB0ak4xMTJnOEpWUE9Cai1oVFJnNXpSOHBVb1ZwZHp5SU52Z3JiRzlURVYxODlpOExlRTEyNXZJeEQwbllIUTJKU2dyWS1UcFYxVWlOQw?oc=5",
-   "published": "2026-12-14T03:48:47+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "OTT release this week india when:12h",
-   "title": "Ravi Dubey vs Sangeeth Prathap — Box Office Comparison",
-   "source": "Sacnilk",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EaFNaWkl3UG9pMnM4c052WGZzUTNHb2ZMOE5qdnFoZmQ3UVptZFVtdUpoMm0ySmkyTHJ6aTA2Qm96Y2VjMS1ZdUJUZnFHMllONXFEcnB1OWlkazRXUFE4YTJmSTdCN0FCcnd5ODZYSQ?oc=5",
-   "published": "2026-12-14T03:48:44+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "OTT release this week india when:12h",
-   "title": "Arijit Singh vs R. Madhavan — Box Office Comparison",
-   "source": "Sacnilk",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlZWRTekE1dGsyUXFmbDYzR2FOcXBnRFM4TklnbmxjNzZ1UU5zd0hCcHo1NDRtbWgzRlQ1Q0lhRnI2UE9qLWZabWNHUWxKZHlGY1kxdUVGMXRBY3pMS1BRR2l6VlBpOWZ1RUFB?oc=5",
-   "published": "2026-12-14T03:48:43+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "OTT release this week india when:12h",
-   "title": "Kajol vs Shraddha Kapoor — Box Office Comparison",
-   "source": "Sacnilk",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MSl9sQXFSWmtNSWptLXZXOGxSTE1WQkxJZmJGQVVLYnV2S2F2NTBRejhETncyRi01UUw4SlZjM2l3NXh2c0RuQm9uUllrdjhHa3lwdWJWd2piVjBhWVdTOVVZMl9qa3c?oc=5",
-   "published": "2026-12-14T03:46:51+05:30",
-   "new": false
-  },
-  {
-   "lang": "bn",
-   "query": "ট্রেলার সিনেমা when:12h",
-   "title": "আজই আসছে শাহরুখের ‘কিং’ ট্রেলার",
-   "source": "Dinajpur TV",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4RWZPZmpXbUNuY1NKd3pkSFJjNVhxZ2RuU19xdmkxQ2txYTZHWkU2YndXLW1UOWxmeG0yZVlfbUpxTHB3c3RQQVBlb29nc1RvTmJMcFVWWW5Tdw?oc=5",
-   "published": "2026-12-14T03:39:22+05:30",
-   "new": false
-  },
-  {
-   "lang": "bn",
-   "query": "ট্রেলার সিনেমা when:12h",
-   "title": "সঞ্জয় লীলার ‘লাভ অ্যান্ড ওয়ার’ ছবির ট্রেলারে পোশাক ও সাজসজ্জা নিয়ে তীব্র সমালোচনার মুখে আলিয়া ভাট",
-   "source": "বাংলার আলো নিউজ",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MLVJCWUtHODdkWmdXaEVKdlN1eU1JY2hKM2I1dENqeUlpQzVtUnI4N0RveTFieEdOdW1XZG5rVHpKVVJ5UjV1Z2ZYT1dhU1M0VXh0Wg?oc=5",
-   "published": "2026-12-14T03:22:21+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "movie review critic rating when:12h",
-   "title": "The Florist | Audience Reviews",
-   "source": "Rotten Tomatoes",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ETjBJdFVQdklzSzVLREpvSk93cDU5NkJPdTNtRVp3M2ljLWVzZW92bWdKT1lLbUYyWjF4YzNPNlFCLTJVejFEcUNBMHRkdEFsb0hMQThlOXIxSzV1NEhjRC1EY3lsZzhl?oc=5",
-   "published": "2026-12-14T03:21:47+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "cinematographer OR \"music director\" OR composer film india when:12h",
-   "title": "'S49': Suriya reunites with composer Anirudh Ravichander after 8 years - India Tribune",
-   "source": "India Tribune - Chicago",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRUxMVGZqMWVJcjFUYzZxaVdhVFdKbkZ4aU1PcGpvbDlwb0JhRl9nNktRV21iRndHTGFoZEVmY3NzVnFQMndPZWpGSVFTLUtOTkpOOG1tSWR4UUptRHkzalNqQjV5YTRhR1AyVk5Cb3lNa3l3U0lQNzVwUURwLTRsVlY1eVB3Q1U3alBDc2lucmltdS1WaGktSElCR09BMzN5LXJReXFR?oc=5",
-   "published": "2026-12-14T03:08:40+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "OTT release this week india when:12h",
-   "title": "'Zero A.D.' ends 'Hunger Games' reign; tops US box office ahead of 'Dunesday' clash",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOWngwMHJTaHhCQVhLUEFmRnpHQV93TjAwM3VZVzBPWWJCMTE2MEpGTE04bTBwcTNncldhVHVxS2ZUTFVaaGg2QUpiei1DcW53Z21TTnpMMmFhTU0tVFZqN2l3dW5zZDhYZDhma0MzSXFwWlBHTEJ5RXV6c08wcnFtdXVtWDRKLTk1MXpuUDNyT3dZLWtwSjBLLUpCSnVqR2ZNUjJ1ZTZNNlUxeGllTTFaN0F4VzNNNmdUNkYySjl4U0lyUWNlLVllYWt1VFJZVWJqWUlxdnRYdW8xaTVBYUQ2cDZqQnJwTG1mNUgzV1E1X1VLbmxpSGp4RTBGTV94N1VjRG1NSHVreGlnUWhm0gGSAkFVX3lxTE1kcVlBZDRmenZvWDR2c3J3NUZsRk1qVllGUkdFdTJ6V0J2WlhvUUhmcnVlajRkZG1wOXFSdko0MGZtWHF2YWdRalZFMVl5N3VQRFI4TjNNU2VYdENKeWZSaVRvSVcyUGZjd0tkYWVZcEY5Nk5fRFRlN2lBUEx6VHlzZUkxV1BvQ296dmdxSFYxVU9CLWJQRjg4UU9hajNleUV3SXRGZ2xjYTBmaTNPdVdmcVM2Wm82amZiYnNhaWRGVXNFdUJrYTFPSkJiYTZLV2NidUhUZDFVUEI1bG9pWmUwUWdKMHJsdTIwanRFYVVaM1NYR29aWm1MZTVhQVNNdXQtOVhTT3FXc0VuR3pxZi1Hc2c?oc=5",
-   "published": "2026-12-14T03:05:00+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "5 Mistletoe Murders Characters Who Could Become More Important in Season 4",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/hollywood-news/5-mistletoe-murders-characters-who-could-become-more-important-in-season-4/",
-   "published": "2026-12-14T03:00:40+05:30",
-   "new": false
   }
  ],
  "google_trends_in": [
@@ -2325,14 +2318,14 @@
    "started": "2026-12-14T10:40:00+05:30",
    "news": [
     {
+     "title": "மைக்ரோசாஃப்ட் மென்பொருள் இடையூறு - இண்டிகோ விமான சேவைகள் பாதிப்பு",
+     "source": "BBC",
+     "link": "https://www.bbc.com/tamil/articles/cq4gn5jwg7e4o"
+    },
+    {
      "title": "மைக்ரோசாப்ட் சர்வர் முடக்கம்: இண்டிகோ நிறுவனத்தின் 260 விமானங்கள் ரத்து",
      "source": "Dinamalar",
      "link": "https://www.dinamalar.com/news/india-tamil-news/microsoft-server-outage-indigo-cancels-260-flights/4403045"
-    },
-    {
-     "title": "சென்னையில் 40 விமானங்கள் ரத்து - பயணிகள் கடும் அவதி",
-     "source": "Daily Thanthi",
-     "link": "https://www.dailythanthi.com/news/tamilnadu/40-flights-cancelled-in-chennai-passengers-face-severe-hardship"
     }
    ]
   },
@@ -2398,9 +2391,9 @@
      "link": "https://vijaykarnataka.com/astrology/daily/today-astrology-in-kannada-14-december-2026-malavya-rajyoga-and-its-impact-on-all-12-zodiac-signs/articleshow/136709026.cms"
     },
     {
-     "title": "ಡಿಸೆಂಬರ್ 14ರ ದಿನ ಭವಿಷ್ಯ: ಈ ರಾಶಿಯವರಿಗೆ ಉದ್ಯೋಗದಲ್ಲಿ ಹೊಸ ಅವಕಾಶ; ಹಣಕಾಸಿನ ವಿಚಾರದಲ್ಲಿ ಎಚ್ಚರಿಕೆ ಅಗತ್ಯ!",
-     "source": "themangaloremirror.in",
-     "link": "https://themangaloremirror.in/daily-horoscope-december-14-2026/"
+     "title": "ಡಿಸೆಂಬರ್ 14ರ ರಾಶಿಫಲ: ಈ 5 ರಾಶಿಗಳಿಗೆ ಅದೃಷ್ಟದ ಬಾಗಿಲು ಓಪನ್, ಹಣದ ಹರಿವು ಹೆಚ್ಚಳ",
+     "source": "Asianet News Kannada",
+     "link": "https://kannada.asianetnews.com/daily-horoscope/december-14-2026-horoscope-kannada-daily-rashi-bhavishya-suh/articleshow-swd82yg"
     }
    ]
   },
@@ -2483,15 +2476,169 @@
      "link": "https://chessbase.in/news/nikita-vitiugov-on-being-sindarovs-second-for-six-months"
     },
     {
-     "title": "Music, dance and new king: Javokhir Sindarov’s magical night",
-     "source": "The Hindu",
-     "link": "https://www.thehindu.com/sport/music-dance-and-new-king-javokhir-sindarovs-magical-night/article71811388.ece"
+     "title": "Time lapses upset Gukesh's plans as Sindarov benefits from better clock discipline",
+     "source": "Telegraph India",
+     "link": "https://www.telegraphindia.com/sports/time-lapses-upset-gukeshs-plans-as-sindarov-benefits-from-better-clock-discipline-prnt/cid/2193966"
     }
    ]
   }
  ],
- "x_trends_in_by_hour": [],
- "critics_youtube_48h": [],
+ "x_trends_in_by_hour": [
+  {
+   "at": null,
+   "trends": []
+  },
+  {
+   "at": null,
+   "trends": []
+  },
+  {
+   "at": null,
+   "trends": []
+  }
+ ],
+ "critics_youtube_48h": [
+  {
+   "channel": "Behindwoods TV",
+   "searched_as": "@BehindwoodsTV",
+   "title": "Loki 🥰டக்கு டக்குனு சொல்லிட்டாரு",
+   "url": "https://www.youtube.com/watch?v=NPVLfFb8BwA",
+   "published": "2026-12-14T10:50:03+05:30"
+  },
+  {
+   "channel": "Behindwoods TV",
+   "searched_as": "@BehindwoodsTV",
+   "title": "புலியை புடிச்ச HERO இவருதான்",
+   "url": "https://www.youtube.com/watch?v=19u_MpvqaYE",
+   "published": "2026-12-14T10:35:03+05:30"
+  },
+  {
+   "channel": "Behindwoods TV",
+   "searched_as": "@BehindwoodsTV",
+   "title": "'ஒரு பெரிய விஷயத்தையே Easy-ஆ சொல்லிட்டாரே..'👌🏻😲",
+   "url": "https://www.youtube.com/watch?v=Buqma4QriVA",
+   "published": "2026-12-14T10:30:03+05:30"
+  },
+  {
+   "channel": "Behindwoods TV",
+   "searched_as": "@BehindwoodsTV",
+   "title": "Mamitha 'அப்படி சொல்லாதீங்க Please..'",
+   "url": "https://www.youtube.com/watch?v=NkIkVExUMGM",
+   "published": "2026-12-14T10:10:03+05:30"
+  },
+  {
+   "channel": "Behindwoods TV",
+   "searched_as": "@BehindwoodsTV",
+   "title": "\"செல்லம் கொஞ்சி ஆட..\"💃🏻🥰",
+   "url": "https://www.youtube.com/watch?v=iVAorWyHHF0",
+   "published": "2026-12-14T09:55:03+05:30"
+  },
+  {
+   "channel": "Behindwoods TV",
+   "searched_as": "@BehindwoodsTV",
+   "title": "\"நான் அவரை Love பண்ணிட்டேன்..\"💗😅| Samantha",
+   "url": "https://www.youtube.com/watch?v=Ejq7PKp2guc",
+   "published": "2026-12-14T09:40:03+05:30"
+  },
+  {
+   "channel": "Behindwoods TV",
+   "searched_as": "@BehindwoodsTV",
+   "title": "நச்சுனு சொல்லிட்டாரு 🔥👌🏻",
+   "url": "https://www.youtube.com/watch?v=-VEtgAaC_cQ",
+   "published": "2026-12-14T09:15:34+05:30"
+  },
+  {
+   "channel": "Behindwoods TV",
+   "searched_as": "@BehindwoodsTV",
+   "title": "5 ஆயிரம் TO 50 ஆயிரம் 🔥😲",
+   "url": "https://www.youtube.com/watch?v=J3XnY284BAM",
+   "published": "2026-12-14T09:05:03+05:30"
+  },
+  {
+   "channel": "Behindwoods TV",
+   "searched_as": "@BehindwoodsTV",
+   "title": "\"அவரு எப்படி பேசலாம்..\"😅| VJS",
+   "url": "https://www.youtube.com/watch?v=9nixmeZI28s",
+   "published": "2026-12-14T08:55:03+05:30"
+  },
+  {
+   "channel": "Behindwoods TV",
+   "searched_as": "@BehindwoodsTV",
+   "title": "❣️அம்மா மேல அவ்ளோ பாசமா...🥹| Biggboss| Muniyamma",
+   "url": "https://www.youtube.com/watch?v=cFfeiN2bfv0",
+   "published": "2026-12-14T08:50:02+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "Priyadarshi on the Single-Shot Scene in Dorothy",
+   "url": "https://www.youtube.com/watch?v=-xkvA6cqfD8",
+   "published": "2026-12-13T23:57:31+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "The Challenges of Making Content for OTT Platforms - Thiagarajan Kumararaja",
+   "url": "https://www.youtube.com/watch?v=DmpuYp7XrPs",
+   "published": "2026-12-13T23:51:00+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "Finding the Perfect Ending Was a Challenge - Vetrimaaran",
+   "url": "https://www.youtube.com/watch?v=ZfLY_2uzv7I",
+   "published": "2026-12-13T23:43:38+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "AR Rahman on the Benefits of Working in Advertising",
+   "url": "https://www.youtube.com/watch?v=0J5CWFla_pU",
+   "published": "2026-12-13T23:36:09+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "Chennai 600028 Was a Learning Experience for Me -  Venkat Prabhu",
+   "url": "https://www.youtube.com/watch?v=HTRpIOsbOaw",
+   "published": "2026-12-13T23:30:18+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "Nani on His Unique Approach to Understanding a Script",
+   "url": "https://www.youtube.com/watch?v=CsSKvxnAzWw",
+   "published": "2026-12-13T23:23:26+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "I don't know how to manage people's stardom - Jithu Madhavan",
+   "url": "https://www.youtube.com/watch?v=QX1AiBiLI68",
+   "published": "2026-12-13T23:18:17+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "It Wasn't Easy Bringing Jana Nayagan To Theaters - Venkat K  Narayana",
+   "url": "https://www.youtube.com/watch?v=yW5PKSCWD-g",
+   "published": "2026-12-13T23:11:18+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "Working with SRK, Salman Khan and Lokesh - Anl Arasu",
+   "url": "https://www.youtube.com/watch?v=lPlP07HdjJA",
+   "published": "2026-12-13T23:06:08+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "Stoicism is my favorite school of philosophy - Hiphop Tamizha",
+   "url": "https://www.youtube.com/watch?v=b8Cg9q3sgnM",
+   "published": "2026-12-13T23:00:05+05:30"
+  }
+ ],
  "youtube_trending_in": [
   {
    "id": "djv0XCcB9QE",
@@ -2501,9 +2648,9 @@
    "category": "Music",
    "published": "2026-12-09T17:05:04+05:30",
    "views": 61593093,
-   "likes": 210799,
+   "likes": 210805,
    "comments": 10310,
-   "views_per_hour_lifetime": 541244,
+   "views_per_hour_lifetime": 541125,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2515,40 +2662,10 @@
    "channel": "Pawan Singh Official",
    "category": "Music",
    "published": "2026-12-03T09:24:08+05:30",
-   "views": 109620179,
-   "likes": 285049,
+   "views": 109621658,
+   "likes": 285058,
    "comments": 58503,
-   "views_per_hour_lifetime": 412911,
-   "views_per_hour_since_last_run": null,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "9XK3EStBrV4",
-   "url": "https://www.youtube.com/watch?v=9XK3EStBrV4",
-   "title": "Dar-e-Nijaat Episode 38 | 12 DEC 2026 | Sheheryar Munawar | Dur-e-fishan Saleem | Sehar Hashmi",
-   "channel": "Top Pakistani Dramas",
-   "category": "Film & Animation",
-   "published": "2026-12-12T21:30:17+05:30",
-   "views": 15345284,
-   "likes": 190158,
-   "comments": 9947,
-   "views_per_hour_lifetime": 410535,
-   "views_per_hour_since_last_run": null,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "6M7YxJEEjRA",
-   "url": "https://www.youtube.com/watch?v=6M7YxJEEjRA",
-   "title": "#bassboosted",
-   "channel": "RomanBhaiGaminG",
-   "category": "Entertainment",
-   "published": "2026-12-08T08:44:56+05:30",
-   "views": 37113614,
-   "likes": 0,
-   "comments": 1362,
-   "views_per_hour_lifetime": 253969,
+   "views_per_hour_lifetime": 412878,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2561,9 +2678,9 @@
    "category": "Music",
    "published": "2026-12-10T17:04:24+05:30",
    "views": 15315931,
-   "likes": 103570,
+   "likes": 103577,
    "comments": 4815,
-   "views_per_hour_lifetime": 170537,
+   "views_per_hour_lifetime": 170489,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2575,10 +2692,10 @@
    "channel": "Hit Music Global",
    "category": "Music",
    "published": "2026-12-06T09:03:06+05:30",
-   "views": 24077999,
-   "likes": 188545,
-   "comments": 7450,
-   "views_per_hour_lifetime": 124221,
+   "views": 24080506,
+   "likes": 188550,
+   "comments": 7451,
+   "views_per_hour_lifetime": 124218,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2591,9 +2708,9 @@
    "category": "Music",
    "published": "2026-12-02T06:29:42+05:30",
    "views": 24383660,
-   "likes": 233199,
-   "comments": 4448,
-   "views_per_hour_lifetime": 83395,
+   "likes": 233222,
+   "comments": 4450,
+   "views_per_hour_lifetime": 83388,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2605,10 +2722,10 @@
    "channel": "Wave Music",
    "category": "Music",
    "published": "2026-11-29T07:00:19+05:30",
-   "views": 27405828,
-   "likes": 209148,
+   "views": 27418671,
+   "likes": 209170,
    "comments": 4606,
-   "views_per_hour_lifetime": 75316,
+   "views_per_hour_lifetime": 75346,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2620,10 +2737,10 @@
    "channel": "Divo Music",
    "category": "Music",
    "published": "2026-12-01T19:00:39+05:30",
-   "views": 20067159,
-   "likes": 125457,
+   "views": 20069936,
+   "likes": 125461,
    "comments": 1705,
-   "views_per_hour_lifetime": 66038,
+   "views_per_hour_lifetime": 66042,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2636,9 +2753,9 @@
    "category": "Music",
    "published": "2026-12-09T14:58:16+05:30",
    "views": 4341813,
-   "likes": 66914,
+   "likes": 66921,
    "comments": 1106,
-   "views_per_hour_lifetime": 37458,
+   "views_per_hour_lifetime": 37450,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2650,10 +2767,10 @@
    "channel": "Zee Music Bhojpuri",
    "category": "Music",
    "published": "2026-11-30T06:30:09+05:30",
-   "views": 12388251,
-   "likes": 113469,
+   "views": 12391478,
+   "likes": 113480,
    "comments": 13661,
-   "views_per_hour_lifetime": 36395,
+   "views_per_hour_lifetime": 36402,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2665,10 +2782,10 @@
    "channel": "Universal Music India",
    "category": "Music",
    "published": "2026-12-11T11:00:03+05:30",
-   "views": 1981243,
-   "likes": 12276,
+   "views": 1982617,
+   "likes": 12278,
    "comments": 429,
-   "views_per_hour_lifetime": 27562,
+   "views_per_hour_lifetime": 27572,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2681,9 +2798,9 @@
    "category": "Music",
    "published": "2026-12-05T10:00:11+05:30",
    "views": 5039098,
-   "likes": 22454,
+   "likes": 22460,
    "comments": 202,
-   "views_per_hour_lifetime": 23234,
+   "views_per_hour_lifetime": 23232,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2696,9 +2813,9 @@
    "category": "Music",
    "published": "2026-12-03T06:30:56+05:30",
    "views": 6234576,
-   "likes": 90003,
+   "likes": 90012,
    "comments": 6184,
-   "views_per_hour_lifetime": 23231,
+   "views_per_hour_lifetime": 23229,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2711,9 +2828,9 @@
    "category": "Music",
    "published": "2026-11-27T20:01:09+05:30",
    "views": 6860963,
-   "likes": 23727,
+   "likes": 23732,
    "comments": 221,
-   "views_per_hour_lifetime": 17201,
+   "views_per_hour_lifetime": 17200,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2725,8 +2842,8 @@
    "channel": "Trimurti Music World",
    "category": "Music",
    "published": "2026-12-06T06:59:09+05:30",
-   "views": 3318928,
-   "likes": 159505,
+   "views": 3319320,
+   "likes": 159509,
    "comments": 36229,
    "views_per_hour_lifetime": 16942,
    "views_per_hour_since_last_run": null,
@@ -2741,9 +2858,9 @@
    "category": "Music",
    "published": "2026-12-02T06:45:01+05:30",
    "views": 4738505,
-   "likes": 76571,
+   "likes": 76573,
    "comments": 4862,
-   "views_per_hour_lifetime": 16220,
+   "views_per_hour_lifetime": 16219,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2756,9 +2873,9 @@
    "category": "Music",
    "published": "2026-12-09T11:00:18+05:30",
    "views": 1913110,
-   "likes": 15584,
-   "comments": 582,
-   "views_per_hour_lifetime": 15959,
+   "likes": 15590,
+   "comments": 583,
+   "views_per_hour_lifetime": 15955,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2771,9 +2888,9 @@
    "category": "Music",
    "published": "2026-12-07T07:15:23+05:30",
    "views": 2436397,
-   "likes": 61503,
+   "likes": 61506,
    "comments": 2304,
-   "views_per_hour_lifetime": 14196,
+   "views_per_hour_lifetime": 14194,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2785,10 +2902,10 @@
    "channel": "IVY Magahi Gaana",
    "category": "Music",
    "published": "2026-11-20T07:00:05+05:30",
-   "views": 8114421,
-   "likes": 43343,
-   "comments": 307,
-   "views_per_hour_lifetime": 13993,
+   "views": 8116292,
+   "likes": 43344,
+   "comments": 308,
+   "views_per_hour_lifetime": 13996,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2803,7 +2920,7 @@
    "views": 3078221,
    "likes": 12529,
    "comments": 137,
-   "views_per_hour_lifetime": 13218,
+   "views_per_hour_lifetime": 13217,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2815,10 +2932,10 @@
    "channel": "Ankush Raja Official",
    "category": "Music",
    "published": "2026-12-05T06:20:26+05:30",
-   "views": 2670033,
+   "views": 2670601,
    "likes": 13207,
    "comments": 413,
-   "views_per_hour_lifetime": 12107,
+   "views_per_hour_lifetime": 12108,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2831,9 +2948,9 @@
    "category": "Music",
    "published": "2026-12-06T11:00:19+05:30",
    "views": 2294391,
-   "likes": 3410,
+   "likes": 3411,
    "comments": 66,
-   "views_per_hour_lifetime": 11958,
+   "views_per_hour_lifetime": 11956,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2845,10 +2962,10 @@
    "channel": "Mahra Tora",
    "category": "Music",
    "published": "2026-12-08T18:00:25+05:30",
-   "views": 1242877,
+   "views": 1243560,
    "likes": 3887,
    "comments": 27,
-   "views_per_hour_lifetime": 9080,
+   "views_per_hour_lifetime": 9084,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": true
@@ -2860,10 +2977,10 @@
    "channel": "Huy Duong Quang",
    "category": "Entertainment",
    "published": "2026-12-13T11:45:15+05:30",
-   "views": 31224374,
-   "likes": 132055,
+   "views": 31232993,
+   "likes": 132138,
    "comments": 54,
-   "views_per_hour_lifetime": 1349992,
+   "views_per_hour_lifetime": 1348902,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -2875,10 +2992,10 @@
    "channel": "Colin Amazing",
    "category": "Entertainment",
    "published": "2026-12-01T00:52:42+05:30",
-   "views": 410160213,
-   "likes": 2276562,
+   "views": 410193336,
+   "likes": 2276753,
    "comments": 0,
-   "views_per_hour_lifetime": 1273769,
+   "views_per_hour_lifetime": 1273773,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -2890,10 +3007,10 @@
    "channel": "PR PRESENTS",
    "category": "Film & Animation",
    "published": "2026-12-11T20:19:34+05:30",
-   "views": 69376244,
-   "likes": 473122,
+   "views": 69382331,
+   "likes": 473200,
    "comments": 277,
-   "views_per_hour_lifetime": 1109002,
+   "views_per_hour_lifetime": 1108655,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -2905,10 +3022,10 @@
    "channel": "PR PRESENTS",
    "category": "Entertainment",
    "published": "2026-12-11T20:19:34+05:30",
-   "views": 69376244,
-   "likes": 473122,
+   "views": 69382331,
+   "likes": 473200,
    "comments": 277,
-   "views_per_hour_lifetime": 1109002,
+   "views_per_hour_lifetime": 1108655,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -2920,10 +3037,10 @@
    "channel": "Quang Hung Andrew",
    "category": "Entertainment",
    "published": "2026-12-12T10:46:19+05:30",
-   "views": 51125410,
-   "likes": 238897,
+   "views": 51155945,
+   "likes": 238993,
    "comments": 239,
-   "views_per_hour_lifetime": 1062644,
+   "views_per_hour_lifetime": 1062725,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -2935,10 +3052,10 @@
    "channel": " Anka_ Gold",
    "category": "Entertainment",
    "published": "2026-12-10T21:30:34+05:30",
-   "views": 62897436,
-   "likes": 455815,
+   "views": 62897464,
+   "likes": 455816,
    "comments": 2196,
-   "views_per_hour_lifetime": 736728,
+   "views_per_hour_lifetime": 736512,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -2950,10 +3067,10 @@
    "channel": "Magic words",
    "category": "Entertainment",
    "published": "2026-12-06T07:33:12+05:30",
-   "views": 143867208,
-   "likes": 827535,
+   "views": 143867219,
+   "likes": 827539,
    "comments": 7602,
-   "views_per_hour_lifetime": 736534,
+   "views_per_hour_lifetime": 736439,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -2965,10 +3082,10 @@
    "channel": "Luvi Relax",
    "category": "Entertainment",
    "published": "2026-12-12T17:57:36+05:30",
-   "views": 23760484,
-   "likes": 88420,
+   "views": 23779577,
+   "likes": 88481,
    "comments": 61,
-   "views_per_hour_lifetime": 580608,
+   "views_per_hour_lifetime": 580719,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -2980,10 +3097,10 @@
    "channel": "Hasle bhayi",
    "category": "Film & Animation",
    "published": "2026-12-10T19:09:22+05:30",
-   "views": 50797645,
-   "likes": 544528,
+   "views": 50815898,
+   "likes": 544597,
    "comments": 990,
-   "views_per_hour_lifetime": 579040,
+   "views_per_hour_lifetime": 579082,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -2995,10 +3112,10 @@
    "channel": "Hasle bhayi",
    "category": "Entertainment",
    "published": "2026-12-10T19:09:22+05:30",
-   "views": 50797645,
-   "likes": 544528,
+   "views": 50815898,
+   "likes": 544597,
    "comments": 990,
-   "views_per_hour_lifetime": 579040,
+   "views_per_hour_lifetime": 579082,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3010,10 +3127,10 @@
    "channel": "Adarsh Solanki",
    "category": "Film & Animation",
    "published": "2026-12-13T14:15:31+05:30",
-   "views": 11534692,
-   "likes": 123040,
+   "views": 11566559,
+   "likes": 123209,
    "comments": 290,
-   "views_per_hour_lifetime": 559261,
+   "views_per_hour_lifetime": 560126,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3025,10 +3142,10 @@
    "channel": "TêteàClaques ",
    "category": "Film & Animation",
    "published": "2026-12-08T19:28:16+05:30",
-   "views": 70783939,
+   "views": 70783975,
    "likes": 185458,
    "comments": 318,
-   "views_per_hour_lifetime": 522729,
+   "views_per_hour_lifetime": 522632,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3040,10 +3157,10 @@
    "channel": "TêteàClaques ",
    "category": "Entertainment",
    "published": "2026-12-08T19:28:16+05:30",
-   "views": 70783939,
+   "views": 70783975,
    "likes": 185458,
    "comments": 318,
-   "views_per_hour_lifetime": 522729,
+   "views_per_hour_lifetime": 522632,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3055,10 +3172,10 @@
    "channel": "Facto Glide",
    "category": "Entertainment",
    "published": "2026-12-13T15:43:25+05:30",
-   "views": 9521570,
+   "views": 9521704,
    "likes": 0,
    "comments": 9,
-   "views_per_hour_lifetime": 496954,
+   "views_per_hour_lifetime": 496312,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3071,9 +3188,9 @@
    "category": "Entertainment",
    "published": "2026-12-12T16:01:02+05:30",
    "views": 21209924,
-   "likes": 69835,
+   "likes": 69838,
    "comments": 20,
-   "views_per_hour_lifetime": 494793,
+   "views_per_hour_lifetime": 494504,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3085,10 +3202,10 @@
    "channel": "Plot Riot",
    "category": "Film & Animation",
    "published": "2026-12-09T14:57:45+05:30",
-   "views": 55817770,
-   "likes": 241098,
+   "views": 55819184,
+   "likes": 241101,
    "comments": 147,
-   "views_per_hour_lifetime": 481516,
+   "views_per_hour_lifetime": 481424,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3100,10 +3217,10 @@
    "channel": "Plot Riot",
    "category": "Entertainment",
    "published": "2026-12-09T14:57:45+05:30",
-   "views": 55817770,
-   "likes": 241098,
+   "views": 55819184,
+   "likes": 241101,
    "comments": 147,
-   "views_per_hour_lifetime": 481516,
+   "views_per_hour_lifetime": 481424,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3115,10 +3232,10 @@
    "channel": "Sristi Misti vlog video",
    "category": "Film & Animation",
    "published": "2026-12-08T11:27:53+05:30",
-   "views": 68446122,
+   "views": 68446642,
    "likes": 267619,
    "comments": 361,
-   "views_per_hour_lifetime": 477247,
+   "views_per_hour_lifetime": 477167,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3130,10 +3247,10 @@
    "channel": "Sristi Misti vlog video",
    "category": "Entertainment",
    "published": "2026-12-08T11:27:53+05:30",
-   "views": 68446122,
+   "views": 68446642,
    "likes": 267619,
    "comments": 361,
-   "views_per_hour_lifetime": 477247,
+   "views_per_hour_lifetime": 477167,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3145,10 +3262,10 @@
    "channel": "Janhvi Hasani",
    "category": "Entertainment",
    "published": "2026-12-12T13:56:18+05:30",
-   "views": 21159059,
-   "likes": 103037,
+   "views": 21171076,
+   "likes": 103062,
    "comments": 102,
-   "views_per_hour_lifetime": 470775,
+   "views_per_hour_lifetime": 470780,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3160,10 +3277,10 @@
    "channel": "BeingChicken ",
    "category": "Entertainment",
    "published": "2026-12-12T13:00:07+05:30",
-   "views": 20352092,
+   "views": 20353702,
    "likes": 0,
    "comments": 66,
-   "views_per_hour_lifetime": 443579,
+   "views_per_hour_lifetime": 443372,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3175,10 +3292,10 @@
    "channel": "FactoHolic",
    "category": "Entertainment",
    "published": "2026-12-12T18:00:15+05:30",
-   "views": 17989976,
-   "likes": 450069,
-   "comments": 4008,
-   "views_per_hour_lifetime": 440075,
+   "views": 17990266,
+   "likes": 450128,
+   "comments": 4010,
+   "views_per_hour_lifetime": 439813,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3190,10 +3307,10 @@
    "channel": "Keshav Shashi Vlogs",
    "category": "Film & Animation",
    "published": "2026-12-11T15:19:19+05:30",
-   "views": 29422530,
-   "likes": 335520,
+   "views": 29423132,
+   "likes": 335572,
    "comments": 844,
-   "views_per_hour_lifetime": 435492,
+   "views_per_hour_lifetime": 435340,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3205,10 +3322,25 @@
    "channel": "Keshav Shashi Vlogs",
    "category": "Entertainment",
    "published": "2026-12-11T15:19:19+05:30",
-   "views": 29422530,
-   "likes": 335520,
+   "views": 29423132,
+   "likes": 335572,
    "comments": 844,
-   "views_per_hour_lifetime": 435492,
+   "views_per_hour_lifetime": 435340,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "9XK3EStBrV4",
+   "url": "https://www.youtube.com/watch?v=9XK3EStBrV4",
+   "title": "Dar-e-Nijaat Episode 38 | 12 DEC 2026 | Sheheryar Munawar | Dur-e-fishan Saleem | Sehar Hashmi",
+   "channel": "Top Pakistani Dramas",
+   "category": "Film & Animation",
+   "published": "2026-12-12T21:30:17+05:30",
+   "views": 15350459,
+   "likes": 190183,
+   "comments": 9950,
+   "views_per_hour_lifetime": 410398,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3221,9 +3353,9 @@
    "category": "Entertainment",
    "published": "2026-12-11T08:17:03+05:30",
    "views": 30418756,
-   "likes": 541092,
+   "likes": 541098,
    "comments": 15578,
-   "views_per_hour_lifetime": 407762,
+   "views_per_hour_lifetime": 407625,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3235,10 +3367,10 @@
    "channel": "Thimingalam ",
    "category": "Film & Animation",
    "published": "2026-12-11T18:00:05+05:30",
-   "views": 26348160,
-   "likes": 204073,
+   "views": 26349391,
+   "likes": 204102,
    "comments": 120,
-   "views_per_hour_lifetime": 406093,
+   "views_per_hour_lifetime": 405955,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3250,10 +3382,10 @@
    "channel": "Thimingalam ",
    "category": "Entertainment",
    "published": "2026-12-11T18:00:05+05:30",
-   "views": 26348160,
-   "likes": 204073,
+   "views": 26349391,
+   "likes": 204102,
    "comments": 120,
-   "views_per_hour_lifetime": 406093,
+   "views_per_hour_lifetime": 405955,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3265,10 +3397,10 @@
    "channel": "Dangal TV Channel",
    "category": "Film & Animation",
    "published": "2026-12-12T19:30:17+05:30",
-   "views": 15373039,
-   "likes": 209101,
-   "comments": 4522,
-   "views_per_hour_lifetime": 390389,
+   "views": 15383161,
+   "likes": 209145,
+   "comments": 4523,
+   "views_per_hour_lifetime": 390398,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3280,10 +3412,10 @@
    "channel": "Dangal TV Channel",
    "category": "Entertainment",
    "published": "2026-12-12T19:30:17+05:30",
-   "views": 15373039,
-   "likes": 209101,
-   "comments": 4522,
-   "views_per_hour_lifetime": 390389,
+   "views": 15383161,
+   "likes": 209145,
+   "comments": 4523,
+   "views_per_hour_lifetime": 390398,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3298,7 +3430,7 @@
    "views": 35932056,
    "likes": 0,
    "comments": 110,
-   "views_per_hour_lifetime": 388256,
+   "views_per_hour_lifetime": 388151,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3313,7 +3445,7 @@
    "views": 35932056,
    "likes": 0,
    "comments": 110,
-   "views_per_hour_lifetime": 388256,
+   "views_per_hour_lifetime": 388151,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3325,10 +3457,10 @@
    "channel": "Lupin Life Vlogs",
    "category": "Film & Animation",
    "published": "2026-12-13T06:57:55+05:30",
-   "views": 10709590,
-   "likes": 41430,
+   "views": 10711508,
+   "likes": 41431,
    "comments": 8,
-   "views_per_hour_lifetime": 383606,
+   "views_per_hour_lifetime": 383331,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3340,10 +3472,10 @@
    "channel": "Lupin Life Vlogs",
    "category": "Entertainment",
    "published": "2026-12-13T06:57:55+05:30",
-   "views": 10709590,
-   "likes": 41430,
+   "views": 10711508,
+   "likes": 41431,
    "comments": 8,
-   "views_per_hour_lifetime": 383606,
+   "views_per_hour_lifetime": 383331,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3355,10 +3487,10 @@
    "channel": "Facto Zorvix",
    "category": "Entertainment",
    "published": "2026-12-13T09:00:26+05:30",
-   "views": 9242073,
+   "views": 9243638,
    "likes": 0,
    "comments": 7,
-   "views_per_hour_lifetime": 357164,
+   "views_per_hour_lifetime": 356879,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3373,7 +3505,7 @@
    "views": 15883694,
    "likes": 55308,
    "comments": 18,
-   "views_per_hour_lifetime": 355905,
+   "views_per_hour_lifetime": 355705,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
@@ -3385,10 +3517,25 @@
    "channel": "Parvez Akram",
    "category": "Film & Animation",
    "published": "2026-12-03T06:00:37+05:30",
-   "views": 95360241,
-   "likes": 706073,
+   "views": 95372710,
+   "likes": 706226,
    "comments": 0,
-   "views_per_hour_lifetime": 354666,
+   "views_per_hour_lifetime": 354680,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "tz4ie3M14Dg",
+   "url": "https://www.youtube.com/watch?v=tz4ie3M14Dg",
+   "title": "Raat mei Bhoot ne pakda School mei 😱 #neetubisht #lakhneet #comedy #memes #trending #school",
+   "channel": "Neetu Bisht",
+   "category": "Film & Animation",
+   "published": "2026-12-11T17:48:32+05:30",
+   "views": 22409804,
+   "likes": 560602,
+   "comments": 836,
+   "views_per_hour_lifetime": 344238,
    "views_per_hour_since_last_run": null,
    "new_in_chart": false,
    "film_related": false
