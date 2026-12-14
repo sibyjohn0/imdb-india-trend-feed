@@ -30,10 +30,14 @@ NEWS = {
         "indian short film OR documentary award OR festival OR shortlist when:24h",
         "OTT release this week india when:12h",
         "red carpet OR trailer launch OR success party actor when:6h",
-        "review site:filmcompanion.in OR site:hollywoodreporterindia.com OR site:cinemaexpress.com OR site:thehindu.com OR site:scroll.in OR site:indianexpress.com OR site:onmanorama.com OR site:firstpost.com when:24h",
+        "review site:filmcompanion.in OR site:hollywoodreporterindia.com OR site:cinemaexpress.com when:24h",
+        "movie review site:thehindu.com OR site:scroll.in OR site:indianexpress.com when:24h",
+        "review site:onmanorama.com OR site:firstpost.com OR site:ndtv.com when:24h",
         "movie review critic rating when:12h",
-        "india site:billboard.com OR site:variety.com OR site:deadline.com OR site:rollingstoneindia.com OR site:screendaily.com OR site:indiewire.com when:24h",
-        "bollywood OR tollywood OR kollywood OR mollywood site:pinkvilla.com OR site:bollywoodhungama.com OR site:filmfare.com OR site:etimes.in OR site:galatta.com when:6h",
+        "india site:billboard.com OR site:variety.com OR site:deadline.com when:24h",
+        "india film site:rollingstoneindia.com OR site:screendaily.com OR site:indiewire.com when:24h",
+        "site:pinkvilla.com OR site:filmfare.com when:6h",
+        "site:etimes.in OR site:galatta.com entertainment when:6h",
         "billboard india songs chart OR spotify india top OR film song chart when:48h",
     ],
     ("hi", "IN:hi"): ["ट्रेलर रिलीज when:6h", "बॉक्स ऑफिस कलेक्शन when:6h"],
@@ -53,10 +57,11 @@ INSHORTS = {"en": "https://inshorts.com/en/read/entertainment",
             "hi": "https://inshorts.com/hi/read/entertainment"}
 # Film critics' and journalists' YouTube channels (by @handle). Unknown handles are
 # reported in sources_status and skipped. Uploads come from YouTube's free RSS.
-CRITIC_CHANNELS = [
-    "@FilmCompanion", "@FilmCompanionSouth", "@GalattaPlus", "@SucharitaTyagi",
-    "@RajeevMasand", "@MayankShekhar", "@TheHollywoodReporterIndia", "@CinemaExpress",
-    "@BehindwoodsTV", "@GalattaTamil", "@123telugu", "@ManoramaNews", "@CueStudio",
+CRITIC_CHANNELS = [  # searched once by name, then cached in data/critic_channels.json
+    "Film Companion", "Film Companion South", "Galatta Plus", "Sucharita Tyagi",
+    "Rajeev Masand", "Mayank Shekhar", "The Hollywood Reporter India", "Cinema Express",
+    "Behindwoods TV", "Cue Studio", "Baradwaj Rangan", "Prashanth Rangaswamy",
+    "Unni Vlogs Cinephile", "Hindi Rush", "Pinkvilla",
 ]
 SUBREDDITS = ["bollywood", "kollywood", "tollywood", "MalayalamMovies", "IndianCinema"]
 FILM_WORDS = re.compile(
@@ -65,7 +70,7 @@ FILM_WORDS = re.compile(
     r"web series|season|episode|netflix|prime video|jiohotstar|zee5|sonyliv|"
     r"ट्रेलर|गाना|फिल्म|டிரெய்லர்|பாடல்|ట్రైలర్|పాట|ട്രെയിലർ|ഗാനം|ಟ್ರೈಲರ್|ಹಾಡು",
     re.I)
-JUNK = re.compile(r"#shorts|#viral|#comedy|#funny|#trending|prank|challenge|reaction", re.I)
+JUNK = re.compile(r"full episode|episode \\d|#shorts|#viral|#comedy|#funny|#trending|prank|challenge|reaction", re.I)
 YT_CATEGORIES = {"1": "Film & Animation", "10": "Music", "24": "Entertainment"}
 
 
@@ -185,7 +190,20 @@ def fetch_inshorts(status, now):
                             "original_link": re.sub(r"[?&]utm_[^&]*", "", src.group(1).replace("&amp;", "&")) if src else None,
                             "published": iso(p)})
                 n += 1
-            status[f"inshorts:{lang}"] = f"ok ({n})"
+            if n == 0:
+                for blob in re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)</script>', html, re.S):
+                    try:
+                        j = json.loads(blob)
+                    except Exception:
+                        continue
+                    for el in (j.get("itemListElement") or []) if isinstance(j, dict) else []:
+                        out.append({"lang": lang, "query": "inshorts entertainment", "title": (el.get("name") or "").strip(),
+                                    "summary": "", "source": "Inshorts", "link": el.get("url"),
+                                    "original_link": None, "published": None})
+                        n += 1
+                status[f"inshorts:{lang}"] = f"ok ({n}, list only)" if n else f"empty ({len(html)} bytes)"
+            else:
+                status[f"inshorts:{lang}"] = f"ok ({n})"
         except Exception as e:
             status[f"inshorts:{lang}"] = f"error: {type(e).__name__}"
     return out
@@ -193,38 +211,42 @@ def fetch_inshorts(status, now):
 
 def fetch_critics_youtube(status, now, cache):
     key = os.environ.get("YT_API_KEY")
+    if not key:
+        status["critics"] = "skipped: no YT_API_KEY secret"
+        return []
+    api = "https://www.googleapis.com/youtube/v3/"
     out = []
-    for handle in CRITIC_CHANNELS:
-        cid = cache.get(handle)
-        if not cid and key:
+    for name in CRITIC_CHANNELS:
+        ch = cache.get(name)
+        if not ch:
             try:
-                data = json.loads(get("https://www.googleapis.com/youtube/v3/channels?" + urllib.parse.urlencode(
-                    {"part": "id", "forHandle": handle, "key": key})))
-                items = data.get("items") or []
-                cid = items[0]["id"] if items else "none"
-                cache[handle] = cid
+                data = json.loads(get(api + "search?" + urllib.parse.urlencode(
+                    {"part": "snippet", "q": name, "type": "channel", "maxResults": 1, "regionCode": "IN", "key": key})))
+                it = (data.get("items") or [None])[0]
+                ch = {"id": it["snippet"]["channelId"], "title": it["snippet"]["channelTitle"]} if it else {"id": None}
+                cache[name] = ch
             except Exception as e:
-                status[f"critic:{handle}"] = f"error resolving: {type(e).__name__}"
+                status[f"critic:{name}"] = f"error resolving: {type(e).__name__}"
                 continue
-        if not cid or cid == "none":
-            status[f"critic:{handle}"] = "handle not found"
+        if not ch.get("id"):
+            status[f"critic:{name}"] = "channel not found"
             continue
         try:
-            root = ET.fromstring(get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}"))
-            atom = "{http://www.w3.org/2005/Atom}"
-            yt = "{http://www.youtube.com/xml/schemas/2015}"
+            data = json.loads(get(api + "playlistItems?" + urllib.parse.urlencode(
+                {"part": "snippet,contentDetails", "playlistId": "UU" + ch["id"][2:], "maxResults": 10, "key": key})))
             n = 0
-            for e in root.iter(atom + "entry"):
-                p = parse_date(e.findtext(atom + "published"))
+            for it in data.get("items", []):
+                sn = it["snippet"]
+                p = parse_date(it.get("contentDetails", {}).get("videoPublishedAt") or sn.get("publishedAt"))
                 if p and now - p > timedelta(hours=48):
                     continue
-                vid = e.findtext(yt + "videoId")
-                out.append({"channel": handle, "title": (e.findtext(atom + "title") or "").strip(),
+                vid = it.get("contentDetails", {}).get("videoId") or sn.get("resourceId", {}).get("videoId")
+                out.append({"channel": ch.get("title", name), "searched_as": name, "title": sn.get("title", ""),
                             "url": f"https://www.youtube.com/watch?v={vid}", "published": iso(p)})
                 n += 1
-            status[f"critic:{handle}"] = f"ok ({n})"
+            status[f"critic:{name}"] = f"ok ({n}) {ch.get('title','')}"
         except Exception as e:
-            status[f"critic:{handle}"] = f"error: {type(e).__name__}"
+            status[f"critic:{name}"] = f"error: {type(e).__name__}"
     out.sort(key=lambda x: x["published"] or "", reverse=True)
     return out
 
@@ -233,14 +255,15 @@ def fetch_x_trends(status):
     """X (Twitter) trending topics for India, hour by hour, from trends24.in (public page)."""
     try:
         html = get("https://trends24.in/india/").decode("utf-8", "replace")
-        blocks = html.split('class="list-container"')[1:4]  # latest 3 hours
+        blocks = re.split(r'class=["\']list-container["\']', html)[1:4]  # latest 3 hours
+        status["x_trends_debug"] = f"{len(html)} bytes, {len(blocks)} hour blocks"
         hours = []
         for b in blocks:
             ts = re.search(r'data-timestamp="([0-9.]+)"', b)
-            items = re.findall(r'<a href="([^"]+)" class="trend-link">(.*?)</a><span class="tweet-count" data-count="([^"]*)"', b)
+            items = re.findall(r'<a[^>]*?href=["\']([^"\']+)["\'][^>]*?class=["\'][^"\']*trend-link[^"\']*["\'][^>]*>(.*?)</a>(?:\s*<span[^>]*tweet-count[^>]*data-count=["\']([^"\']*)["\'])?', b, re.S)
             hours.append({"at": iso(datetime.fromtimestamp(float(ts.group(1)), timezone.utc)) if ts else None,
                           "trends": [{"name": re.sub(r"<[^>]+>", "", n).strip(), "x_search": u,
-                                      "tweets": int(c) if c.isdigit() else None}
+                                      "tweets": int(c) if c and c.isdigit() else None}
                                      for u, n, c in items[:30]]})
         if hours:
             earlier = {t["name"] for h in hours[1:] for t in h["trends"]}
