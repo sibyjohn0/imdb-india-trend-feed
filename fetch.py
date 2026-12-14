@@ -267,7 +267,7 @@ def fetch_x_trends(status):
     """X (Twitter) trending topics for India, hour by hour, from trends24.in (public page)."""
     try:
         html = get("https://trends24.in/india/").decode("utf-8", "replace")
-        blocks = re.split(r'list-container', html)[1:4]  # latest 3 hours
+        blocks = [b for b in re.split(r'list-container', html)[1:] if 'trend-link' in b][:3]  # latest 3 hours
         status["x_trends_debug"] = (f"{len(html)} bytes, {len(blocks)} blocks, "
                                     f"{html.count('trend-link')} trend-link, {html.count('trend-card')} trend-card, "
                                     f"title={re.search(r'<title>(.*?)</title>', html, re.S).group(1)[:60] if '<title>' in html else ''}")
@@ -282,8 +282,9 @@ def fetch_x_trends(status):
                                       "tweets": int(c) if c and c.isdigit() else None}
                                      for u, n, c in items[:30]]})
         if not hours or not hours[0]["trends"]:
+            i = html.find("trend-link")
             with open(f"{DATA}/x_trends_debug.html", "w", encoding="utf-8") as f:
-                f.write(html[:20000])
+                f.write(html[max(0, i - 3000): i + 3000])
         if hours:
             earlier = {t["name"] for h in hours[1:] for t in h["trends"]}
             for i, t in enumerate(hours[0]["trends"]):
