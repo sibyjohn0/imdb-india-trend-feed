@@ -40,6 +40,13 @@ NEWS = {
     ("bn", "IN:bn"): ["ট্রেলার সিনেমা when:12h"],
 }
 SUBREDDITS = ["bollywood", "kollywood", "tollywood", "MalayalamMovies", "IndianCinema"]
+FILM_WORDS = re.compile(
+    r"trailer|teaser|official|song|lyric|video song|full video|movie|film|cinema|bgm|ost|"
+    r"glimpse|first look|promo|making|bts|behind the scenes|interview|review|box office|"
+    r"web series|season|episode|netflix|prime video|jiohotstar|zee5|sonyliv|"
+    r"ट्रेलर|गाना|फिल्म|டிரெய்லர்|பாடல்|ట్రైలర్|పాట|ട്രെയിലർ|ഗാനം|ಟ್ರೈಲರ್|ಹಾಡು",
+    re.I)
+JUNK = re.compile(r"#shorts|#viral|#comedy|#funny|#trending|prank|challenge|reaction", re.I)
 YT_CATEGORIES = {"1": "Film & Animation", "10": "Music", "24": "Entertainment"}
 
 
@@ -170,11 +177,12 @@ def fetch_youtube(status, now, prev):
                     "views_per_hour_lifetime": round(views / hours_live) if hours_live else None,
                     "views_per_hour_since_last_run": vph_recent,
                     "new_in_chart": vid not in prev,
+                    "film_related": bool(FILM_WORDS.search(sn.get("title", ""))) and not JUNK.search(sn.get("title", "")),
                 })
             status[f"youtube:{cat_name}"] = f"ok ({len(data.get('items', []))})"
         except Exception as e:
             status[f"youtube:{cat_name}"] = f"error: {type(e).__name__}"
-    out.sort(key=lambda x: (x["views_per_hour_since_last_run"] or 0), reverse=True)
+    out.sort(key=lambda x: (x["film_related"], x["views_per_hour_since_last_run"] or x["views_per_hour_lifetime"] or 0), reverse=True)
     return out, snap
 
 
@@ -218,9 +226,7 @@ def main():
         uniq.append(n)
     trends = fetch_google_trends(status)
     youtube, yt_snap = fetch_youtube(status, now, yt_prev)
-    reddit = fetch_reddit(status, now)
-    for r in reddit:
-        r["new"] = r["link"] not in seen
+    reddit = []  # Reddit blocks GitHub runners; the scan covers Reddit via LunarCrush
 
     new_links = [n["link"] for n in uniq if n["new"]] + [r["link"] for r in reddit if r["new"]]
     seen_list = (list(seen) + new_links)[-SEEN_CAP:]
@@ -230,6 +236,7 @@ def main():
         "about": "Free public signals for the IMDb India Trend Desk. Leads only: open the source before using any fact.",
         "counts": {"news": len(uniq), "news_new": sum(n["new"] for n in uniq),
                    "google_trends": len(trends), "youtube": len(youtube),
+                   "youtube_film_related": sum(y["film_related"] for y in youtube),
                    "reddit": len(reddit)},
         "sources_status": status,
         "news": uniq[:250],
