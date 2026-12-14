@@ -273,8 +273,10 @@ def fetch_x_trends(status):
                                     f"title={re.search(r'<title>(.*?)</title>', html, re.S).group(1)[:60] if '<title>' in html else ''}")
         hours = []
         for b in blocks:
-            ts = re.search(r'data-timestamp="([0-9.]+)"', b)
-            items = re.findall(r'<a[^>]*?href=["\']([^"\']+)["\'][^>]*?class=["\'][^"\']*trend-link[^"\']*["\'][^>]*>(.*?)</a>(?:\s*<span[^>]*tweet-count[^>]*data-count=["\']([^"\']*)["\'])?', b, re.S)
+            ts = re.search(r'data-timestamp=["\']?([0-9.]+)', b)
+            items = re.findall(
+                r'<a[^>]*?href=["\']?([^"\'\s>]+)["\']?[^>]*?class=["\']?[^"\'>]*trend-link[^>]*>(.*?)</a>'
+                r'(?:\s*<span[^>]*tweet-count[^>]*?data-count=["\']?([^"\'\s>]*))?', b, re.S)
             hours.append({"at": iso(datetime.fromtimestamp(float(ts.group(1)), timezone.utc)) if ts else None,
                           "trends": [{"name": re.sub(r"<[^>]+>", "", n).strip(), "x_search": u,
                                       "tweets": int(c) if c and c.isdigit() else None}
