@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-20T15:26:48+05:30",
+ "generated_at": "2026-12-20T21:06:11+05:30",
  "about": "Free public signals (Inshorts entertainment EN/HI, Bollywood Hungama, Koimoi, Filmibeat RSS, Google News in 8 languages, Google Trends IN, X trending IN by hour via trends24.in, YouTube IN trending) for the IMDb India Trend Desk. Leads only: open the source before using any fact.",
  "counts": {
-  "news": 53,
-  "news_new": 30,
+  "news": 63,
+  "news_new": 41,
   "google_trends": 10,
-  "critic_videos": 21,
+  "critic_videos": 20,
   "x_trends": 30,
   "youtube": 130,
-  "youtube_film_related": 27,
+  "youtube_film_related": 26,
   "reddit": 0
  },
  "sources_status": {
-  "inshorts:en": "ok (1, list only)",
+  "inshorts:en": "ok (3, list only)",
   "inshorts:hi": "ok (10, list only)",
-  "rss:Bollywood Hungama": "ok (1)",
+  "rss:Bollywood Hungama": "ok (0)",
   "rss:Koimoi": "ok (20)",
-  "rss:Filmibeat": "ok (21)",
+  "rss:Filmibeat": "ok (30)",
   "news:en:trailer OR teaser bollywood OR": "error: HTTPError",
   "news:en:box office collection when:6h": "error: HTTPError",
   "news:en:IMDb rating OR IMDb india OR S": "error: HTTPError",
@@ -45,12 +45,12 @@
   "news:mr:ट्रेलर चित्रपट when:12h": "error: HTTPError",
   "news:bn:ট্রেলার সিনেমা when:12h": "error: HTTPError",
   "google_trends_in": "ok (10)",
-  "x_trends_debug": "304223 bytes, 3 blocks, 1200 trend-link, 33 trend-card, title=India — X (Twitter) trending topics and hashtags today | tre",
+  "x_trends_debug": "308585 bytes, 3 blocks, 1203 trend-link, 33 trend-card, title=India — X (Twitter) trending topics and hashtags today | tre",
   "x_trends_in": "ok (30)",
   "critic:Film Companion": "ok (0) Film Companion Studios",
   "critic:@FilmCompanionSouth": "ok (0) Film Companion South",
   "critic:@GalattaPlus": "ok (10) Galatta Plus",
-  "critic:@SucharitaTyagi": "ok (1) Sucharita Tyagi    ",
+  "critic:@SucharitaTyagi": "ok (0) Sucharita Tyagi    ",
   "critic:@MayankShekhar": "ok (0) Mayank Shekhar",
   "critic:@CinemaExpress": "ok (0) CinemaExpress",
   "critic:@BehindwoodsTV": "ok (10) Behindwoods TV",
@@ -63,20 +63,344 @@
   {
    "lang": "en",
    "query": "direct feed",
-   "title": "Paper Tiger Ending Explained: What Happens To Gary & The Pearl Family?",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/television/paper-tiger-ending-explained-what-happens-to-gary-the-pearl-family/",
-   "published": "2026-12-20T15:23:35+05:30",
+   "title": "Bachelor Party D'eux OTT Release Date: When And Where To Watch Naslen And Kunchacko Boban's Film Online",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/malayalam/news/2026/bachelor-party-deux-ott-release-date-when-where-to-watch-naslen-kunchacko-boban-film-online-541849.html",
+   "published": "2026-12-20T21:03:36+05:30",
    "new": true
   },
   {
    "lang": "en",
    "query": "direct feed",
-   "title": "Eetha Box Office Collection Day 16: Jumps By 57%, Enters Shraddha Kapoor’s Top 6 Grossers Of All Time In India!",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/eetha-box-office-collection-day-16-jumps-by-57-enters-shraddha-kapoors-top-6-grossers-of-all-time-in-india/",
-   "published": "2026-12-20T15:15:34+05:30",
+   "title": "Bigg Boss 20 Finale Top 3 Finalists: Gullu Gets Elimination; Here's Who Is In Top 3?",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/television/news/2026/bigg-boss-20-finale-top-3-finalists-qazi-touqeer-yung-dsa-scout-op-gullu-eliminated-541847.html",
+   "published": "2026-12-20T21:01:42+05:30",
    "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Bigg Boss 20 Finale Voting Results: Who Is Winner, Runner-up? Qazi-Scout- Who Got Highest Votes?",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/television/news/2026/bigg-boss-20-finale-voting-results-who-is-bigg-boss-20-winner-runner-up-qazi-scout-highest-votes-541845.html",
+   "published": "2026-12-20T20:58:50+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Bigg Boss 20 Grand Finale Live Updates: Scout Op, Qazi Touqeer, Yung DSA, Arishfa & Gullu – Who Will Stand With Salman Khan On Stage?",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/bigg-boss/bigg-boss-20-grand-finale-live-updates-scout-op-qazi-touqeer-yung-dsa-arishfa-gullu-who-will-stand-with-salman-khan-on-stage/",
+   "published": "2026-12-20T20:53:15+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Bigg Boss 20 Finale Episode 106 Dailymotion: Who Won Bigg Boss 20- Qazi Touqeer Vs Scout Op",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/television/news/2026/bigg-boss-20-finale-episode-106-dailymotion-who-won-bigg-boss-20-qazi-touqeer-scout-541843.html",
+   "published": "2026-12-20T20:37:53+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Vrushakarma OTT Release Date: When And Where To Watch Naga Chaitanya And Meenakshi Chaudhary's Film Online",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/telugu/news/2026/vrushakarma-ott-release-date-when-where-to-watch-naga-chaitanya-meenakshi-chaudhary-film-online-541841.html",
+   "published": "2026-12-20T20:31:50+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Bigg Boss Telugu 10 Top 3 Finalists Name: Who Will Get Evicted In Finale? Ramakrishna, Thrigun, Mukesh, Naresh",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/telugu/news/2026/bigg-boss-telugu-10-top-3-finalists-name-who-will-get-evicted-in-finale-ramakrishna-thrigun-mukesh-n-541839.html",
+   "published": "2026-12-20T20:30:30+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Athimanoharam Advance Booking Day 1: Mohanlal's Film Crosses ₹4 Cr In Kerala, Worldwide Pre-Sales Near ₹7 Cr",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/malayalam/news/2026/athimanoharam-advance-booking-day-1-mohanlal-film-cross-4-cr-in-kerala-worldwide-pre-sale-near-7-cr-541835.html",
+   "published": "2026-12-20T20:02:50+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Bigg Boss Tamil 10 Top 3 Finalists: TTF Vasan, Jason, Dhanya, Lakshmi Priya or Vinoth; Who Will Be In Top 3?",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/tamil/news/2026/bigg-boss-tamil-10-top-3-finalists-names-grand-finale-jason-kaushi-ttf-vasan-dhanyaa-confirmed-541833.html",
+   "published": "2026-12-20T19:41:54+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Shah Rukh Khan's King Trailer Lights Up Burj Khalifa As SRK Strikes Signature Pose In Dubai",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/bollywood/2026/shah-rukh-khans-king-trailer-lights-up-burj-khalifa-as-srk-strikes-signature-pose-in-dubai-541821.html",
+   "published": "2026-12-20T19:25:12+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Bigg Boss Telugu 10 Winner Prize Money: Here's What BB Telugu 10 Winner Will Get; Meet The Top 5 Finalists",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/telugu/news/2026/bigg-boss-telugu-10-winner-prize-money-here-s-what-bb-telugu-10-winner-will-get-meet-top-5-finalists-541831.html",
+   "published": "2026-12-20T19:15:16+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Bigg Boss 20 Finale Voting Results: Who Is At What Position In Final Voting In BB 20 Grand Finale? UPDATE",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/television/news/2026/bigg-boss-20-finale-voting-results-who-is-at-what-position-in-final-voting-in-bb-20-grand-finale-qaz-541827.html",
+   "published": "2026-12-20T18:47:43+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Avengers Doomsday Kerala Box Office Collection Day 3: Robert Downey Jr's Film Nears ₹18 Crore",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/malayalam/news/2026/avengers-doomsday-kerala-box-office-collection-day-3-robert-downey-jr-film-nears-18-crore-541825.html",
+   "published": "2026-12-20T18:45:38+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Bigg Boss 20 Finale Ep OTT Release Time Today: When Will Grand Finale Premiere On JioHotstar? TOP 5 Finalists",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/television/news/2026/bigg-boss-20-finale-ep-106-ott-release-time-today-when-will-grand-finale-premiere-top-5-finalists-541823.html",
+   "published": "2026-12-20T18:26:20+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Maxton Hall Season 3: How Will Ruby & James’ Love Story Finally End? Prime Video Couple Might Not Get A Happy Ending!",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/television/maxton-hall-season-3-how-will-ruby-james-love-story-finally-end-prime-video-couple-might-not-get-a-happy-ending/",
+   "published": "2026-12-20T18:19:13+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Bigg Boss Telugu 10 Winner Prediction: Voting Trend Takes U-Turn; Who'll Lift Trophy Tonight?",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/telugu/news/2026/bigg-boss-telugu-10-winner-prediction-who-will-win-mukesh-gowda-thrigun-debjani-naresh-ramakrishna-541819.html",
+   "published": "2026-12-20T18:01:32+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Varun Dhawan Box Office Report Card 2026: Bounces Back From A Dull 2025 With A 50% Success Rate!",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/varun-dhawan-box-office-report-card-2026-bounces-back-from-a-dull-2025-with-a-50-success-rate/",
+   "published": "2026-12-20T17:44:21+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Sandalwood (Kannada) Box Office Collection & Verdicts 2026",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/hits-flops/sandalwood-kannada-box-office-collection-verdicts/",
+   "published": "2026-12-20T17:39:15+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Marathi Box Office Collection & Verdicts 2026",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/hits-flops/marathi-box-office-collection-verdicts/",
+   "published": "2026-12-20T17:38:19+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Punjabi Box Office Collection & Verdicts 2026",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/hits-flops/punjabi-box-office-collection-verdicts/",
+   "published": "2026-12-20T17:37:55+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Bollywood Box Office Collection & Verdicts 2026",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/hits-flops/bollywood-box-office-collection-verdicts/",
+   "published": "2026-12-20T17:33:39+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Kollywood (Tamil) Box Office Collection & Verdicts 2026",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/hits-flops/kollywood-tamil-box-office-collection-verdicts/",
+   "published": "2026-12-20T17:33:35+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Tollywood (Telugu) Box Office Collection & Verdicts 2026",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/hits-flops/tollywood-telugu-box-office-collection-verdicts/",
+   "published": "2026-12-20T17:29:06+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Mollywood (Malayalam) Box Office Collection & Verdicts 2026",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/hits-flops/mollywood-malayalam-box-office-collection-verdicts/",
+   "published": "2026-12-20T17:29:01+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Highest-Grossing Hollywood Films At The Indian Box Office",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/hollywood-highest/all-time-highest-hollywood-grossers-in-india/",
+   "published": "2026-12-20T17:26:00+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Bigg Boss Tamil 10 Finale Time: When And Where To Watch Vijay Sethupathi's Show? Check Details",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/tamil/news/2026/bigg-boss-tamil-10-grand-finale-when-and-where-to-watch-star-vijay-jiohotstar-timings-541791.html",
+   "published": "2026-12-20T17:17:24+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Bigg Boss Telugu 10 Grand Finale: Finale Time Changed? When And Where To Watch Nagarjuna's Show On TV & OTT",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/telugu/news/2026/bigg-boss-telugu-10-finale-when-where-to-watch-tv-ott-time-star-maa-jio-hotstar-timings-541789.html",
+   "published": "2026-12-20T17:17:10+05:30",
+   "new": false
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "DADA Pre Release Event Date Time And Venue: Nandamuri Balakrishna's Film Team Announces Hyderabad Event",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/telugu/news/2026/dada-pre-release-event-date-time-venue-nandamuri-balakrishna-film-team-announces-hyderabad-event-541817.html",
+   "published": "2026-12-20T17:11:22+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Avengers: Doomsday Japan Box Office: Russo Brothers-Helmed Registers 3rd Biggest Opening Day For The MCU Post-COVID",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/entertainment-news/avengers-doomsday-japan-box-office-russo-brothers-helmed-registers-3rd-biggest-opening-day-for-the-mcu-post-covid/",
+   "published": "2026-12-20T16:45:47+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Eetha Worldwide Box Office Day 16: Becomes Shraddha Kapoor’s 8th Film To Hit The 150 Crore Milestone",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/eetha-worldwide-box-office-day-16-becomes-shraddha-kapoors-8th-film-to-hit-the-150-crore-milestone/",
+   "published": "2026-12-20T16:44:58+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "King North America Advance Booking: Shah Rukh Khan's Film Records Massive $725K Pre-Sales, Beats Pathaan",
+   "source": "Filmibeat",
+   "link": "https://www.filmibeat.com/bollywood/box-office/2026/king-north-america-advance-booking-dec-20-2026-shah-rukh-khan-film-pre-sales-beats-pathaan-presales-541815.html",
+   "published": "2026-12-20T16:32:00+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Dune 3 India Box Office Day 2: Surpasses Dune 2’s Entire Week 1 Collection!",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/dune-3-india-box-office-day-2-surpasses-dune-2s-entire-week-1-collection/",
+   "published": "2026-12-20T16:21:19+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Avengers: Doomsday India Box Office Day 3: Becomes Hollywood’s 4th Highest-Grossing Film Of All Time!",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/avengers-doomsday-india-box-office-day-3-becomes-hollywoods-4th-highest-grossing-film-of-all-time/",
+   "published": "2026-12-20T15:49:21+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Avengers: Doomsday China Box Office: Crosses $100M In Just 4 Days, Becomes 2nd Highest-Grossing Post-COVID Comic Book Movie!",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/avengers-doomsday-china-box-office-crosses-100m-in-just-4-days-becomes-2nd-highest-grossing-post-covid-comic-book-movie/",
+   "published": "2026-12-20T15:45:46+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Idupu Kayitham Worldwide Box Office: All Set To Surpass Varun Tej’s 2026 Horror Drama",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/idupu-kayitham-worldwide-box-office-all-set-to-surpass-varun-tejs-2026-horror-drama/",
+   "published": "2026-12-20T15:40:02+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Avengers: Doomsday – What Is Savage Land? The Prehistoric Marvel World Has a Forgotten MCU Connection",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/hollywood-news/avengers-doomsday-what-is-savage-land-the-prehistoric-marvel-world-has-a-forgotten-mcu-connection/",
+   "published": "2026-12-20T15:39:17+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Kaaka North America Box Office (24 Days To Go): Chiranjeevi Begins Sankranthi 2027 With A Strong Start, Sells 2K+ Tickets!",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/box-office/kaaka-north-america-box-office-24-days-to-go-chiranjeevi-begins-sankranthi-2027-with-a-strong-start-sells-2k-tickets/",
+   "published": "2026-12-20T15:32:41+05:30",
+   "new": true
+  },
+  {
+   "lang": "en",
+   "query": "direct feed",
+   "title": "Paper Tiger Ending Explained: What Happens To Gary & The Pearl Family?",
+   "source": "Koimoi",
+   "link": "https://www.koimoi.com/television/paper-tiger-ending-explained-what-happens-to-gary-the-pearl-family/",
+   "published": "2026-12-20T15:23:35+05:30",
+   "new": false
   },
   {
    "lang": "en",
@@ -85,7 +409,7 @@
    "source": "Filmibeat",
    "link": "https://www.filmibeat.com/malayalam/news/2026/hail-mary-ott-release-date-when-where-to-watch-kunchacko-boban-crime-drama-online-541811.html",
    "published": "2026-12-20T15:07:34+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -94,34 +418,7 @@
    "source": "Filmibeat",
    "link": "https://www.filmibeat.com/telugu/news/2026/aakasamlo-oka-tara-ott-release-date-when-where-watch-dulquer-salmaan-satvika-veeravalli-film-online-541809.html",
    "published": "2026-12-20T14:12:38+05:30",
-   "new": true
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Dada North America Box Office: Crosses $200K, But Can Balakrishna Break Into His Top 5 Premieres?",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/dada-north-america-box-office-crosses-200k-but-can-balakrishna-break-into-his-top-5-premieres/",
-   "published": "2026-12-20T13:47:54+05:30",
-   "new": true
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "King Box Office Day 1 Advance Booking (4 Days To Go): Records Bollywood’s 6th-Best Opening Day Pre-Sales Of 2026!",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/king-box-office-day-1-advance-booking-4-days-to-go-records-bollywoods-6th-best-opening-day-pre-sales-of-2026/",
-   "published": "2026-12-20T13:45:10+05:30",
-   "new": true
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Aakasamlo Oka Tara Box Office: Dulquer Salmaan Starrer Completes A Month In Theaters – Here’s Its Budget, Collection & Verdict",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/aakasamlo-oka-tara-box-office-dulquer-salmaan-starrer-completes-a-month-in-theaters-heres-its-budget-collection-verdict/",
-   "published": "2026-12-20T13:31:35+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -130,7 +427,7 @@
    "source": "Filmibeat",
    "link": "https://www.filmibeat.com/television/news/2026/bigg-boss-20-grand-finale-on-tv-salman-khan-to-announce-winner-tonight-check-colors-tv-timing-541785.html",
    "published": "2026-12-20T13:29:53+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -139,7 +436,7 @@
    "source": "Filmibeat",
    "link": "https://www.filmibeat.com/hollywood/news/2026/ive-watched-100-crime-thrillers-5-hollywood-films-unexpected-twists-how-to-make-a-killing-541805.html",
    "published": "2026-12-20T13:29:24+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -148,7 +445,7 @@
    "source": "Filmibeat",
    "link": "https://www.filmibeat.com/malayalam/news/2026/cosmic-samson-ott-release-date-platform-when-where-to-watch-sandeep-pradeep-film-online-541799.html",
    "published": "2026-12-20T13:29:24+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -157,34 +454,7 @@
    "source": "Filmibeat",
    "link": "https://www.filmibeat.com/bollywood/box-office/2026/avengers-doomsday-box-office-day-3-marvel-film-roars-loud-as-it-inches-close-to-300cr-in-india-541801.html",
    "published": "2026-12-20T13:09:35+05:30",
-   "new": true
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Dune 3 North America Box Office: Beats Its Predecessor’s Opening Day Haul, Sets New Franchise Record!",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/dune-3-north-america-box-office-beats-its-predecessors-opening-day-haul-sets-new-franchise-record/",
-   "published": "2026-12-20T13:09:20+05:30",
-   "new": true
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Avengers: Doomsday India Box Office Day 4 Advance Booking: Sells A Staggering 16.08 Lakh Tickets, Hinting At A Monstrous Sunday!",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/avengers-doomsday-india-box-office-day-4-advance-booking-sells-a-staggering-16-08-lakh-tickets-hinting-at-a-monstrous-sunday/",
-   "published": "2026-12-20T13:07:51+05:30",
-   "new": true
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "3 Most Underrated Samuel L. Jackson Series That Can Give Frisco King A Run For Money!",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/what-to-watch/3-most-underrated-samuel-l-jackson-series-that-can-give-frisco-king-a-run-for-money/",
-   "published": "2026-12-20T12:25:07+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -193,61 +463,7 @@
    "source": "Filmibeat",
    "link": "https://www.filmibeat.com/telugu/news/2026/samantha-shares-a-glimpse-of-pregnancy-journey-as-recalls-very-long-labour-shares-important-tips-541795.html",
    "published": "2026-12-20T12:19:32+05:30",
-   "new": true
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Athimanoharam Box Office Day 1 Advance: Crosses 2.4 Crore, Aims To Surpass Thudarum Opening With Pre-Sales",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/athimanoharam-box-office-day-1-advance-crosses-2-4-crore-aims-to-surpass-thudarum-opening-with-pre-sales/",
-   "published": "2026-12-20T11:49:20+05:30",
-   "new": true
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Avengers: Doomsday Box Office: Makes History With All-Time Biggest Opening Day In North America, Storms Past $500M Worldwide!",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/avengers-doomsday-box-office-makes-history-with-all-time-biggest-opening-day-in-north-america-storms-past-500m-worldwide/",
-   "published": "2026-12-20T11:39:33+05:30",
-   "new": true
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Dare Devil Worldwide Box Office: Can Ajith’s Reunion With Good Bad Ugly Director Take Him Into The 300 Crore Club?",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/dare-devil-worldwide-box-office-can-ajiths-reunion-with-good-bad-ugly-director-take-him-into-the-300-crore-club/",
-   "published": "2026-12-20T11:38:31+05:30",
-   "new": true
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "King North America Box Office: 42K+ Tickets Booked For Premieres & Opening Day, Beats Day 1 Pre-Sales Of Pathaan In USA",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/king-north-america-box-office-42k-tickets-booked-for-premieres-opening-day-beats-day-1-pre-sales-of-pathaan-in-usa/",
-   "published": "2026-12-20T11:33:34+05:30",
-   "new": true
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Bigg Boss Tamil 10 Finale Time: When And Where To Watch Vijay Sethupathi's Show? Check Details",
-   "source": "Filmibeat",
-   "link": "https://www.filmibeat.com/tamil/news/2026/bigg-boss-tamil-10-grand-finale-when-and-where-to-watch-star-vijay-jiohotstar-timings-541791.html",
-   "published": "2026-12-20T11:32:12+05:30",
-   "new": true
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Bigg Boss Telugu 10 Grand Finale: Finale Time Changed? When And Where To Watch Nagarjuna's Show On TV & OTT",
-   "source": "Filmibeat",
-   "link": "https://www.filmibeat.com/telugu/news/2026/bigg-boss-telugu-10-finale-when-where-to-watch-tv-ott-time-star-maa-jio-hotstar-timings-541789.html",
-   "published": "2026-12-20T10:35:54+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -256,7 +472,7 @@
    "source": "Filmibeat",
    "link": "https://www.filmibeat.com/telugu/news/2026/vrushakarma-box-office-collection-day-16-naga-chaitanya-film-sees-32-percent-jump-crosses-51-crore-541787.html",
    "published": "2026-12-20T10:21:23+05:30",
-   "new": true
+   "new": false
   },
   {
    "lang": "en",
@@ -265,15 +481,6 @@
    "source": "Filmibeat",
    "link": "https://www.filmibeat.com/telugu/news/2026/mahesh-babu-varanasi-wait-re-releases-next-film-541715.html",
    "published": "2026-12-20T07:00:15+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Yellowjackets Cast Reveals 3 Reasons Fans Should Brace Themselves for the Final Episodes",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/television/yellowjackets-cast-reveals-5-reasons-fans-should-brace-themselves-for-the-final-episodes/",
-   "published": "2026-12-20T02:54:22+05:30",
    "new": false
   },
   {
@@ -288,37 +495,10 @@
   {
    "lang": "en",
    "query": "direct feed",
-   "title": "Jumanji: Open World Worldwide Box Office: Can It Beat The Super Mario Bros Movie To Become Jack Black’s Biggest Hit?",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/jumanji-open-world-worldwide-box-office-can-it-beat-the-super-mario-bros-movie-to-become-jack-blacks-biggest-hit/",
-   "published": "2026-12-19T23:05:38+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
    "title": "Bigg Boss 20 Finale Voting Trends: Who Will Get Highest Votes? Qazi Touqeer Beats Scout-Gullu",
    "source": "Filmibeat",
    "link": "https://www.filmibeat.com/television/news/2026/bigg-boss-20-finale-voting-trends-who-will-get-highest-votes-qazi-touqeer-beats-scout-gullu-yung-bb2-541779.html",
    "published": "2026-12-19T23:05:31+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "ENE Repeat Box Office (Closing Collection): Wraps Up As Vishwak Sen’s Highest Grosser But Film Faces 18% Deficit",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/ene-repeat-box-office-closing-collection-wraps-up-as-vishwak-sens-highest-grosser-but-film-faces-18-deficit/",
-   "published": "2026-12-19T22:45:44+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Avengers: Doomsday India Box Office Day 3 (Early Trends): Jumps By Almost 18%, Knocks Down Avengers: Infinity War",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/avengers-doomsday-india-box-office-day-3-early-trends-jumps-by-almost-18-knocks-down-avengers-infinity-war/",
-   "published": "2026-12-19T22:45:22+05:30",
    "new": false
   },
   {
@@ -332,119 +512,132 @@
   },
   {
    "lang": "en",
-   "query": "direct feed",
-   "title": "The Beekeeper 2 North America Box Office: Can Jason Statham’s Sequel Buzz Past Its Predecessor’s Opening Weekend?",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/box-office/the-beekeeper-2-north-america-box-office-can-jason-stathams-sequel-buzz-past-its-predecessors-opening-weekend/",
-   "published": "2026-12-19T21:23:49+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Sandra Bullock Just Took A U-Turn On One Of Her Biggest Rom-Coms – 3 Reasons Why It Should Be On Your Watch List This Christmas!",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/what-to-watch/sandra-bullock-just-took-a-u-turn-on-one-of-her-biggest-rom-coms-3-reasons-why-it-should-be-on-your-watch-list-this-christmas/",
-   "published": "2026-12-19T20:33:11+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Golmaal 5: Rohit Shetty’s Comedy Franchise Crosses 75 Million Views In 24 Hours!",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/bollywood-news/golmaal-5-rohit-shettys-comedy-franchise-crosses-75-million-views-in-24-hours/",
-   "published": "2026-12-19T19:57:05+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Shang-Chi Sequel Could Finally Answer These 3 Burning Questions Avengers: Doomsday Left Unanswered",
-   "source": "Koimoi",
-   "link": "https://www.koimoi.com/hollywood-news/shang-chi-sequel-could-finally-answer-these-3-burning-questions-avengers-doomsday-left-unanswered/",
-   "published": "2026-12-19T19:48:03+05:30",
+   "query": "inshorts entertainment",
+   "title": "Chiranjeevi opens up about his 19-yr-old daughter eloping with boyfriend",
+   "summary": "",
+   "source": "Inshorts",
+   "link": "https://inshorts.com/en/news/chiranjeevi-opens-up-about-his-19-yr-old-daughter-eloping-with-boyfriend-1797774239597",
+   "original_link": null,
+   "published": null,
    "new": true
   },
   {
    "lang": "en",
-   "query": "direct feed",
-   "title": "Bigg Boss 20 Winner Prediction: Qazi Touqeer, Scout, Yung- Who Will Win BB 20? Astrologer Predicts- EXCLUSIVE",
-   "source": "Filmibeat",
-   "link": "https://www.filmibeat.com/television/news/2026/bigg-boss-20-winner-prediction-qazi-touqeer-scout-or-yung-dsa-who-win-bb-20-astrologer-prediction-541773.html",
-   "published": "2026-12-19T18:21:27+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "EXCLUSIVE! Mannan Shaah On Turning Actor For Ankahee Baatein, Personal Losses That Inspired Song: Lost Two...",
-   "source": "Filmibeat",
-   "link": "https://www.filmibeat.com/bollywood/news/2026/mannan-shaah-on-turning-actor-for-ankahee-baatein-personal-losses-inspired-song-lost-two-friends-exc-541775.html",
-   "published": "2026-12-19T18:18:53+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "The Grim Lover Episode 4 Dailymotion Time: Won's Career At Stake? Did Rafah Foresee Their Danger Before Death?",
-   "source": "Filmibeat",
-   "link": "https://www.filmibeat.com/ott/the-grim-lover-bl-ep-4-dailymotion-timings-pooh-pavel-grim-lover-episode-4-eng-sub-free-streaming-541757.html",
-   "published": "2026-12-19T18:00:14+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Guru Randhawa BREAKS SILENCE after firing at his ancestral home in Punjab: “You can fire shots outside my walls, but you cannot shake the love I carry”",
-   "source": "Bollywood Hungama",
-   "link": "https://www.bollywoodhungama.com/news/bollywood/guru-randhawa-breaks-silence-after-firing-at-his-ancestral-home-in-punjab-you-can-fire-shots-outside-my-walls-but-you-cannot-shake-the-love-i-carry/",
-   "published": "2026-12-19T17:55:33+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Chor Nikal Ke Bhaga 2: Sagar Tugnait On Working With Yami-Sunny, Fitness Transformation & More- EXCLUSIVE",
-   "source": "Filmibeat",
-   "link": "https://www.filmibeat.com/television/news/2026/chor-nikal-ke-bhaga-2-actor-sagar-tugnait-working-with-yami-gautam-sunny-kaushal-losing-40-kg-exc-541771.html",
-   "published": "2026-12-19T17:41:16+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "MTV Roadies 21 Episode 19 Dailymotion: Who Won Rebirth Task? Abhishek Malhan-Raghu Ram Face-Off-What To EXPECT",
-   "source": "Filmibeat",
-   "link": "https://www.filmibeat.com/television/news/2026/mtv-roadies-21-episode-19-dailymotion-who-won-roadies-rebirth-task-abhishek-malhan-raghu-ram-face-541697.html",
-   "published": "2026-12-19T17:03:47+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Avengers Doomsday Day 3 BO Early Trend India: Nears 250Cr Amid Weekend Jump; Mints Over 1000% Than Dune Part 3",
-   "source": "Filmibeat",
-   "link": "https://www.filmibeat.com/hollywood/news/2026/avengers-doomsday-3-days-box-office-collection-india-early-update-weekend-smashes-dune-part-3-541769.html",
-   "published": "2026-12-19T16:36:36+05:30",
-   "new": false
-  },
-  {
-   "lang": "en",
-   "query": "direct feed",
-   "title": "Darshan Raval EXCLUSIVE! Singer Explains Why Independent Music Offers More 'Creative Freedom' Than Film Songs",
-   "source": "Filmibeat",
-   "link": "https://www.filmibeat.com/bollywood/news/2026/darshan-raval-exclusive-why-independent-music-offers-more-creative-freedom-than-film-songs-541767.html",
-   "published": "2026-12-19T15:48:32+05:30",
-   "new": false
+   "query": "inshorts entertainment",
+   "title": "How can a ₹2,000-cr film be called hit at just ₹800 cr?: Jeetendra on Ramayana",
+   "summary": "",
+   "source": "Inshorts",
+   "link": "https://inshorts.com/en/news/how-can-a--2-000-cr-film-be-called-hit-at-just--800-cr---jeetendra-on-ramayana-1797767916511",
+   "original_link": null,
+   "published": null,
+   "new": true
   },
   {
    "lang": "en",
    "query": "inshorts entertainment",
-   "title": "'This film chose me,' says Suhana about 'King', produced by her parents",
+   "title": "Actor Nilu Chakraborty passes away",
    "summary": "",
    "source": "Inshorts",
-   "link": "https://inshorts.com/en/news/-this-film-chose-me---says-suhana-about--king---produced-by-her-parents-1797759300367",
+   "link": "https://inshorts.com/en/news/actor-nilu-chakraborty-passes-away-1797765541586",
+   "original_link": null,
+   "published": null,
+   "new": true
+  },
+  {
+   "lang": "hi",
+   "query": "inshorts entertainment",
+   "title": "इज़रायल में सरकार विरोधी प्रदर्शन हिंसक हुए, पुलिसकर्मी के सिर पर रॉड से हुए वार",
+   "summary": "",
+   "source": "Inshorts",
+   "link": "https://inshorts.com/hi/news/इज-र-यल-म---सरक-र-व-र-ध--प-रदर-शन-ह--सक-ह-ए--प-ल-सकर-म--क--स-र-पर-र-ड-स--ह-ए-व-र-1797775657465",
+   "original_link": null,
+   "published": null,
+   "new": true
+  },
+  {
+   "lang": "hi",
+   "query": "inshorts entertainment",
+   "title": "₹2,000 करोड़ की फिल्म अगर ₹800 करोड़ कमाए तो हिट कैसे?: 'रामायण' की सफलता पर जितेंद्र",
+   "summary": "",
+   "source": "Inshorts",
+   "link": "https://inshorts.com/hi/news/-2-000-कर-ड--क--फ-ल-म-अगर--800-कर-ड--कम-ए-त--ह-ट-क-स-----र-म-यण--क--सफलत--पर-ज-त--द-र-1797775519643",
+   "original_link": null,
+   "published": null,
+   "new": true
+  },
+  {
+   "lang": "hi",
+   "query": "inshorts entertainment",
+   "title": "कल्कि आएंगे तभी सब सुधरेगा: ऐक्टर्स पर हमलों को लेकर विद्युत जामवाल",
+   "summary": "",
+   "source": "Inshorts",
+   "link": "https://inshorts.com/hi/news/कल-क--आए-ग--तभ--सब-स-धर-ग---ऐक-टर-पर-हमल---क--ल-कर-व-द-य-त-ज-मव-ल-1797773841946",
+   "original_link": null,
+   "published": null,
+   "new": true
+  },
+  {
+   "lang": "hi",
+   "query": "inshorts entertainment",
+   "title": "जितेंद्र ने 'रामायण: पार्ट 1' की हिट टैग पर उठाए सवाल",
+   "summary": "",
+   "source": "Inshorts",
+   "link": "https://inshorts.com/hi/news/ज-त--द-र-न---र-म-यण--प-र-ट-1--क--ह-ट-ट-ग-पर-उठ-ए-सव-ल-1797771463421",
+   "original_link": null,
+   "published": null,
+   "new": true
+  },
+  {
+   "lang": "hi",
+   "query": "inshorts entertainment",
+   "title": "डॉक्टर ने कहा था- अगर शराब पीते रहते तो 2 महीनों में तस्वीर पर हार चढ़ गया होता: जितेंद्र",
+   "summary": "",
+   "source": "Inshorts",
+   "link": "https://inshorts.com/hi/news/ड-क-टर-न--कह--थ---अगर-शर-ब-प-त--रहत--त--2-मह-न---म---तस-व-र-पर-ह-र-चढ--गय--ह-त---ज-त--द-र-1797770787101",
+   "original_link": null,
+   "published": null,
+   "new": true
+  },
+  {
+   "lang": "hi",
+   "query": "inshorts entertainment",
+   "title": "ऐक्टर नीलू चक्रवर्ती का हुआ निधन",
+   "summary": "",
+   "source": "Inshorts",
+   "link": "https://inshorts.com/hi/news/ऐक-टर-न-ल--चक-रवर-त--क--ह-आ-न-धन--1797766242458",
+   "original_link": null,
+   "published": null,
+   "new": true
+  },
+  {
+   "lang": "hi",
+   "query": "inshorts entertainment",
+   "title": "आराध्या बच्चन को 40 साल का बताने लगे ट्रोलर्स, फैन्स बोले- वह अभी बच्ची है, छोड़ दो",
+   "summary": "",
+   "source": "Inshorts",
+   "link": "https://inshorts.com/hi/news/आर-ध-य--बच-चन-क--40-स-ल-क--बत-न--लग--ट-र-लर-स--फ-न-स-ब-ल---वह-अभ--बच-च--ह---छ-ड--द---1797765991813",
+   "original_link": null,
+   "published": null,
+   "new": true
+  },
+  {
+   "lang": "hi",
+   "query": "inshorts entertainment",
+   "title": "विद्युत जामवाल ने संस्कृत में दी स्पीच, वीडियो हुआ वायरल",
+   "summary": "",
+   "source": "Inshorts",
+   "link": "https://inshorts.com/hi/news/व-द-य-त-ज-मव-ल-न--स-स-क-त-म---द--स-प-च--व-ड-य--ह-आ-व-यरल-1797763722694",
+   "original_link": null,
+   "published": null,
+   "new": true
+  },
+  {
+   "lang": "hi",
+   "query": "inshorts entertainment",
+   "title": "ऋतिक के खून और DNA में 'कृष' है; राकेश रोशन ने 'कृष 4' को लेकर दिया अपडेट",
+   "summary": "",
+   "source": "Inshorts",
+   "link": "https://inshorts.com/hi/news/र-क-श-र-शन-क--ख-ल-स---ऋत-क-कर--ग---क-ष-4--ड-यर-क-ट-1797762587936",
    "original_link": null,
    "published": null,
    "new": true
@@ -458,586 +651,518 @@
    "link": "https://inshorts.com/hi/news/बचपन-ल-खन--र-जन-त--स--ज--य-द--आन-दद-यक-रह---प-र-य-क--1797758715426",
    "original_link": null,
    "published": null,
-   "new": true
-  },
-  {
-   "lang": "hi",
-   "query": "inshorts entertainment",
-   "title": "सुहाना के लिए सीटी बजाने पर अभिषेक ने फैंस को दी मजाकिया चेतावनी, बोले- बॉडीगार्ड हैं हम",
-   "summary": "",
-   "source": "Inshorts",
-   "link": "https://inshorts.com/hi/news/अभ-ष-क-बच-चन-न--स-ह-न--क--ल-ए-ख-द-क--बत-य--ब-ड-ग-र-ड-1797758366929",
-   "original_link": null,
-   "published": null,
-   "new": true
-  },
-  {
-   "lang": "hi",
-   "query": "inshorts entertainment",
-   "title": "जिमी शेरगिल और दिव्या दत्ता की फिल्म 'तुम रहे ना तुम' KIFF में दिखाई जाएगी",
-   "summary": "",
-   "source": "Inshorts",
-   "link": "https://inshorts.com/hi/news/-त-म-रह--न--त-म--क-आईएफएफ-म---ह-ग--प-रदर-श-त-1797755473663",
-   "original_link": null,
-   "published": null,
-   "new": true
-  },
-  {
-   "lang": "hi",
-   "query": "inshorts entertainment",
-   "title": "जैकी और मेरे लिए शादी ऐसी चीज़ है जो समाज के लिए की जाती है: रकुल प्रीत",
-   "summary": "",
-   "source": "Inshorts",
-   "link": "https://inshorts.com/hi/news/ज-क--और-म-र--ल-ए-श-द--ऐस--च-ज़-ह--ज--सम-ज-क--ल-ए-क--ज-त--ह---रक-ल-प-र-त-1797754177978",
-   "original_link": null,
-   "published": null,
-   "new": true
-  },
-  {
-   "lang": "hi",
-   "query": "inshorts entertainment",
-   "title": "मां बनने के 1 माह बाद सामंथा ने बताया मुश्किल डिलीवरी का अनुभव, कहा- लंबा चला था लेबर",
-   "summary": "",
-   "source": "Inshorts",
-   "link": "https://inshorts.com/hi/news/सम--थ--न--श-यर-क-य--ल-ब--ल-बर-प-न-क--दर-दन-क-अन-भव-1797745544668",
-   "original_link": null,
-   "published": null,
-   "new": true
-  },
-  {
-   "lang": "hi",
-   "query": "inshorts entertainment",
-   "title": "कोरियोग्राफर खुशबू पांचाल की सड़क हादसे में हुई मौत",
-   "summary": "",
-   "source": "Inshorts",
-   "link": "https://inshorts.com/hi/news/क-र---क--भ-ड--त-म---कथक-ड--सर-ख-शब--प--च-ल-क--ह-ई-म-त---ड--स-इ-ड-य--ड--स--म---ल--च-क--थ---ह-स-स--1797742932279",
-   "original_link": null,
-   "published": null,
-   "new": true
-  },
-  {
-   "lang": "hi",
-   "query": "inshorts entertainment",
-   "title": "कौन हैं बिग बॉस 20 के टॉप-5 फाइनलिस्ट और कितनी है प्राइज़ मनी?",
-   "summary": "",
-   "source": "Inshorts",
-   "link": "https://inshorts.com/hi/news/क-न-ह---ब-ग-ब-स-20-क--ट-प-5-फ-इनल-स-ट-और-क-तन--ह--प-र-इज--मन---1797701906000",
-   "original_link": null,
-   "published": null,
-   "new": false
-  },
-  {
-   "lang": "hi",
-   "query": "inshorts entertainment",
-   "title": "मोनिका बेदी की गैंगस्टर अबू सलेम से हुई थी शादी: राहुल महाजन",
-   "summary": "",
-   "source": "Inshorts",
-   "link": "https://inshorts.com/hi/news/म-न-क--ब-द--क--ग--गस-टर-अब--सल-म-स--ह-ई-थ--श-द---र-ह-ल-मह-जन-1797697119131",
-   "original_link": null,
-   "published": null,
-   "new": false
-  },
-  {
-   "lang": "hi",
-   "query": "inshorts entertainment",
-   "title": "DDLJ के 'राज' बने अबराम, स्कूल में बच्चों संग 'दीवानगी दीवानगी' गाने पर डांस करते दिखे SRK",
-   "summary": "",
-   "source": "Inshorts",
-   "link": "https://inshorts.com/hi/news/ddlj-क---र-ज--बन--अबर-म--स-क-ल-म---बच-च---स-ग--द-व-नग--द-व-नग---ग-न--पर-ड--स-करत--द-ख--srk-1797684926670",
-   "original_link": null,
-   "published": null,
-   "new": false
-  },
-  {
-   "lang": "hi",
-   "query": "inshorts entertainment",
-   "title": "एकता कपूर के ऑफिस के बाहर फायरिंग के आरोपियों से क्राइम ब्रांच करेगी पूछताछ",
-   "summary": "",
-   "source": "Inshorts",
-   "link": "https://inshorts.com/hi/news/एकत--कप-र-फ-यर--ग-क-स--द--आर-प-य---क--3-द-न-क--प-ल-स-कस-टड--1797679476417",
-   "original_link": null,
-   "published": null,
    "new": false
   }
  ],
  "google_trends_in": [
   {
-   "term": "सोने",
+   "term": "kick",
    "traffic": "2000+",
-   "started": "2026-12-20T15:00:00+05:30",
+   "started": "2026-12-20T20:50:00+05:30",
    "news": [
     {
-     "title": "रायपुर में सोना 1.29 लाख के पार, चांदी भी 1.53 लाख प्रति किलो पहुंची, जानें आज के ताजा भाव",
-     "source": "Navbharat Live",
-     "link": "https://navbharatlive.com/chhattisgarh/raipur/raipur-gold-rate-129-lakh-silver-price-today-rkb06"
+     "title": "'All They Want To See Is People Dying': Kick Streamer Blame Quits IRL Streaming For Good",
+     "source": "NDTV Sports",
+     "link": "https://sports.ndtv.com/us/us-streamers/all-they-want-to-see-is-people-dying-kick-streamer-blame-quits-irl-streaming-for-good-12490997"
     },
     {
-     "title": "Gold Price Today: सोना-चांदी ने लगाया बैक गियर, 10 दिन में चांदी ₹10,000 लुढ़की, कितना सस्‍ता हुआ गोल्‍ड, ज...",
-     "source": "News18 Hindi",
-     "link": "https://hindi.news18.com/news/business/latest-why-are-gold-and-silver-prices-falling-gold-drops-rs-3700-and-silver-rs-10000-in-10-days-check-latest-rates-11070908.html"
+     "title": "BJP had passed a resolution supporting women's reservation as far back as 1994: PM Modi",
+     "source": "NarendraModi.in",
+     "link": "https://www.narendramodi.in/mobile/prime-minister-narendra-modis-message-during-mathru-shakthige-abhivandhane-in-bengaluru-611299"
     }
    ]
   },
   {
-   "term": "मृणाल ठाकूर",
+   "term": "manchu manoj",
    "traffic": "200+",
-   "started": "2026-12-20T15:00:00+05:30",
-   "news": []
-  },
-  {
-   "term": "lhuan-dre pretorius",
-   "traffic": "2000+",
-   "started": "2026-12-20T14:50:00+05:30",
+   "started": "2026-12-20T20:50:00+05:30",
    "news": [
     {
-     "title": "Pretorius ruled out of series as SA back struggling Markram",
-     "source": "Cricinfo",
-     "link": "https://www.cricinfo.com/story/lhuan-dre-pretorius-out-of-series-with-broken-thumb-but-sa-back-aiden-markram-1567670"
+     "title": "Manchu Manoj Dada Interview Photos Photos, HD Images & Gallery",
+     "source": "TeluguOne",
+     "link": "https://www.teluguone.com/photos/picture/manchu-manoj-dada-interview-photos-2-628-36404.html"
     },
     {
-     "title": "SA vs ENG: Lhuan-dre Pretorius ruled out of series with fractured thumb, will bat in final innings if needed",
-     "source": "Sportstar",
-     "link": "https://sportstar.thehindu.com/cricket/south-africa-vs-england-test-lhuan-dre-pretorius-ruled-out-of-series-fractured-thumb/article71837386.ece"
+     "title": "Manchu Manoj Meets CM Revanth Reddy to Discuss Animation, Digital Ecosystem",
+     "source": "Deccan Chronicle",
+     "link": "https://www.deccanchronicle.com/entertainment/tollywood/manchu-manoj-meets-cm-revanth-reddy-to-discuss-animation-digital-ecosystem-2015456"
     }
    ]
   },
   {
-   "term": "उत्तर प्रदेश",
-   "traffic": "1000+",
-   "started": "2026-12-20T14:50:00+05:30",
-   "news": [
-    {
-     "title": "यूपी में गठबंधन का पेंच, संसद में क्या करेगी मोदी सरकार और छत्तीसगढ में बवाल की अनसुनी कहानी!: Reporters Off Air",
-     "source": "AajTak Podcast",
-     "link": "https://podcasts.aajtak.in/news-current-affairs/reporters-off-air/up-alliance-deadlock-modi-government-parliament-plans-and-the-untold-story-of-chhattisgarh-chaos-reporters-off-air-2725153-2026-12-18"
-    },
-    {
-     "title": "कांग्रेस ने यूपी विधानसभा चुनाव के लिए उम्मीदवारों से मांगे आवेदन, 11000 रुपये भी देने होंगे",
-     "source": "India TV Hindi",
-     "link": "https://www.indiatv.in/uttar-pradesh/up-assembly-election-2027-congress-invites-applications-from-candidates-demands-fee-of-rs-11000-2026-12-17-1260271"
-    }
-   ]
-  },
-  {
-   "term": "weather warning",
+   "term": "naga chaitanya",
    "traffic": "200+",
-   "started": "2026-12-20T14:50:00+05:30",
+   "started": "2026-12-20T20:50:00+05:30",
    "news": [
     {
-     "title": "Seattle to get 1st accumulation as heavy snow hampers Cascade travel",
-     "source": "AccuWeather",
-     "link": "https://www.accuweather.com/en/winter-weather/seattle-to-get-1st-accumulation-as-heavy-snow-hampers-cascade-travel/1975952"
-    },
-    {
-     "title": "A category 3 atmospheric river is forecast to hit the Northwest before Christmas",
-     "source": "qz.com",
-     "link": "https://qz.com/things-to-know-about-atmospheric-rivers-as-a-category-3-storm-nears"
-    }
-   ]
-  },
-  {
-   "term": "rishad hossain",
-   "traffic": "1000+",
-   "started": "2026-12-20T14:40:00+05:30",
-   "news": [
-    {
-     "title": "Labuschagne stars with bat and ball as Brisbane Heat pick up first points",
-     "source": "Cricbuzz",
-     "link": "https://www.cricbuzz.com/cricket-news/141332/labuschagne-stars-with-bat-and-ball-as-brisbane-heat-pick-up-first-points"
-    },
-    {
-     "title": "Ellis to miss Hurricanes opener as interim skipper revealed",
-     "source": "cricket.com.au",
-     "link": "https://www.cricket.com.au/news/4624663/nathan-ellis-injury-update-ben-mcdermott-captain-shai-hope-nikhil-chaudhary-hobart-hurricanes-predicted-xi-latest-news"
-    }
-   ]
-  },
-  {
-   "term": "derail",
-   "traffic": "500+",
-   "started": "2026-12-20T14:40:00+05:30",
-   "news": [
-    {
-     "title": "Mangaluru-Mumbai Express coach derails in Maharashtra; all passengers safe",
-     "source": "ANI News",
-     "link": "https://www.aninews.in/news/national/general-news/mangaluru-mumbai-express-coach-derails-in-maharashtra-all-passengers-safe20261220130645/"
-    },
-    {
-     "title": "Mumbai-bound Mangaluru-CSMT Express train derails in Ratnagiri, no injuries reported",
-     "source": "Mid-Day",
-     "link": "https://www.mid-day.com/mumbai/mumbai-news/article/mumbai-bound-mangaluru-csmt-express-train-derails-in-ratnagiri-no-injuries-reported-23664832"
-    }
-   ]
-  },
-  {
-   "term": "వైకుంఠం",
-   "traffic": "5000+",
-   "started": "2026-12-20T14:40:00+05:30",
-   "news": [
-    {
-     "title": "తిరుమలలో వైభవంగా స్వర్ణ రథోత్సవం",
-     "source": "Eenadu",
-     "link": "https://www.eenadu.net/telugu-news/andhra-pradesh/grand-celebration-of-swarna-rathotsavam-in-tirumala/1701/126231868"
-    },
-    {
-     "title": "తిరుమల : వైకుంఠ ఏకాదశి.. శ్రీవారిని దర్శించుకున్న ప్రముఖులు (ఫోటోలు)",
-     "source": "Sakshi",
-     "link": "https://www.sakshi.com/photos/bhakti/vips-visited-tirumala-occassion-vaikunta-ekadasi-photos-2992931"
-    }
-   ]
-  },
-  {
-   "term": "minister keerthana",
-   "traffic": "200+",
-   "started": "2026-12-20T14:40:00+05:30",
-   "news": [
-    {
-     "title": "Watch: Minister Keerthana’s supporters accused of allegedly assaulting, threatening journalists",
-     "source": "The Hindu",
-     "link": "https://www.thehindu.com/videos/watch-minister-keerthanas-supporters-accused-of-allegedly-assaulting-threatening-journalists/article71836123.ece"
-    },
-    {
-     "title": "Tamil Nadu Minister Keerthana alleges harassment by journalist at temple, BJP targets TVK",
+     "title": "She was like a daughter: Nagarjuna on Naga Chaitanya-Samantha Ruth Prabhu divorce",
      "source": "India Today",
-     "link": "https://www.indiatoday.in/india/tamil-nadu/story/keerthana-temple-row-bjp-accuses-tvk-cadre-of-press-intimidation-3065138-2026-12-20"
+     "link": "https://www.indiatoday.in/movies/regional-cinema/story/she-was-like-a-daughter-nagarjuna-on-naga-chaitanya-samantha-ruth-prabhu-divorce-3064717-2026-12-19"
+    },
+    {
+     "title": "Nagarjuna felt like a failure during son Naga Chaitanya’s childhood: ‘I wasn’t there for him’",
+     "source": "The Indian Express",
+     "link": "https://indianexpress.com/article/entertainment/telugu/nagarjuna-failure-son-naga-chaitanya-childhood-wasnt-there-for-him-11012417/"
     }
    ]
   },
   {
-   "term": "indw vs slw",
+   "term": "go ahead eagles vs ajax",
    "traffic": "200+",
-   "started": "2026-12-20T14:40:00+05:30",
+   "started": "2026-12-20T20:50:00+05:30",
    "news": [
     {
-     "title": "IND W vs SL W Live: श्रीलंका ने जीता टॉस, भारत पहले करेगा बल्लेबाजी",
-     "source": "Prabhat Khabar",
-     "link": "https://www.prabhatkhabar.com/live/indw-vs-slw-u19-asia-cup-final-live-score-updates-dubai-hindi-india-vs-sri-lanka-womens"
+     "title": "Preview: Go Ahead Eagles vs. Ajax - prediction, team news, lineups",
+     "source": "Sports Mole",
+     "link": "https://www.sportsmole.co.uk/football/go-ahead-eagles/preview/go-ahead-eagles-vs-ajax-prediction-team-news-lineups_611449.html"
+    },
+    {
+     "title": "Go Ahead Eagles vs AFC Ajax Amsterdam Prediction and Betting Tips | December 20th 2026",
+     "source": "Sportskeeda",
+     "link": "https://www.sportskeeda.com/football/go-ahead-eagles-vs-afc-ajax-amsterdam-prediction-betting-tips-december-20th-2026"
+    }
+   ]
+  },
+  {
+   "term": "freiburg vs vfb stuttgart",
+   "traffic": "200+",
+   "started": "2026-12-20T20:50:00+05:30",
+   "news": [
+    {
+     "title": "SC Freiburg gegen VfB Stuttgart: Freiburg ist Favorit",
+     "source": "ZDFheute",
+     "link": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-freiburg-stuttgart-igor-matanovic-100.html"
+    },
+    {
+     "title": "Fußball heute live sehen: Sky, DAZN oder auch Free-TV für SC Freiburg vs. VfB Stuttgart? | Goal.com Deutschland",
+     "source": "Goal.com",
+     "link": "https://www.goal.com/de/meldungen/fussball-heute-live-sky-dazn-oder-auch-kostenlose-uebertragung-im-free-tv-fuer-sc-freiburg-vs-vfb-stuttgart-in-der-bundesliga/blt7e35f74bd7bd481e"
+    }
+   ]
+  },
+  {
+   "term": "al-nassr vs al kholood",
+   "traffic": "2000+",
+   "started": "2026-12-20T20:40:00+05:30",
+   "news": [
+    {
+     "title": "Fiery message from Postecoglou: Al-Nassr prepare to snatch the \"mid-season title\"",
+     "source": "Goal.com",
+     "link": "https://www.goal.com/en-in/news/fiery-message-from-postecoglou-al-nassr-prepare-to-snatch-the-mid-season-title/blt08314d5e91dce868"
+    },
+    {
+     "title": "Cristiano Ronaldo sparks ticket frenzy ahead of Al-Nassr's Kuwait clash",
+     "source": "Soy Futbol",
+     "link": "https://www.soyfutbol.com/en/news/cristiano-ronaldo-sparks-ticket-frenzy-ahead-of-al-nassrs-kuwait-clash-20261215-0003.html"
+    }
+   ]
+  },
+  {
+   "term": "jason holder",
+   "traffic": "500+",
+   "started": "2026-12-20T20:40:00+05:30",
+   "news": [
+    {
+     "title": "Jason Holder & Heinrich Klaasen on leadership, ILT20 final & tournament experience",
+     "source": "The Times of India",
+     "link": "https://timesofindia.indiatimes.com/videos/sports/cricket/jason-holder-heinrich-klaasen-on-leadership-ilt20-final-tournament-experience/videoshow/136881104.cms"
+    },
+    {
+     "title": "Data vs Gut Feeling? Jason Holder, Heinrich Klaasen Gave Insight Into T20 Captaincy",
+     "source": "Times Now",
+     "link": "https://www.timesnownews.com/sports/cricket/data-vs-gut-feeling-jason-holder-heinrich-klaasen-gave-insight-into-t20-captaincy-article-156698792"
+    }
+   ]
+  },
+  {
+   "term": "diego gómez",
+   "traffic": "200+",
+   "started": "2026-12-20T20:40:00+05:30",
+   "news": [
+    {
+     "title": "Diego Gómez: “Mi corazón está con Paraguay”",
+     "source": "La Nación",
+     "link": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/19/mi-corazon-esta-con-paraguay/"
+    },
+    {
+     "title": "¡Pechean que Diego Gómez ayude a damnificados y su novia okapúpa!",
+     "source": "Diario Popular",
+     "link": "https://www.popular.com.py/2026/12/18/pechean-que-diego-gomez-ayude-a-damnificados-y-su-novia-okapupa/"
+    }
+   ]
+  },
+  {
+   "term": "rayo vallecano vs málaga cf standings",
+   "traffic": "200+",
+   "started": "2026-12-20T20:40:00+05:30",
+   "news": [
+    {
+     "title": "Rayo Vallecano vs Málaga: Spanish La Liga stats & head-to-head",
+     "source": "BBC",
+     "link": "https://www.bbc.com/sport/football/live/c6m2ld148vmlt"
+    },
+    {
+     "title": "Preview: Rayo Vallecano vs Malaga - prediction, team news, lineups",
+     "source": "Sports Mole",
+     "link": "https://www.sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html"
+    }
+   ]
+  },
+  {
+   "term": "sukesh chandrasekhar",
+   "traffic": "500+",
+   "started": "2026-12-20T20:40:00+05:30",
+   "news": [
+    {
+     "title": "Rs 200 crore extortion case: Sukesh Chandrasekhar opposes plea of Nora Fatehi for recording of statment vi",
+     "source": "The Economic Times",
+     "link": "https://m.economictimes.com/news/india/rs-200-crore-extortion-case-sukesh-chandrasekhar-opposes-plea-of-nora-fatehi-for-recording-of-statment-virtually/articleshow/136880148.cms"
+    },
+    {
+     "title": "Chandrasekhar opposes Fatehi's virtual testimony in ₹200cr extortion case",
+     "source": "NewsBytes",
+     "link": "https://www.newsbytesapp.com/news/entertainment/chandrasekhar-opposes-fatehis-virtual-testimony-in-rs200cr-extortion-case/tldr"
     }
    ]
   }
  ],
  "x_trends_in_by_hour": [
   {
-   "at": "2026-12-20T14:52:17+05:30",
+   "at": "2026-12-20T20:54:19+05:30",
    "trends": [
     {
-     "name": "#JohnyLever",
-     "x_search": "https://twitter.com/search?q=%23JohnyLever",
+     "name": "#शास्त्रार्थका_शंखनाद_क़िस्त24",
+     "x_search": "https://twitter.com/search?q=%23%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%95%E0%A4%BE_%E0%A4%B6%E0%A4%82%E0%A4%96%E0%A4%A8%E0%A4%BE%E0%A4%A6_%E0%A4%95%E0%A4%BC%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A424",
      "tweets": null,
      "rank": 1,
      "new_this_hour": false
     },
     {
-     "name": "गीता जयंती",
-     "x_search": "https://twitter.com/search?q=%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%20%E0%A4%9C%E0%A4%AF%E0%A4%82%E0%A4%A4%E0%A5%80",
+     "name": "#BiggBoss20GrandFinale",
+     "x_search": "https://twitter.com/search?q=%23BiggBoss20GrandFinale",
      "tweets": null,
      "rank": 2,
      "new_this_hour": false
     },
     {
-     "name": "ROHIT WINNER OF BB10 TELUGU",
-     "x_search": "https://twitter.com/search?q=ROHIT%20WINNER%20OF%20BB10%20TELUGU",
-     "tweets": 136897,
+     "name": "#HBDYSJagan",
+     "x_search": "https://twitter.com/search?q=%23HBDYSJagan",
+     "tweets": null,
      "rank": 3,
      "new_this_hour": false
     },
     {
-     "name": "Star Gold",
-     "x_search": "https://twitter.com/search?q=Star%20Gold",
+     "name": "#MukeshGowda",
+     "x_search": "https://twitter.com/search?q=%23MukeshGowda",
      "tweets": null,
      "rank": 4,
-     "new_this_hour": false
+     "new_this_hour": true
     },
     {
-     "name": "GULLU LE GYA TROPHY",
-     "x_search": "https://twitter.com/search?q=GULLU%20LE%20GYA%20TROPHY",
+     "name": "#Kaaka",
+     "x_search": "https://twitter.com/search?q=%23Kaaka",
      "tweets": null,
      "rank": 5,
      "new_this_hour": false
     },
     {
-     "name": "#TeamBehal",
-     "x_search": "https://twitter.com/search?q=%23TeamBehal",
-     "tweets": null,
+     "name": "GENERATIONAL WINNER QAZI",
+     "x_search": "https://twitter.com/search?q=GENERATIONAL%20WINNER%20QAZI",
+     "tweets": 74335,
      "rank": 6,
      "new_this_hour": false
     },
     {
-     "name": "#GeetaJayanti",
-     "x_search": "https://twitter.com/search?q=%23GeetaJayanti",
+     "name": "HISTORIC BB WINNER ELVISH",
+     "x_search": "https://twitter.com/search?q=HISTORIC%20BB%20WINNER%20ELVISH",
      "tweets": null,
      "rank": 7,
-     "new_this_hour": false
+     "new_this_hour": true
     },
     {
-     "name": "Bank of Maharashtra",
-     "x_search": "https://twitter.com/search?q=Bank%20of%20Maharashtra",
-     "tweets": null,
+     "name": "BB BE FAIR WITH SCOUT",
+     "x_search": "https://twitter.com/search?q=BB%20BE%20FAIR%20WITH%20SCOUT",
+     "tweets": 54208,
      "rank": 8,
      "new_this_hour": false
     },
     {
-     "name": "#SuratFire",
-     "x_search": "https://twitter.com/search?q=%23SuratFire",
+     "name": "IRREPLACEABLE FARRHANA",
+     "x_search": "https://twitter.com/search?q=IRREPLACEABLE%20FARRHANA",
      "tweets": null,
      "rank": 9,
      "new_this_hour": false
     },
     {
-     "name": "#BJPNationalExecutiveMeet",
-     "x_search": "https://twitter.com/search?q=%23BJPNationalExecutiveMeet",
+     "name": "साधना टीवी",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A4%BE%E0%A4%A7%E0%A4%A8%E0%A4%BE%20%E0%A4%9F%E0%A5%80%E0%A4%B5%E0%A5%80",
      "tweets": null,
      "rank": 10,
-     "new_this_hour": true
+     "new_this_hour": false
     },
     {
-     "name": "सशस्त्र सीमा",
-     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A4%B6%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%B8%E0%A5%80%E0%A4%AE%E0%A4%BE",
+     "name": "Mohsin Naqvi",
+     "x_search": "https://twitter.com/search?q=Mohsin%20Naqvi",
      "tweets": null,
      "rank": 11,
      "new_this_hour": false
     },
     {
-     "name": "USE COUPON Code",
-     "x_search": "https://twitter.com/search?q=USE%20COUPON%20Code",
+     "name": "सत्य भक्ति",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A4%A4%E0%A5%8D%E0%A4%AF%20%E0%A4%AD%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF",
      "tweets": null,
      "rank": 12,
      "new_this_hour": false
     },
     {
-     "name": "यमुना पुल",
-     "x_search": "https://twitter.com/search?q=%E0%A4%AF%E0%A4%AE%E0%A5%81%E0%A4%A8%E0%A4%BE%20%E0%A4%AA%E0%A5%81%E0%A4%B2",
+     "name": "WELL PLAYED ARISHFA",
+     "x_search": "https://twitter.com/search?q=WELL%20PLAYED%20ARISHFA",
      "tweets": null,
      "rank": 13,
-     "new_this_hour": false
+     "new_this_hour": true
     },
     {
-     "name": "LIVE VOTING",
-     "x_search": "https://twitter.com/search?q=LIVE%20VOTING",
-     "tweets": null,
+     "name": "INDIA LOVES SCOUT OP",
+     "x_search": "https://twitter.com/search?q=INDIA%20LOVES%20SCOUT%20OP",
+     "tweets": 32940,
      "rank": 14,
      "new_this_hour": false
     },
     {
-     "name": "Tujhe Bhula Diya",
-     "x_search": "https://twitter.com/search?q=Tujhe%20Bhula%20Diya",
-     "tweets": null,
+     "name": "MAKERS BE FAIR TO QAZI",
+     "x_search": "https://twitter.com/search?q=MAKERS%20BE%20FAIR%20TO%20QAZI",
+     "tweets": 25224,
      "rank": 15,
      "new_this_hour": false
     },
     {
-     "name": "Hobart Hurricanes",
-     "x_search": "https://twitter.com/search?q=Hobart%20Hurricanes",
+     "name": "Eluru",
+     "x_search": "https://twitter.com/search?q=Eluru",
      "tweets": null,
      "rank": 16,
      "new_this_hour": false
     },
     {
-     "name": "Perth Scorchers",
-     "x_search": "https://twitter.com/search?q=Perth%20Scorchers",
-     "tweets": null,
+     "name": "EVICTED",
+     "x_search": "https://twitter.com/search?q=EVICTED",
+     "tweets": 15226,
      "rank": 17,
-     "new_this_hour": false
+     "new_this_hour": true
     },
     {
-     "name": "अवध क्षेत्र",
-     "x_search": "https://twitter.com/search?q=%E0%A4%85%E0%A4%B5%E0%A4%A7%20%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%87%E0%A4%A4%E0%A5%8D%E0%A4%B0",
+     "name": "लाल बिहारी यादव",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B2%E0%A4%BE%E0%A4%B2%20%E0%A4%AC%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A4%B5",
      "tweets": null,
      "rank": 18,
      "new_this_hour": false
     },
     {
-     "name": "श्री अर्जुन राम मेघवाल",
-     "x_search": "https://twitter.com/search?q=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%85%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%81%E0%A4%A8%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%AE%E0%A5%87%E0%A4%98%E0%A4%B5%E0%A4%BE%E0%A4%B2",
+     "name": "नवीन युग",
+     "x_search": "https://twitter.com/search?q=%E0%A4%A8%E0%A4%B5%E0%A5%80%E0%A4%A8%20%E0%A4%AF%E0%A5%81%E0%A4%97",
      "tweets": null,
      "rank": 19,
-     "new_this_hour": false
+     "new_this_hour": true
     },
     {
-     "name": "गाडगे महाराज",
-     "x_search": "https://twitter.com/search?q=%E0%A4%97%E0%A4%BE%E0%A4%A1%E0%A4%97%E0%A5%87%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%9C",
+     "name": "Surguja",
+     "x_search": "https://twitter.com/search?q=Surguja",
      "tweets": null,
      "rank": 20,
-     "new_this_hour": false
+     "new_this_hour": true
     },
     {
-     "name": "प्रमुख संकल्प",
-     "x_search": "https://twitter.com/search?q=%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%81%E0%A4%96%20%E0%A4%B8%E0%A4%82%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AA",
+     "name": "मोहसिन नकवी",
+     "x_search": "https://twitter.com/search?q=%E0%A4%AE%E0%A5%8B%E0%A4%B9%E0%A4%B8%E0%A4%BF%E0%A4%A8%20%E0%A4%A8%E0%A4%95%E0%A4%B5%E0%A5%80",
      "tweets": null,
      "rank": 21,
-     "new_this_hour": false
+     "new_this_hour": true
     },
     {
-     "name": "Glenn Phillips",
-     "x_search": "https://twitter.com/search?q=Glenn%20Phillips",
-     "tweets": null,
+     "name": "VIJAYI BHAVA GULLU",
+     "x_search": "https://twitter.com/search?q=VIJAYI%20BHAVA%20GULLU",
+     "tweets": 15012,
      "rank": 22,
      "new_this_hour": false
     },
     {
-     "name": "नरेश मीणा",
-     "x_search": "https://twitter.com/search?q=%E0%A4%A8%E0%A4%B0%E0%A5%87%E0%A4%B6%20%E0%A4%AE%E0%A5%80%E0%A4%A3%E0%A4%BE",
-     "tweets": null,
+     "name": "Top 2",
+     "x_search": "https://twitter.com/search?q=Top%202",
+     "tweets": 64081,
      "rank": 23,
      "new_this_hour": true
     },
     {
-     "name": "महान समाज",
-     "x_search": "https://twitter.com/search?q=%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%A8%20%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%9C",
+     "name": "gullu fourth trophy loading",
+     "x_search": "https://twitter.com/search?q=gullu%20fourth%20trophy%20loading",
      "tweets": null,
      "rank": 24,
-     "new_this_hour": false
+     "new_this_hour": true
     },
     {
-     "name": "राष्ट्र निर्माण",
-     "x_search": "https://twitter.com/search?q=%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%20%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%A3",
+     "name": "Asia Cup",
+     "x_search": "https://twitter.com/search?q=Asia%20Cup",
      "tweets": null,
      "rank": 25,
      "new_this_hour": true
     },
     {
-     "name": "पूर्व मुख्यमंत्री",
-     "x_search": "https://twitter.com/search?q=%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%20%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80",
+     "name": "MAHADEV BLESSED GULLU",
+     "x_search": "https://twitter.com/search?q=MAHADEV%20BLESSED%20GULLU",
      "tweets": null,
      "rank": 26,
      "new_this_hour": false
     },
     {
-     "name": "दिव्य ज्ञान",
-     "x_search": "https://twitter.com/search?q=%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A5%8D%E0%A4%AF%20%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8",
+     "name": "देवेंद्र फडणवीस",
+     "x_search": "https://twitter.com/search?q=%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A5%87%E0%A4%82%E0%A4%A6%E0%A5%8D%E0%A4%B0%20%E0%A4%AB%E0%A4%A1%E0%A4%A3%E0%A4%B5%E0%A5%80%E0%A4%B8",
      "tweets": null,
      "rank": 27,
      "new_this_hour": false
     },
     {
-     "name": "प्रकाश चौटाला",
-     "x_search": "https://twitter.com/search?q=%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B6%20%E0%A4%9A%E0%A5%8C%E0%A4%9F%E0%A4%BE%E0%A4%B2%E0%A4%BE",
+     "name": "Adani Foundation",
+     "x_search": "https://twitter.com/search?q=Adani%20Foundation",
      "tweets": null,
      "rank": 28,
-     "new_this_hour": false
+     "new_this_hour": true
     },
     {
-     "name": "अंतरराष्ट्रीय मानव एकता",
-     "x_search": "https://twitter.com/search?q=%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%B0%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AF%20%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%B5%20%E0%A4%8F%E0%A4%95%E0%A4%A4%E0%A4%BE",
+     "name": "Sant Rampal Ji Maharaj YouTube",
+     "x_search": "https://twitter.com/search?q=Sant%20Rampal%20Ji%20Maharaj%20YouTube",
      "tweets": null,
      "rank": 29,
      "new_this_hour": false
     },
     {
-     "name": "Rajmata",
-     "x_search": "https://twitter.com/search?q=Rajmata",
-     "tweets": null,
+     "name": "Top 3",
+     "x_search": "https://twitter.com/search?q=Top%203",
+     "tweets": 66848,
      "rank": 30,
      "new_this_hour": true
     }
    ]
   },
   {
-   "at": "2026-12-20T14:00:08+05:30",
+   "at": "2026-12-20T20:02:17+05:30",
    "trends": [
     {
-     "name": "#JohnyLever",
-     "x_search": "https://twitter.com/search?q=%23JohnyLever",
+     "name": "#शास्त्रार्थका_शंखनाद_क़िस्त24",
+     "x_search": "https://twitter.com/search?q=%23%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%95%E0%A4%BE_%E0%A4%B6%E0%A4%82%E0%A4%96%E0%A4%A8%E0%A4%BE%E0%A4%A6_%E0%A4%95%E0%A4%BC%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A424",
      "tweets": null
     },
     {
-     "name": "गीता जयंती",
-     "x_search": "https://twitter.com/search?q=%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%20%E0%A4%9C%E0%A4%AF%E0%A4%82%E0%A4%A4%E0%A5%80",
+     "name": "#BiggBoss20GrandFinale",
+     "x_search": "https://twitter.com/search?q=%23BiggBoss20GrandFinale",
      "tweets": null
     },
     {
-     "name": "ROHIT WINNER OF BB10 TELUGU",
-     "x_search": "https://twitter.com/search?q=ROHIT%20WINNER%20OF%20BB10%20TELUGU",
-     "tweets": 121377
-    },
-    {
-     "name": "#GeetaJayanti",
-     "x_search": "https://twitter.com/search?q=%23GeetaJayanti",
+     "name": "#HBDYSJagan",
+     "x_search": "https://twitter.com/search?q=%23HBDYSJagan",
      "tweets": null
     },
     {
-     "name": "GULLU LE GYA TROPHY",
-     "x_search": "https://twitter.com/search?q=GULLU%20LE%20GYA%20TROPHY",
+     "name": "GENERATIONAL WINNER QAZI",
+     "x_search": "https://twitter.com/search?q=GENERATIONAL%20WINNER%20QAZI",
+     "tweets": 71007
+    },
+    {
+     "name": "BB BE FAIR WITH SCOUT",
+     "x_search": "https://twitter.com/search?q=BB%20BE%20FAIR%20WITH%20SCOUT",
+     "tweets": 53282
+    },
+    {
+     "name": "#LalBihariYadav",
+     "x_search": "https://twitter.com/search?q=%23LalBihariYadav",
      "tweets": null
     },
     {
-     "name": "सशस्त्र सीमा",
-     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A4%B6%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%B8%E0%A5%80%E0%A4%AE%E0%A4%BE",
+     "name": "#Kaaka",
+     "x_search": "https://twitter.com/search?q=%23Kaaka",
      "tweets": null
     },
     {
-     "name": "#SuratFire",
-     "x_search": "https://twitter.com/search?q=%23SuratFire",
+     "name": "INDIA LOVES SCOUT OP",
+     "x_search": "https://twitter.com/search?q=INDIA%20LOVES%20SCOUT%20OP",
+     "tweets": 32544
+    },
+    {
+     "name": "साधना टीवी",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A4%BE%E0%A4%A7%E0%A4%A8%E0%A4%BE%20%E0%A4%9F%E0%A5%80%E0%A4%B5%E0%A5%80",
      "tweets": null
     },
     {
-     "name": "Star Gold",
-     "x_search": "https://twitter.com/search?q=Star%20Gold",
+     "name": "MAKERS BE FAIR TO QAZI",
+     "x_search": "https://twitter.com/search?q=MAKERS%20BE%20FAIR%20TO%20QAZI",
+     "tweets": 24007
+    },
+    {
+     "name": "सत्य भक्ति",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A4%A4%E0%A5%8D%E0%A4%AF%20%E0%A4%AD%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF",
      "tweets": null
     },
     {
-     "name": "Bank of Maharashtra",
-     "x_search": "https://twitter.com/search?q=Bank%20of%20Maharashtra",
+     "name": "IRREPLACEABLE FARRHANA",
+     "x_search": "https://twitter.com/search?q=IRREPLACEABLE%20FARRHANA",
      "tweets": null
     },
     {
-     "name": "#TeamBehal",
-     "x_search": "https://twitter.com/search?q=%23TeamBehal",
+     "name": "UDITI GRACES BB20 FINALE",
+     "x_search": "https://twitter.com/search?q=UDITI%20GRACES%20BB20%20FINALE",
      "tweets": null
     },
     {
-     "name": "#RoleModel",
-     "x_search": "https://twitter.com/search?q=%23RoleModel",
+     "name": "Mohsin Naqvi",
+     "x_search": "https://twitter.com/search?q=Mohsin%20Naqvi",
      "tweets": null
     },
     {
-     "name": "ETV Win",
-     "x_search": "https://twitter.com/search?q=ETV%20Win",
+     "name": "Eluru",
+     "x_search": "https://twitter.com/search?q=Eluru",
      "tweets": null
     },
     {
-     "name": "USE COUPON Code",
-     "x_search": "https://twitter.com/search?q=USE%20COUPON%20Code",
+     "name": "लाल बिहारी यादव",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B2%E0%A4%BE%E0%A4%B2%20%E0%A4%AC%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A4%B5",
      "tweets": null
     },
     {
-     "name": "Tujhe Bhula Diya",
-     "x_search": "https://twitter.com/search?q=Tujhe%20Bhula%20Diya",
+     "name": "VIJAYI BHAVA GULLU",
+     "x_search": "https://twitter.com/search?q=VIJAYI%20BHAVA%20GULLU",
+     "tweets": 14831
+    },
+    {
+     "name": "TANMAY REMAINED UNBROKEN",
+     "x_search": "https://twitter.com/search?q=TANMAY%20REMAINED%20UNBROKEN",
      "tweets": null
     },
     {
-     "name": "यमुना पुल",
-     "x_search": "https://twitter.com/search?q=%E0%A4%AF%E0%A4%AE%E0%A5%81%E0%A4%A8%E0%A4%BE%20%E0%A4%AA%E0%A5%81%E0%A4%B2",
+     "name": "GULLU FOURTH TROPHY LOADING",
+     "x_search": "https://twitter.com/search?q=GULLU%20FOURTH%20TROPHY%20LOADING",
      "tweets": null
     },
     {
-     "name": "LIVE VOTING",
-     "x_search": "https://twitter.com/search?q=LIVE%20VOTING",
+     "name": "MAHADEV BLESSED GULLU",
+     "x_search": "https://twitter.com/search?q=MAHADEV%20BLESSED%20GULLU",
      "tweets": null
     },
     {
-     "name": "गाडगे महाराज",
-     "x_search": "https://twitter.com/search?q=%E0%A4%97%E0%A4%BE%E0%A4%A1%E0%A4%97%E0%A5%87%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%9C",
+     "name": "LEGACY WINNER GULLU",
+     "x_search": "https://twitter.com/search?q=LEGACY%20WINNER%20GULLU",
      "tweets": null
     },
     {
-     "name": "Perth Scorchers",
-     "x_search": "https://twitter.com/search?q=Perth%20Scorchers",
+     "name": "SCOUT THE FACE OF BB20",
+     "x_search": "https://twitter.com/search?q=SCOUT%20THE%20FACE%20OF%20BB20",
      "tweets": null
     },
     {
-     "name": "Hobart Hurricanes",
-     "x_search": "https://twitter.com/search?q=Hobart%20Hurricanes",
+     "name": "SCOUT ARMY WITH SCOUT BHAI",
+     "x_search": "https://twitter.com/search?q=SCOUT%20ARMY%20WITH%20SCOUT%20BHAI",
      "tweets": null
     },
     {
-     "name": "श्री अर्जुन राम मेघवाल",
-     "x_search": "https://twitter.com/search?q=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%85%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%81%E0%A4%A8%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%AE%E0%A5%87%E0%A4%98%E0%A4%B5%E0%A4%BE%E0%A4%B2",
-     "tweets": null
-    },
-    {
-     "name": "महान समाज",
-     "x_search": "https://twitter.com/search?q=%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%A8%20%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%9C",
+     "name": "THE CROWN AWAITS GULLU",
+     "x_search": "https://twitter.com/search?q=THE%20CROWN%20AWAITS%20GULLU",
      "tweets": null
     },
     {
@@ -1046,198 +1171,183 @@
      "tweets": null
     },
     {
-     "name": "प्रमुख संकल्प",
-     "x_search": "https://twitter.com/search?q=%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%81%E0%A4%96%20%E0%A4%B8%E0%A4%82%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AA",
+     "name": "JUST ONE DAY",
+     "x_search": "https://twitter.com/search?q=JUST%20ONE%20DAY",
+     "tweets": 51451
+    },
+    {
+     "name": "देवेंद्र फडणवीस",
+     "x_search": "https://twitter.com/search?q=%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A5%87%E0%A4%82%E0%A4%A6%E0%A5%8D%E0%A4%B0%20%E0%A4%AB%E0%A4%A1%E0%A4%A3%E0%A4%B5%E0%A5%80%E0%A4%B8",
      "tweets": null
     },
     {
-     "name": "सूर्य देव",
-     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%AF%20%E0%A4%A6%E0%A5%87%E0%A4%B5",
+     "name": "Episode 24",
+     "x_search": "https://twitter.com/search?q=Episode%2024",
      "tweets": null
     },
     {
-     "name": "अवध क्षेत्र",
-     "x_search": "https://twitter.com/search?q=%E0%A4%85%E0%A4%B5%E0%A4%A7%20%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%87%E0%A4%A4%E0%A5%8D%E0%A4%B0",
+     "name": "PRIYANKA IN LAUGHTER CHEFS",
+     "x_search": "https://twitter.com/search?q=PRIYANKA%20IN%20LAUGHTER%20CHEFS",
      "tweets": null
     },
     {
-     "name": "प्रकाश चौटाला",
-     "x_search": "https://twitter.com/search?q=%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B6%20%E0%A4%9A%E0%A5%8C%E0%A4%9F%E0%A4%BE%E0%A4%B2%E0%A4%BE",
-     "tweets": null
-    },
-    {
-     "name": "Geeta Gyan",
-     "x_search": "https://twitter.com/search?q=Geeta%20Gyan",
-     "tweets": null
-    },
-    {
-     "name": "पूर्व मुख्यमंत्री",
-     "x_search": "https://twitter.com/search?q=%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%20%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80",
-     "tweets": null
-    },
-    {
-     "name": "दिव्य ज्ञान",
-     "x_search": "https://twitter.com/search?q=%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A5%8D%E0%A4%AF%20%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8",
-     "tweets": null
-    },
-    {
-     "name": "Jeevan Ka Marg",
-     "x_search": "https://twitter.com/search?q=Jeevan%20Ka%20Marg",
+     "name": "IGC COMMUNITY WITH SCOUT",
+     "x_search": "https://twitter.com/search?q=IGC%20COMMUNITY%20WITH%20SCOUT",
      "tweets": null
     }
    ]
   },
   {
-   "at": "2026-12-20T13:08:08+05:30",
+   "at": "2026-12-20T19:10:40+05:30",
    "trends": [
     {
-     "name": "#JohnyLever",
-     "x_search": "https://twitter.com/search?q=%23JohnyLever",
+     "name": "#शास्त्रार्थका_शंखनाद_क़िस्त24",
+     "x_search": "https://twitter.com/search?q=%23%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%95%E0%A4%BE_%E0%A4%B6%E0%A4%82%E0%A4%96%E0%A4%A8%E0%A4%BE%E0%A4%A6_%E0%A4%95%E0%A4%BC%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A424",
      "tweets": null
     },
     {
-     "name": "गीता जयंती",
-     "x_search": "https://twitter.com/search?q=%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%20%E0%A4%9C%E0%A4%AF%E0%A4%82%E0%A4%A4%E0%A5%80",
+     "name": "#BiggBoss20GrandFinale",
+     "x_search": "https://twitter.com/search?q=%23BiggBoss20GrandFinale",
+     "tweets": null
+    },
+    {
+     "name": "BB BE FAIR WITH SCOUT",
+     "x_search": "https://twitter.com/search?q=BB%20BE%20FAIR%20WITH%20SCOUT",
+     "tweets": 51834
+    },
+    {
+     "name": "GENERATIONAL WINNER QAZI",
+     "x_search": "https://twitter.com/search?q=GENERATIONAL%20WINNER%20QAZI",
+     "tweets": 66802
+    },
+    {
+     "name": "#LalBihariYadav",
+     "x_search": "https://twitter.com/search?q=%23LalBihariYadav",
+     "tweets": null
+    },
+    {
+     "name": "INDIA LOVES SCOUT OP",
+     "x_search": "https://twitter.com/search?q=INDIA%20LOVES%20SCOUT%20OP",
+     "tweets": 31934
+    },
+    {
+     "name": "#HBDYSJagan",
+     "x_search": "https://twitter.com/search?q=%23HBDYSJagan",
+     "tweets": null
+    },
+    {
+     "name": "MAKERS BE FAIR TO QAZI",
+     "x_search": "https://twitter.com/search?q=MAKERS%20BE%20FAIR%20TO%20QAZI",
+     "tweets": 22252
+    },
+    {
+     "name": "VIJAYI BHAVA GULLU",
+     "x_search": "https://twitter.com/search?q=VIJAYI%20BHAVA%20GULLU",
+     "tweets": 13737
+    },
+    {
+     "name": "सत्य भक्ति",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A4%A4%E0%A5%8D%E0%A4%AF%20%E0%A4%AD%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF",
+     "tweets": null
+    },
+    {
+     "name": "साधना टीवी",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A4%BE%E0%A4%A7%E0%A4%A8%E0%A4%BE%20%E0%A4%9F%E0%A5%80%E0%A4%B5%E0%A5%80",
+     "tweets": null
+    },
+    {
+     "name": "GULLU FOURTH TROPHY LOADING",
+     "x_search": "https://twitter.com/search?q=GULLU%20FOURTH%20TROPHY%20LOADING",
+     "tweets": null
+    },
+    {
+     "name": "MAHADEV BLESSED GULLU",
+     "x_search": "https://twitter.com/search?q=MAHADEV%20BLESSED%20GULLU",
+     "tweets": null
+    },
+    {
+     "name": "THE CROWN AWAITS GULLU",
+     "x_search": "https://twitter.com/search?q=THE%20CROWN%20AWAITS%20GULLU",
+     "tweets": null
+    },
+    {
+     "name": "IGC COMMUNITY WITH SCOUT",
+     "x_search": "https://twitter.com/search?q=IGC%20COMMUNITY%20WITH%20SCOUT",
+     "tweets": null
+    },
+    {
+     "name": "TANMAY REMAINED UNBROKEN",
+     "x_search": "https://twitter.com/search?q=TANMAY%20REMAINED%20UNBROKEN",
+     "tweets": null
+    },
+    {
+     "name": "LEGACY WINNER GULLU",
+     "x_search": "https://twitter.com/search?q=LEGACY%20WINNER%20GULLU",
+     "tweets": null
+    },
+    {
+     "name": "UDITI GRACES BB20 FINALE",
+     "x_search": "https://twitter.com/search?q=UDITI%20GRACES%20BB20%20FINALE",
+     "tweets": null
+    },
+    {
+     "name": "SCOUT THE FACE OF BB20",
+     "x_search": "https://twitter.com/search?q=SCOUT%20THE%20FACE%20OF%20BB20",
+     "tweets": null
+    },
+    {
+     "name": "SCOUT ARMY WITH SCOUT BHAI",
+     "x_search": "https://twitter.com/search?q=SCOUT%20ARMY%20WITH%20SCOUT%20BHAI",
+     "tweets": null
+    },
+    {
+     "name": "लाल बिहारी यादव",
+     "x_search": "https://twitter.com/search?q=%E0%A4%B2%E0%A4%BE%E0%A4%B2%20%E0%A4%AC%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%AF%E0%A4%BE%E0%A4%A6%E0%A4%B5",
+     "tweets": null
+    },
+    {
+     "name": "देवेंद्र फडणवीस",
+     "x_search": "https://twitter.com/search?q=%E0%A4%A6%E0%A5%87%E0%A4%B5%E0%A5%87%E0%A4%82%E0%A4%A6%E0%A5%8D%E0%A4%B0%20%E0%A4%AB%E0%A4%A1%E0%A4%A3%E0%A4%B5%E0%A5%80%E0%A4%B8",
+     "tweets": null
+    },
+    {
+     "name": "#नर्सिंग_न्याय_सत्याग्रह",
+     "x_search": "https://twitter.com/search?q=%23%E0%A4%A8%E0%A4%B0%E0%A5%8D%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%97_%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF_%E0%A4%B8%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9",
+     "tweets": null
+    },
+    {
+     "name": "Glenn Phillips",
+     "x_search": "https://twitter.com/search?q=Glenn%20Phillips",
+     "tweets": null
+    },
+    {
+     "name": "PRIYANKA IN LAUGHTER CHEFS",
+     "x_search": "https://twitter.com/search?q=PRIYANKA%20IN%20LAUGHTER%20CHEFS",
+     "tweets": null
+    },
+    {
+     "name": "Sant Rampal Ji Maharaj YouTube",
+     "x_search": "https://twitter.com/search?q=Sant%20Rampal%20Ji%20Maharaj%20YouTube",
+     "tweets": null
+    },
+    {
+     "name": "प्रमाणित ज्ञान",
+     "x_search": "https://twitter.com/search?q=%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%A3%E0%A4%BF%E0%A4%A4%20%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8",
      "tweets": null
     },
     {
      "name": "ROHIT WINNER OF BB10 TELUGU",
      "x_search": "https://twitter.com/search?q=ROHIT%20WINNER%20OF%20BB10%20TELUGU",
-     "tweets": 100593
+     "tweets": 181681
     },
     {
-     "name": "#GeetaJayanti",
-     "x_search": "https://twitter.com/search?q=%23GeetaJayanti",
+     "name": "Mohsin Naqvi",
+     "x_search": "https://twitter.com/search?q=Mohsin%20Naqvi",
      "tweets": null
     },
     {
-     "name": "सशस्त्र सीमा",
-     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A4%B6%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%B8%E0%A5%80%E0%A4%AE%E0%A4%BE",
-     "tweets": null
-    },
-    {
-     "name": "#SuratFire",
-     "x_search": "https://twitter.com/search?q=%23SuratFire",
-     "tweets": null
-    },
-    {
-     "name": "Star Gold",
-     "x_search": "https://twitter.com/search?q=Star%20Gold",
-     "tweets": null
-    },
-    {
-     "name": "#DareDevil",
-     "x_search": "https://twitter.com/search?q=%23DareDevil",
-     "tweets": 75392
-    },
-    {
-     "name": "USE COUPON Code",
-     "x_search": "https://twitter.com/search?q=USE%20COUPON%20Code",
-     "tweets": null
-    },
-    {
-     "name": "ETV Win",
-     "x_search": "https://twitter.com/search?q=ETV%20Win",
-     "tweets": null
-    },
-    {
-     "name": "#RoleModel",
-     "x_search": "https://twitter.com/search?q=%23RoleModel",
-     "tweets": null
-    },
-    {
-     "name": "Bank of Maharashtra",
-     "x_search": "https://twitter.com/search?q=Bank%20of%20Maharashtra",
-     "tweets": null
-    },
-    {
-     "name": "यमुना पुल",
-     "x_search": "https://twitter.com/search?q=%E0%A4%AF%E0%A4%AE%E0%A5%81%E0%A4%A8%E0%A4%BE%20%E0%A4%AA%E0%A5%81%E0%A4%B2",
-     "tweets": null
-    },
-    {
-     "name": "दिव्य ज्ञान",
-     "x_search": "https://twitter.com/search?q=%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A5%8D%E0%A4%AF%20%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8",
-     "tweets": null
-    },
-    {
-     "name": "सूर्य देव",
-     "x_search": "https://twitter.com/search?q=%E0%A4%B8%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%AF%20%E0%A4%A6%E0%A5%87%E0%A4%B5",
-     "tweets": null
-    },
-    {
-     "name": "गाडगे महाराज",
-     "x_search": "https://twitter.com/search?q=%E0%A4%97%E0%A4%BE%E0%A4%A1%E0%A4%97%E0%A5%87%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%9C",
-     "tweets": null
-    },
-    {
-     "name": "Geeta Gyan",
-     "x_search": "https://twitter.com/search?q=Geeta%20Gyan",
-     "tweets": null
-    },
-    {
-     "name": "LIVE VOTING",
-     "x_search": "https://twitter.com/search?q=LIVE%20VOTING",
-     "tweets": null
-    },
-    {
-     "name": "महान समाज",
-     "x_search": "https://twitter.com/search?q=%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%A8%20%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%9C",
-     "tweets": null
-    },
-    {
-     "name": "VidhyalaySahayak",
-     "x_search": "https://twitter.com/search?q=VidhyalaySahayak",
-     "tweets": null
-    },
-    {
-     "name": "Jeevan Ka Marg",
-     "x_search": "https://twitter.com/search?q=Jeevan%20Ka%20Marg",
-     "tweets": null
-    },
-    {
-     "name": "Perth Scorchers",
-     "x_search": "https://twitter.com/search?q=Perth%20Scorchers",
-     "tweets": null
-    },
-    {
-     "name": "अंतरराष्ट्रीय मानव एकता",
-     "x_search": "https://twitter.com/search?q=%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%B0%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AF%20%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A4%B5%20%E0%A4%8F%E0%A4%95%E0%A4%A4%E0%A4%BE",
-     "tweets": null
-    },
-    {
-     "name": "श्री अर्जुन राम मेघवाल",
-     "x_search": "https://twitter.com/search?q=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%85%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%81%E0%A4%A8%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%AE%E0%A5%87%E0%A4%98%E0%A4%B5%E0%A4%BE%E0%A4%B2",
-     "tweets": null
-    },
-    {
-     "name": "PanchayatShikshak",
-     "x_search": "https://twitter.com/search?q=PanchayatShikshak",
-     "tweets": null
-    },
-    {
-     "name": "प्रकाश चौटाला",
-     "x_search": "https://twitter.com/search?q=%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B6%20%E0%A4%9A%E0%A5%8C%E0%A4%9F%E0%A4%BE%E0%A4%B2%E0%A4%BE",
-     "tweets": null
-    },
-    {
-     "name": "Voice of Krishna",
-     "x_search": "https://twitter.com/search?q=Voice%20of%20Krishna",
-     "tweets": null
-    },
-    {
-     "name": "Rohit Naidu Patnam",
-     "x_search": "https://twitter.com/search?q=Rohit%20Naidu%20Patnam",
-     "tweets": null
-    },
-    {
-     "name": "पूर्व मुख्यमंत्री",
-     "x_search": "https://twitter.com/search?q=%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%20%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80",
-     "tweets": null
-    },
-    {
-     "name": "प्रमुख संकल्प",
-     "x_search": "https://twitter.com/search?q=%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%81%E0%A4%96%20%E0%A4%B8%E0%A4%82%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AA",
+     "name": "BIG DEBATE",
+     "x_search": "https://twitter.com/search?q=BIG%20DEBATE",
      "tweets": null
     }
    ]
@@ -1247,149 +1357,142 @@
   {
    "channel": "Behindwoods TV",
    "searched_as": "@BehindwoodsTV",
-   "title": "\"Hit கொடுத்தாதான் Support இருக்கும்\"😌 | Samantha",
-   "url": "https://www.youtube.com/watch?v=8iXrufus8gw",
-   "published": "2026-12-20T15:30:03+05:30"
+   "title": "\"இதான் மாற்றமா?\" அமைச்சர் ஆதவை சாடிய அண்ணாமலை",
+   "url": "https://www.youtube.com/watch?v=sanIJ7YBmu0",
+   "published": "2026-12-20T21:05:03+05:30"
   },
   {
    "channel": "Behindwoods TV",
    "searched_as": "@BehindwoodsTV",
-   "title": "Bus -ஐ ஓட்டி மாணவர்களை வீட்டில் சேர்த்த Teacher 🙏🏻",
-   "url": "https://www.youtube.com/watch?v=_hYAwBMFDt8",
-   "published": "2026-12-20T15:25:03+05:30"
+   "title": "CM விஜயே மிரண்டுட்டாரு...அதிர வைத்த PEACOCK",
+   "url": "https://www.youtube.com/watch?v=zePD0IrdEc8",
+   "published": "2026-12-20T21:00:03+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "This is like a magician's trick   Manikandan",
+   "url": "https://www.youtube.com/watch?v=zmgHGtzGi0U",
+   "published": "2026-12-20T20:56:00+05:30"
   },
   {
    "channel": "Behindwoods TV",
    "searched_as": "@BehindwoodsTV",
-   "title": "பார்க்கிங்கில் நடந்த அதிர்ச்சி சம்பவம்… உறைந்து நின்ற மக்கள்!",
-   "url": "https://www.youtube.com/watch?v=_IoxmhzHS-U",
-   "published": "2026-12-20T15:20:03+05:30"
+   "title": "A.R. Rahman's BTS moments from #Mayile! ❤️#Moonwalk – In Theatres December 24!",
+   "url": "https://www.youtube.com/watch?v=YcXbJQyvsMY",
+   "published": "2026-12-20T20:55:41+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "This director won't work with me even if I ask him   Manikandan",
+   "url": "https://www.youtube.com/watch?v=9vfzlOplc8Q",
+   "published": "2026-12-20T20:55:13+05:30"
   },
   {
    "channel": "Behindwoods TV",
    "searched_as": "@BehindwoodsTV",
-   "title": "'Vijay சார் ரொம்ப Care பண்ணுவாரு..' ❤️🥰",
-   "url": "https://www.youtube.com/watch?v=KACC5BXUaiU",
-   "published": "2026-12-20T15:15:03+05:30"
+   "title": "\"பொண்ணுனா கும்பிடுற மாதிரி இருக்கணும்..\" சர்ச்சையாய் பேசிய செல்லூர் ராஜு",
+   "url": "https://www.youtube.com/watch?v=l4rwcSDGuMA",
+   "published": "2026-12-20T20:55:03+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "My Hollywood debut is a big deal for me   Siddharth",
+   "url": "https://www.youtube.com/watch?v=P0HqIK_vVf4",
+   "published": "2026-12-20T20:54:20+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "I was looking to be objectified and seen as a sexual being     Siddharth",
+   "url": "https://www.youtube.com/watch?v=ABiS0XUOe2k",
+   "published": "2026-12-20T20:53:32+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "When a film that's offered is not up to my stature    Anil Kapoor",
+   "url": "https://www.youtube.com/watch?v=UVi8yHOxVQA",
+   "published": "2026-12-20T20:52:34+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "“I Was Completely Drawn to Jack Nicholson’s Performance!” – Prithviraj",
+   "url": "https://www.youtube.com/watch?v=RZHhmujiTeQ",
+   "published": "2026-12-20T20:50:36+05:30"
   },
   {
    "channel": "Behindwoods TV",
    "searched_as": "@BehindwoodsTV",
-   "title": "\"Vijayakanth Sir எனக்காக எடுத்து வைப்பாரு\"  😍 Kushboo",
-   "url": "https://www.youtube.com/watch?v=9SLLS4FA6vg",
-   "published": "2026-12-20T15:10:02+05:30"
+   "title": "ஊழியர்களுக்கு Surprise கொடுத்த Sarath kumar மற்றும் Radikaa",
+   "url": "https://www.youtube.com/watch?v=jUo7z2TTC4g",
+   "published": "2026-12-20T20:50:03+05:30"
   },
   {
    "channel": "Behindwoods TV",
    "searched_as": "@BehindwoodsTV",
-   "title": "Sasikumar😅 சிரிப்புதான இப்போ பாரு 🤣",
-   "url": "https://www.youtube.com/watch?v=8U_M0gi2Gzk",
-   "published": "2026-12-20T15:05:03+05:30"
+   "title": "\"காட்டெருமைக்கும் வேட்டை நாய்களுக்கும் சரியான சண்டை\" 😳",
+   "url": "https://www.youtube.com/watch?v=lNJlM7c5e88",
+   "published": "2026-12-20T20:45:03+05:30"
   },
   {
    "channel": "Behindwoods TV",
    "searched_as": "@BehindwoodsTV",
-   "title": "'2500 RS-தான்..' Pandey",
-   "url": "https://www.youtube.com/watch?v=NcTD2cSVfss",
-   "published": "2026-12-20T14:50:24+05:30"
+   "title": "'NORMAL செடியே இல்ல இது' SPOT-ல் வனத்துறை செய்த சல்யூட் சம்பவம்",
+   "url": "https://www.youtube.com/watch?v=b2RfEB1Uqro",
+   "published": "2026-12-20T20:40:02+05:30"
   },
   {
    "channel": "Behindwoods TV",
    "searched_as": "@BehindwoodsTV",
-   "title": "குட்டியை காக்க தவித்த தாய்க்கு கடவுளாய் வந்த வீரன்!..",
-   "url": "https://www.youtube.com/watch?v=Dg53ZH1U3ZI",
-   "published": "2026-12-20T14:50:03+05:30"
+   "title": "ஒரு TEACHER-க்கு இதுக்கு மேல என்னங்க வேணும்?!🥹",
+   "url": "https://www.youtube.com/watch?v=axXvuqwWfMA",
+   "published": "2026-12-20T20:35:03+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "The Story Behind Taapsee Pannu’s Baby Spin Off -  Vetrimaaran",
+   "url": "https://www.youtube.com/watch?v=A8mc7gHvCxU",
+   "published": "2026-12-20T20:24:03+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "Fahadh Is Like a Child   Premkumar",
+   "url": "https://www.youtube.com/watch?v=6JubJf0wUPI",
+   "published": "2026-12-20T20:20:10+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "The Importance of Detailed Descriptions in My Scripts    Premkumar",
+   "url": "https://www.youtube.com/watch?v=F7QvupZVLO8",
+   "published": "2026-12-20T20:08:36+05:30"
+  },
+  {
+   "channel": "Galatta Plus",
+   "searched_as": "@GalattaPlus",
+   "title": "Fahadh Is Always the First Person to Arrive on Set    Premkumar",
+   "url": "https://www.youtube.com/watch?v=lTzEu4UBpKU",
+   "published": "2026-12-20T20:05:14+05:30"
   },
   {
    "channel": "Behindwoods TV",
    "searched_as": "@BehindwoodsTV",
-   "title": "TTF Vasan-னுடைய ஆசை | Ajees",
-   "url": "https://www.youtube.com/watch?v=lqaDFF6e_hE",
-   "published": "2026-12-20T14:30:03+05:30"
+   "title": "Moonwalk - 1st Self Troll Review 🤣 AR Rahman | Prabhudeva | Yogi Babu |Manoj NS - Dec 24 in Theatres",
+   "url": "https://www.youtube.com/watch?v=N1OGbumAEzw",
+   "published": "2026-12-20T17:45:05+05:30"
   },
   {
    "channel": "Behindwoods TV",
    "searched_as": "@BehindwoodsTV",
-   "title": "Keerthi-யைக் கலாய்த்த RJ Balaji😅 |  RJ Balaji",
-   "url": "https://www.youtube.com/watch?v=JNDDrRyp83c",
-   "published": "2026-12-20T13:55:05+05:30"
-  },
-  {
-   "channel": "Galatta Plus",
-   "searched_as": "@GalattaPlus",
-   "title": "Premkumar Reveals the Core of Asareeri",
-   "url": "https://www.youtube.com/watch?v=yryxCgMA69w",
-   "published": "2026-12-20T11:10:31+05:30"
-  },
-  {
-   "channel": "Galatta Plus",
-   "searched_as": "@GalattaPlus",
-   "title": "I'm So Grateful to the Tamil Audience for Giving Me A Chance To Do That In My Life... Premkumar",
-   "url": "https://www.youtube.com/watch?v=iVqcwsW4mcE",
-   "published": "2026-12-20T10:34:03+05:30"
-  },
-  {
-   "channel": "Galatta Plus",
-   "searched_as": "@GalattaPlus",
-   "title": "Gen Z Is More Familiar with Meiyazhagan Than 96... Premkumar",
-   "url": "https://www.youtube.com/watch?v=U2Fd1jGo_ok",
-   "published": "2026-12-20T09:32:31+05:30"
-  },
-  {
-   "channel": "Galatta Plus",
-   "searched_as": "@GalattaPlus",
-   "title": "My Next Film with Nani Is a Family Story... Premkumar",
-   "url": "https://www.youtube.com/watch?v=SR5PDQFKeUw",
-   "published": "2026-12-20T08:54:13+05:30"
-  },
-  {
-   "channel": "Galatta Plus",
-   "searched_as": "@GalattaPlus",
-   "title": "We Didn't Know Yash, the Power of Writing and Content Made Him a Star... Premkumar",
-   "url": "https://www.youtube.com/watch?v=bf5z1kDMQN8",
-   "published": "2026-12-20T08:28:04+05:30"
-  },
-  {
-   "channel": "Galatta Plus",
-   "searched_as": "@GalattaPlus",
-   "title": "The Minds of Hollywood Geniuses Work Differently... Premkumar",
-   "url": "https://www.youtube.com/watch?v=fdVtwQoeTc0",
-   "published": "2026-12-20T07:48:30+05:30"
-  },
-  {
-   "channel": "Galatta Plus",
-   "searched_as": "@GalattaPlus",
-   "title": "I Don't Follow a Signature Style, I Follow My Ideology... Premkumar",
-   "url": "https://www.youtube.com/watch?v=q3SDLlbS9MU",
-   "published": "2026-12-20T06:19:31+05:30"
-  },
-  {
-   "channel": "Galatta Plus",
-   "searched_as": "@GalattaPlus",
-   "title": "“The Love I Received After Kadhal Desam Was Unforgettable” - Abbas",
-   "url": "https://www.youtube.com/watch?v=BQO6RzIdBrw",
-   "published": "2026-12-20T05:07:33+05:30"
-  },
-  {
-   "channel": "Galatta Plus",
-   "searched_as": "@GalattaPlus",
-   "title": "“The Film Has a Surprise That Will Leave You Amazed” - S J Suryah",
-   "url": "https://www.youtube.com/watch?v=J70RiUxRwg8",
-   "published": "2026-12-20T04:42:16+05:30"
-  },
-  {
-   "channel": "Galatta Plus",
-   "searched_as": "@GalattaPlus",
-   "title": "“Pain Is What Fuels My Creativity” - Mari Selvaraj",
-   "url": "https://www.youtube.com/watch?v=5mQ8aDqdaNA",
-   "published": "2026-12-20T04:08:00+05:30"
-  },
-  {
-   "channel": "Sucharita Tyagi    ",
-   "searched_as": "@SucharitaTyagi",
-   "title": "Avengers: Doomsday Movie Review - Sucharita Tyagi | Marvel",
-   "url": "https://www.youtube.com/watch?v=m_yWTqIiDvI",
-   "published": "2026-12-18T19:29:01+05:30"
+   "title": "\"பதில் சொல்லாமலே கலாய்க்குறாரு\" Pandey",
+   "url": "https://www.youtube.com/watch?v=NRevxyL_wKs",
+   "published": "2026-12-20T17:25:03+05:30"
   }
  ],
  "youtube_trending_in": [
@@ -1400,26 +1503,11 @@
    "channel": "Red Chillies Entertainment",
    "category": "Film & Animation",
    "published": "2026-12-15T12:15:15+05:30",
-   "views": 123173681,
-   "likes": 813190,
-   "comments": 90033,
-   "views_per_hour_lifetime": 999846,
-   "views_per_hour_since_last_run": 527457,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "5-5gUAWH0mw",
-   "url": "https://www.youtube.com/watch?v=5-5gUAWH0mw",
-   "title": "Saari Duniya Jalaa Denge(Extended Full Song) Ranbir K,Anil K,Bobby D|Sandeep|B Praak,Jaani|Bhushan K",
-   "channel": "Randheer Kumar",
-   "category": "Entertainment",
-   "published": "2026-11-29T09:56:53+05:30",
-   "views": 40956241,
-   "likes": 405604,
-   "comments": 0,
-   "views_per_hour_lifetime": 80385,
-   "views_per_hour_since_last_run": 216238,
+   "views": 126578039,
+   "likes": 819635,
+   "comments": 90374,
+   "views_per_hour_lifetime": 982376,
+   "views_per_hour_since_last_run": 601877,
    "new_in_chart": false,
    "film_related": true
   },
@@ -1430,26 +1518,26 @@
    "channel": "Nav Haryanvi",
    "category": "Music",
    "published": "2026-12-09T14:58:16+05:30",
-   "views": 17768958,
-   "likes": 85610,
-   "comments": 1420,
-   "views_per_hour_lifetime": 67186,
-   "views_per_hour_since_last_run": 125010,
+   "views": 19675147,
+   "likes": 86438,
+   "comments": 1435,
+   "views_per_hour_lifetime": 72835,
+   "views_per_hour_since_last_run": 337006,
    "new_in_chart": false,
    "film_related": true
   },
   {
-   "id": "214_iL5BQrI",
-   "url": "https://www.youtube.com/watch?v=214_iL5BQrI",
-   "title": "Luxury (Official Video) Cheema Y | Gur Sidhu | Punjabi Song 2026",
-   "channel": "Brown Town Music",
-   "category": "Music",
-   "published": "2026-12-12T09:04:16+05:30",
-   "views": 17885923,
-   "likes": 148470,
-   "comments": 2226,
-   "views_per_hour_lifetime": 90162,
-   "views_per_hour_since_last_run": 116902,
+   "id": "5-5gUAWH0mw",
+   "url": "https://www.youtube.com/watch?v=5-5gUAWH0mw",
+   "title": "Saari Duniya Jalaa Denge(Extended Full Song) Ranbir K,Anil K,Bobby D|Sandeep|B Praak,Jaani|Bhushan K",
+   "channel": "Randheer Kumar",
+   "category": "Entertainment",
+   "published": "2026-11-29T09:56:53+05:30",
+   "views": 42744223,
+   "likes": 423404,
+   "comments": 0,
+   "views_per_hour_lifetime": 82974,
+   "views_per_hour_since_last_run": 316108,
    "new_in_chart": false,
    "film_related": true
   },
@@ -1460,86 +1548,26 @@
    "channel": "Wave Music",
    "category": "Music",
    "published": "2026-11-29T07:00:19+05:30",
-   "views": 45512134,
-   "likes": 272265,
-   "comments": 5863,
-   "views_per_hour_lifetime": 88814,
-   "views_per_hour_since_last_run": 115204,
+   "views": 46592517,
+   "likes": 275189,
+   "comments": 5914,
+   "views_per_hour_lifetime": 89930,
+   "views_per_hour_since_last_run": 191007,
    "new_in_chart": false,
    "film_related": true
   },
   {
-   "id": "FC1m0rEJgXc",
-   "url": "https://www.youtube.com/watch?v=FC1m0rEJgXc",
-   "title": "#Video | गवानावा ना जाईब रे | #Shilpi Raj का आ गया लगन का सबसे ब्लास्ट | Gawanawa Na Jaib Re | #Song",
-   "channel": "Shilpi Raj Hits",
+   "id": "214_iL5BQrI",
+   "url": "https://www.youtube.com/watch?v=214_iL5BQrI",
+   "title": "Luxury (Official Video) Cheema Y | Gur Sidhu | Punjabi Song 2026",
+   "channel": "Brown Town Music",
    "category": "Music",
-   "published": "2026-12-02T06:29:42+05:30",
-   "views": 36167437,
-   "likes": 290346,
-   "comments": 5288,
-   "views_per_hour_lifetime": 82021,
-   "views_per_hour_since_last_run": 72872,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "srSGDJOz4BM",
-   "url": "https://www.youtube.com/watch?v=srSGDJOz4BM",
-   "title": "Alaakaa Loova (Tamil) Video Song | OM | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai",
-   "channel": "Divo Music",
-   "category": "Music",
-   "published": "2026-12-01T19:00:39+05:30",
-   "views": 26454501,
-   "likes": 147627,
-   "comments": 1928,
-   "views_per_hour_lifetime": 58471,
-   "views_per_hour_since_last_run": 55046,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "eusBnczwlsc",
-   "url": "https://www.youtube.com/watch?v=eusBnczwlsc",
-   "title": "Bigg Boss 20 Gets Its Top 5! What a Cinematic Reveal! 🔥🎬",
-   "channel": "BBTak",
-   "category": "Entertainment",
-   "published": "2026-12-17T23:29:08+05:30",
-   "views": 21600436,
-   "likes": 337779,
-   "comments": 1874,
-   "views_per_hour_lifetime": 337711,
-   "views_per_hour_since_last_run": 47062,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "ZEF885v5IaU",
-   "url": "https://www.youtube.com/watch?v=ZEF885v5IaU",
-   "title": "Seet Lehar (8K Special Edition) - Filmy ft. Tanu Rawat | Haryanvi Song | Real Music",
-   "channel": "Real Music",
-   "category": "Music",
-   "published": "2026-12-05T10:00:11+05:30",
-   "views": 11239026,
-   "likes": 39207,
-   "comments": 354,
-   "views_per_hour_lifetime": 30754,
-   "views_per_hour_since_last_run": 44591,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "R-MmU8dY28U",
-   "url": "https://www.youtube.com/watch?v=R-MmU8dY28U",
-   "title": "#bts",
-   "channel": "Facts Rohini 99",
-   "category": "Film & Animation",
-   "published": "2026-12-19T06:13:09+05:30",
-   "views": 5934618,
-   "likes": 125809,
-   "comments": 167,
-   "views_per_hour_lifetime": 178605,
-   "views_per_hour_since_last_run": 34112,
+   "published": "2026-12-12T09:04:16+05:30",
+   "views": 18884553,
+   "likes": 149697,
+   "comments": 2244,
+   "views_per_hour_lifetime": 92557,
+   "views_per_hour_since_last_run": 176554,
    "new_in_chart": false,
    "film_related": true
   },
@@ -1550,56 +1578,56 @@
    "channel": "GMJ - Global Music Junction - Bhojpuri",
    "category": "Music",
    "published": "2026-12-18T06:45:05+05:30",
-   "views": 2749467,
-   "likes": 84988,
-   "comments": 7574,
-   "views_per_hour_lifetime": 48495,
-   "views_per_hour_since_last_run": 33649,
+   "views": 3544454,
+   "likes": 86285,
+   "comments": 7675,
+   "views_per_hour_lifetime": 56846,
+   "views_per_hour_since_last_run": 140550,
    "new_in_chart": false,
    "film_related": true
   },
   {
-   "id": "xJpYNmc-lko",
-   "url": "https://www.youtube.com/watch?v=xJpYNmc-lko",
-   "title": "FOMO – Lyrical | Kaaka | Mega Star Chiranjeevi | Thaman S | Dhanush & Shruthi Ranjani | Bobby Kolli",
-   "channel": "Zee Music South",
+   "id": "FC1m0rEJgXc",
+   "url": "https://www.youtube.com/watch?v=FC1m0rEJgXc",
+   "title": "#Video | गवानावा ना जाईब रे | #Shilpi Raj का आ गया लगन का सबसे ब्लास्ट | Gawanawa Na Jaib Re | #Song",
+   "channel": "Shilpi Raj Hits",
    "category": "Music",
-   "published": "2026-12-10T17:04:24+05:30",
-   "views": 23774938,
-   "likes": 134117,
-   "comments": 5191,
-   "views_per_hour_lifetime": 99738,
-   "views_per_hour_since_last_run": 31951,
+   "published": "2026-12-02T06:29:42+05:30",
+   "views": 36893712,
+   "likes": 293102,
+   "comments": 5309,
+   "views_per_hour_lifetime": 82609,
+   "views_per_hour_since_last_run": 128402,
    "new_in_chart": false,
    "film_related": true
   },
   {
-   "id": "5QPfMDUlPn4",
-   "url": "https://www.youtube.com/watch?v=5QPfMDUlPn4",
-   "title": "जादे घमंड बा जे तोरा जवानी में (4K) #Tuntun Yadav | Ft, Aanchal Singh | New Bhojpuri Rangdari Song",
-   "channel": "Wave Music",
+   "id": "ZEF885v5IaU",
+   "url": "https://www.youtube.com/watch?v=ZEF885v5IaU",
+   "title": "Seet Lehar (8K Special Edition) - Filmy ft. Tanu Rawat | Haryanvi Song | Real Music",
+   "channel": "Real Music",
    "category": "Music",
-   "published": "2026-12-12T07:00:10+05:30",
-   "views": 2726112,
-   "likes": 43762,
-   "comments": 2223,
-   "views_per_hour_lifetime": 13600,
-   "views_per_hour_since_last_run": 29635,
+   "published": "2026-12-05T10:00:11+05:30",
+   "views": 11732252,
+   "likes": 40287,
+   "comments": 359,
+   "views_per_hour_lifetime": 31615,
+   "views_per_hour_since_last_run": 87200,
    "new_in_chart": false,
    "film_related": true
   },
   {
-   "id": "JkvX6SSC_ro",
-   "url": "https://www.youtube.com/watch?v=JkvX6SSC_ro",
-   "title": "Or Bta - Sintaa (Official Music Video) | New Haryanvi Song 2026",
-   "channel": "Hit Music Global",
+   "id": "srSGDJOz4BM",
+   "url": "https://www.youtube.com/watch?v=srSGDJOz4BM",
+   "title": "Alaakaa Loova (Tamil) Video Song | OM | Dhanush | Mammootty | Sai Pallavi | Rajkumar | Sai",
+   "channel": "Divo Music",
    "category": "Music",
-   "published": "2026-12-06T09:03:06+05:30",
-   "views": 27725896,
-   "likes": 208437,
-   "comments": 7695,
-   "views_per_hour_lifetime": 80976,
-   "views_per_hour_since_last_run": 26479,
+   "published": "2026-12-01T19:00:39+05:30",
+   "views": 26920122,
+   "likes": 148901,
+   "comments": 1937,
+   "views_per_hour_lifetime": 58766,
+   "views_per_hour_since_last_run": 82320,
    "new_in_chart": false,
    "film_related": true
   },
@@ -1610,11 +1638,56 @@
    "channel": "Universal Music India",
    "category": "Music",
    "published": "2026-12-17T11:00:11+05:30",
-   "views": 2586385,
-   "likes": 16029,
-   "comments": 583,
-   "views_per_hour_lifetime": 33834,
-   "views_per_hour_since_last_run": 26291,
+   "views": 2882306,
+   "likes": 17013,
+   "comments": 606,
+   "views_per_hour_lifetime": 35107,
+   "views_per_hour_since_last_run": 52318,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "5QPfMDUlPn4",
+   "url": "https://www.youtube.com/watch?v=5QPfMDUlPn4",
+   "title": "जादे घमंड बा जे तोरा जवानी में (4K) #Tuntun Yadav | Ft, Aanchal Singh | New Bhojpuri Rangdari Song",
+   "channel": "Wave Music",
+   "category": "Music",
+   "published": "2026-12-12T07:00:10+05:30",
+   "views": 3008795,
+   "likes": 45008,
+   "comments": 2299,
+   "views_per_hour_lifetime": 14599,
+   "views_per_hour_since_last_run": 49977,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "JkvX6SSC_ro",
+   "url": "https://www.youtube.com/watch?v=JkvX6SSC_ro",
+   "title": "Or Bta - Sintaa (Official Music Video) | New Haryanvi Song 2026",
+   "channel": "Hit Music Global",
+   "category": "Music",
+   "published": "2026-12-06T09:03:06+05:30",
+   "views": 27993496,
+   "likes": 209728,
+   "comments": 7707,
+   "views_per_hour_lifetime": 80429,
+   "views_per_hour_since_last_run": 47311,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "xJpYNmc-lko",
+   "url": "https://www.youtube.com/watch?v=xJpYNmc-lko",
+   "title": "FOMO – Lyrical | Kaaka | Mega Star Chiranjeevi | Thaman S | Dhanush & Shruthi Ranjani | Bobby Kolli",
+   "channel": "Zee Music South",
+   "category": "Music",
+   "published": "2026-12-10T17:04:24+05:30",
+   "views": 24004700,
+   "likes": 134289,
+   "comments": 5196,
+   "views_per_hour_lifetime": 98368,
+   "views_per_hour_since_last_run": 40621,
    "new_in_chart": false,
    "film_related": true
   },
@@ -1625,26 +1698,11 @@
    "channel": "Saregama Telugu",
    "category": "Music",
    "published": "2026-12-12T17:00:42+05:30",
-   "views": 5846043,
-   "likes": 20572,
-   "comments": 152,
-   "views_per_hour_lifetime": 30698,
-   "views_per_hour_since_last_run": 24786,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "oIiyfHQZCOQ",
-   "url": "https://www.youtube.com/watch?v=oIiyfHQZCOQ",
-   "title": "IK DIN (Official Video) Sabba Ft Jasmeen Akhtar | Geet Goraya | New Punjabi Songs 2026",
-   "channel": "Skyline Music",
-   "category": "Music",
-   "published": "2026-12-14T15:00:03+05:30",
-   "views": 3189353,
-   "likes": 0,
-   "comments": 339,
-   "views_per_hour_lifetime": 22080,
-   "views_per_hour_since_last_run": 16515,
+   "views": 6017891,
+   "likes": 20947,
+   "comments": 155,
+   "views_per_hour_lifetime": 30689,
+   "views_per_hour_since_last_run": 30382,
    "new_in_chart": false,
    "film_related": true
   },
@@ -1655,41 +1713,26 @@
    "channel": "Bajewala Records Haryanvi",
    "category": "Music",
    "published": "2026-12-09T17:05:04+05:30",
-   "views": 64521997,
-   "likes": 223195,
-   "comments": 10529,
-   "views_per_hour_lifetime": 245927,
-   "views_per_hour_since_last_run": 16100,
+   "views": 64693464,
+   "likes": 223660,
+   "comments": 10536,
+   "views_per_hour_lifetime": 241377,
+   "views_per_hour_since_last_run": 30315,
    "new_in_chart": false,
    "film_related": true
   },
   {
-   "id": "7Iu4V0MNU8o",
-   "url": "https://www.youtube.com/watch?v=7Iu4V0MNU8o",
-   "title": "#Video | धनिया हमार | Power Star Pawan Singh | Dhaniya Hamar | Mahi Shrivastava | New Bhojpuri Song",
-   "channel": "PaRa Music Bhojpuri Dhoom",
+   "id": "oIiyfHQZCOQ",
+   "url": "https://www.youtube.com/watch?v=oIiyfHQZCOQ",
+   "title": "IK DIN (Official Video) Sabba Ft Jasmeen Akhtar | Geet Goraya | New Punjabi Songs 2026",
+   "channel": "Skyline Music",
    "category": "Music",
-   "published": "2026-12-18T07:20:10+05:30",
-   "views": 1839680,
-   "likes": 90315,
-   "comments": 12355,
-   "views_per_hour_lifetime": 32787,
-   "views_per_hour_since_last_run": 15755,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "QE30qQH0gHM",
-   "url": "https://www.youtube.com/watch?v=QE30qQH0gHM",
-   "title": "#VIDEO | 2, 4 गो बाप पS | #Raushan Rohi | #रंगदारी #मगही | 2, 4 Go Baap Pa | New Magahi Song",
-   "channel": "Raushan Rohi Entertainment",
-   "category": "Music",
-   "published": "2026-12-13T14:44:17+05:30",
-   "views": 2428974,
-   "likes": 43999,
-   "comments": 2423,
-   "views_per_hour_lifetime": 14397,
-   "views_per_hour_since_last_run": 15025,
+   "published": "2026-12-14T15:00:03+05:30",
+   "views": 3347127,
+   "likes": 0,
+   "comments": 345,
+   "views_per_hour_lifetime": 22299,
+   "views_per_hour_since_last_run": 27894,
    "new_in_chart": false,
    "film_related": true
   },
@@ -1700,41 +1743,26 @@
    "channel": "Universal Music India",
    "category": "Music",
    "published": "2026-12-11T11:00:03+05:30",
-   "views": 5113057,
-   "likes": 21970,
-   "comments": 635,
-   "views_per_hour_lifetime": 23194,
-   "views_per_hour_since_last_run": 14518,
+   "views": 5263216,
+   "likes": 22325,
+   "comments": 638,
+   "views_per_hour_lifetime": 23278,
+   "views_per_hour_since_last_run": 26548,
    "new_in_chart": false,
    "film_related": true
   },
   {
-   "id": "6Zhaia1bPtc",
-   "url": "https://www.youtube.com/watch?v=6Zhaia1bPtc",
-   "title": "#Video - जाड़ा में बनाई ले भतार - #Ashish Yadav , #Khushi Kakkar का जाड़ा स्पेशल गाना - #Magahi Song",
-   "channel": "Magadh Records",
-   "category": "Music",
-   "published": "2026-12-14T15:15:28+05:30",
-   "views": 1794270,
-   "likes": 46436,
-   "comments": 2009,
-   "views_per_hour_lifetime": 12444,
-   "views_per_hour_since_last_run": 12296,
-   "new_in_chart": false,
-   "film_related": true
-  },
-  {
-   "id": "-PcPw0RgOQM",
-   "url": "https://www.youtube.com/watch?v=-PcPw0RgOQM",
-   "title": "#video  - माई | Khesari Lal Yadav | Ft : Pakhi Hegde | Maai (Mother) | New Bhojpuri Song 2026",
-   "channel": "Khesari Music World",
-   "category": "Music",
-   "published": "2026-12-15T06:30:06+05:30",
-   "views": 3586964,
-   "likes": 203334,
-   "comments": 25174,
-   "views_per_hour_lifetime": 27818,
-   "views_per_hour_since_last_run": 11716,
+   "id": "R-MmU8dY28U",
+   "url": "https://www.youtube.com/watch?v=R-MmU8dY28U",
+   "title": "#bts",
+   "channel": "Facts Rohini 99",
+   "category": "Film & Animation",
+   "published": "2026-12-19T06:13:09+05:30",
+   "views": 6065334,
+   "likes": 127668,
+   "comments": 170,
+   "views_per_hour_lifetime": 155986,
+   "views_per_hour_since_last_run": 23110,
    "new_in_chart": false,
    "film_related": true
   },
@@ -1745,11 +1773,71 @@
    "channel": "Sumit Singh Official",
    "category": "Music",
    "published": "2026-12-12T15:00:32+05:30",
-   "views": 639983,
-   "likes": 3582,
-   "comments": 37,
-   "views_per_hour_lifetime": 3326,
-   "views_per_hour_since_last_run": 10875,
+   "views": 762784,
+   "likes": 3835,
+   "comments": 40,
+   "views_per_hour_lifetime": 3851,
+   "views_per_hour_since_last_run": 21711,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "7Iu4V0MNU8o",
+   "url": "https://www.youtube.com/watch?v=7Iu4V0MNU8o",
+   "title": "#Video | धनिया हमार | Power Star Pawan Singh | Dhaniya Hamar | Mahi Shrivastava | New Bhojpuri Song",
+   "channel": "PaRa Music Bhojpuri Dhoom",
+   "category": "Music",
+   "published": "2026-12-18T07:20:10+05:30",
+   "views": 1961817,
+   "likes": 91877,
+   "comments": 12471,
+   "views_per_hour_lifetime": 31762,
+   "views_per_hour_since_last_run": 21593,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "QE30qQH0gHM",
+   "url": "https://www.youtube.com/watch?v=QE30qQH0gHM",
+   "title": "#VIDEO | 2, 4 गो बाप पS | #Raushan Rohi | #रंगदारी #मगही | 2, 4 Go Baap Pa | New Magahi Song",
+   "channel": "Raushan Rohi Entertainment",
+   "category": "Music",
+   "published": "2026-12-13T14:44:17+05:30",
+   "views": 2549336,
+   "likes": 44470,
+   "comments": 2440,
+   "views_per_hour_lifetime": 14621,
+   "views_per_hour_since_last_run": 21280,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "6Zhaia1bPtc",
+   "url": "https://www.youtube.com/watch?v=6Zhaia1bPtc",
+   "title": "#Video - जाड़ा में बनाई ले भतार - #Ashish Yadav , #Khushi Kakkar का जाड़ा स्पेशल गाना - #Magahi Song",
+   "channel": "Magadh Records",
+   "category": "Music",
+   "published": "2026-12-14T15:15:28+05:30",
+   "views": 1893493,
+   "likes": 47216,
+   "comments": 2022,
+   "views_per_hour_lifetime": 12636,
+   "views_per_hour_since_last_run": 17542,
+   "new_in_chart": false,
+   "film_related": true
+  },
+  {
+   "id": "-PcPw0RgOQM",
+   "url": "https://www.youtube.com/watch?v=-PcPw0RgOQM",
+   "title": "#video  - माई | Khesari Lal Yadav | Ft : Pakhi Hegde | Maai (Mother) | New Bhojpuri Song 2026",
+   "channel": "Khesari Music World",
+   "category": "Music",
+   "published": "2026-12-15T06:30:06+05:30",
+   "views": 3660387,
+   "likes": 204868,
+   "comments": 25269,
+   "views_per_hour_lifetime": 27194,
+   "views_per_hour_since_last_run": 12981,
    "new_in_chart": false,
    "film_related": true
   },
@@ -1760,11 +1848,11 @@
    "channel": "MMJ- Melody Music Junction",
    "category": "Music",
    "published": "2026-12-09T07:00:39+05:30",
-   "views": 2680068,
-   "likes": 49026,
-   "comments": 1645,
-   "views_per_hour_lifetime": 9837,
-   "views_per_hour_since_last_run": 6300,
+   "views": 2734955,
+   "likes": 49287,
+   "comments": 1648,
+   "views_per_hour_lifetime": 9835,
+   "views_per_hour_since_last_run": 9704,
    "new_in_chart": false,
    "film_related": true
   },
@@ -1775,11 +1863,11 @@
    "channel": "Barud Music World",
    "category": "Music",
    "published": "2026-12-12T06:45:13+05:30",
-   "views": 1251190,
-   "likes": 2981,
-   "comments": 35,
-   "views_per_hour_lifetime": 6234,
-   "views_per_hour_since_last_run": 4960,
+   "views": 1304307,
+   "likes": 3079,
+   "comments": 38,
+   "views_per_hour_lifetime": 6321,
+   "views_per_hour_since_last_run": 9391,
    "new_in_chart": false,
    "film_related": true
   },
@@ -1790,11 +1878,11 @@
    "channel": "Proprty Music",
    "category": "Music",
    "published": "2026-12-15T16:00:28+05:30",
-   "views": 478250,
-   "likes": 774,
-   "comments": 7,
-   "views_per_hour_lifetime": 4004,
-   "views_per_hour_since_last_run": 2967,
+   "views": 516483,
+   "likes": 796,
+   "comments": 8,
+   "views_per_hour_lifetime": 4129,
+   "views_per_hour_since_last_run": 6759,
    "new_in_chart": false,
    "film_related": true
   },
@@ -1805,26 +1893,11 @@
    "channel": "MrBeast",
    "category": "Entertainment",
    "published": "2026-12-19T22:30:17+05:30",
-   "views": 52523520,
-   "likes": 1154197,
-   "comments": 10253,
-   "views_per_hour_lifetime": 3100175,
-   "views_per_hour_since_last_run": 5343528,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "Y8bWpNz3o8I",
-   "url": "https://www.youtube.com/watch?v=Y8bWpNz3o8I",
-   "title": "Parkour with santa #parkour #christmas #shorts #santa",
-   "channel": "Trickpro",
-   "category": "Entertainment",
-   "published": "2026-12-19T17:04:06+05:30",
-   "views": 28047424,
-   "likes": 807583,
-   "comments": 481,
-   "views_per_hour_lifetime": 1253320,
-   "views_per_hour_since_last_run": 4030017,
+   "views": 87856821,
+   "likes": 1646025,
+   "comments": 13021,
+   "views_per_hour_lifetime": 3887753,
+   "views_per_hour_since_last_run": 6246784,
    "new_in_chart": false,
    "film_related": false
   },
@@ -1835,11 +1908,11 @@
    "channel": "Brahamdev Rangeela",
    "category": "Film & Animation",
    "published": "2026-11-28T14:48:14+05:30",
-   "views": 54393610,
-   "likes": 385465,
-   "comments": 1163,
-   "views_per_hour_lifetime": 102893,
-   "views_per_hour_since_last_run": 2049486,
+   "views": 76568266,
+   "likes": 549630,
+   "comments": 1753,
+   "views_per_hour_lifetime": 143306,
+   "views_per_hour_since_last_run": 3920389,
    "new_in_chart": false,
    "film_related": false
   },
@@ -1850,11 +1923,41 @@
    "channel": "Brahamdev Rangeela",
    "category": "Entertainment",
    "published": "2026-11-28T14:48:14+05:30",
-   "views": 54393610,
-   "likes": 385465,
-   "comments": 1163,
-   "views_per_hour_lifetime": 102893,
-   "views_per_hour_since_last_run": 2049486,
+   "views": 76568266,
+   "likes": 549630,
+   "comments": 1753,
+   "views_per_hour_lifetime": 143306,
+   "views_per_hour_since_last_run": 3920389,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "xHuuJJHtJeA",
+   "url": "https://www.youtube.com/watch?v=xHuuJJHtJeA",
+   "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuacion #historia",
+   "channel": "sjdfld",
+   "category": "Film & Animation",
+   "published": "2026-12-19T19:30:31+05:30",
+   "views": 26571729,
+   "likes": 173111,
+   "comments": 65,
+   "views_per_hour_lifetime": 1038183,
+   "views_per_hour_since_last_run": 2787340,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "xHuuJJHtJeA",
+   "url": "https://www.youtube.com/watch?v=xHuuJJHtJeA",
+   "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuacion #historia",
+   "channel": "sjdfld",
+   "category": "Entertainment",
+   "published": "2026-12-19T19:30:31+05:30",
+   "views": 26571729,
+   "likes": 173111,
+   "comments": 65,
+   "views_per_hour_lifetime": 1038183,
+   "views_per_hour_since_last_run": 2787340,
    "new_in_chart": false,
    "film_related": false
   },
@@ -1865,12 +1968,27 @@
    "channel": "Tenderwick",
    "category": "Entertainment",
    "published": "2026-12-19T22:30:21+05:30",
-   "views": 31944633,
-   "likes": 144599,
-   "comments": 160,
-   "views_per_hour_lifetime": 1885640,
-   "views_per_hour_since_last_run": null,
-   "new_in_chart": true,
+   "views": 46246366,
+   "likes": 172335,
+   "comments": 194,
+   "views_per_hour_lifetime": 2046549,
+   "views_per_hour_since_last_run": 2528488,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "Y8bWpNz3o8I",
+   "url": "https://www.youtube.com/watch?v=Y8bWpNz3o8I",
+   "title": "Parkour with santa #parkour #christmas #shorts #santa",
+   "channel": "Trickpro",
+   "category": "Entertainment",
+   "published": "2026-12-19T17:04:06+05:30",
+   "views": 41977653,
+   "likes": 920550,
+   "comments": 576,
+   "views_per_hour_lifetime": 1497344,
+   "views_per_hour_since_last_run": 2462808,
+   "new_in_chart": false,
    "film_related": false
   },
   {
@@ -1880,311 +1998,11 @@
    "channel": "CalmChords",
    "category": "Entertainment",
    "published": "2026-12-17T13:30:02+05:30",
-   "views": 70162962,
-   "likes": 296074,
-   "comments": 249,
-   "views_per_hour_lifetime": 948837,
-   "views_per_hour_since_last_run": 1320209,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "vsPMj6gJF5k",
-   "url": "https://www.youtube.com/watch?v=vsPMj6gJF5k",
-   "title": "Who Is the Real Thief?! 🤡#RM 💙 #Jin 💗 #Suga 🖤 #JHope ❤️ #Jimin 💛 #V 💚 #Jungkook 💜",
-   "channel": "Rankzo",
-   "category": "Entertainment",
-   "published": "2026-12-19T16:36:22+05:30",
-   "views": 15587724,
-   "likes": 77553,
-   "comments": 18,
-   "views_per_hour_lifetime": 682453,
-   "views_per_hour_since_last_run": 1291911,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "a-IfQdLIESU",
-   "url": "https://www.youtube.com/watch?v=a-IfQdLIESU",
-   "title": "لا تسرق من الشجرة من دون إذن 🌈🥰طريقة ممتعة للاطفال  #funny #shortvideo #shorts",
-   "channel": "Shorts kids 😍🌈",
-   "category": "Entertainment",
-   "published": "2026-11-26T18:50:02+05:30",
-   "views": 41094553,
-   "likes": 297435,
-   "comments": 0,
-   "views_per_hour_lifetime": 71767,
-   "views_per_hour_since_last_run": 1210342,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "ac73jHhjETs",
-   "url": "https://www.youtube.com/watch?v=ac73jHhjETs",
-   "title": "Comment “GLOW” for the link 🐶",
-   "channel": "Glowoof",
-   "category": "Entertainment",
-   "published": "2026-12-17T08:20:44+05:30",
-   "views": 28827968,
-   "likes": 79439,
-   "comments": 236,
-   "views_per_hour_lifetime": 364444,
-   "views_per_hour_since_last_run": 1132158,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "ZbSmq02FeHI",
-   "url": "https://www.youtube.com/watch?v=ZbSmq02FeHI",
-   "title": "Phillies land All-Star closer Jhoan Duran ahead of MLB trade deadline 👀🔥 #jhoanduran",
-   "channel": "Wangcai",
-   "category": "Entertainment",
-   "published": "2026-12-16T18:30:12+05:30",
-   "views": 32319410,
-   "likes": 224563,
-   "comments": 92,
-   "views_per_hour_lifetime": 347732,
-   "views_per_hour_since_last_run": 1084747,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "1qz_fJX8Okc",
-   "url": "https://www.youtube.com/watch?v=1qz_fJX8Okc",
-   "title": "#original",
-   "channel": "ExplainCino",
-   "category": "Film & Animation",
-   "published": "2026-12-19T19:00:19+05:30",
-   "views": 7143494,
-   "likes": 0,
-   "comments": 108,
-   "views_per_hour_lifetime": 349459,
-   "views_per_hour_since_last_run": 973786,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "tYyOH-PaYJs",
-   "url": "https://www.youtube.com/watch?v=tYyOH-PaYJs",
-   "title": "#Excavator #Tractor #ConstructionVehicles #KidsCartoon #Shorts",
-   "channel": "Machino Kids",
-   "category": "Film & Animation",
-   "published": "2026-12-06T22:40:36+05:30",
-   "views": 62941779,
-   "likes": 474181,
-   "comments": 0,
-   "views_per_hour_lifetime": 191446,
-   "views_per_hour_since_last_run": 958322,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "tYyOH-PaYJs",
-   "url": "https://www.youtube.com/watch?v=tYyOH-PaYJs",
-   "title": "#Excavator #Tractor #ConstructionVehicles #KidsCartoon #Shorts",
-   "channel": "Machino Kids",
-   "category": "Entertainment",
-   "published": "2026-12-06T22:40:36+05:30",
-   "views": 62941779,
-   "likes": 474181,
-   "comments": 0,
-   "views_per_hour_lifetime": 191446,
-   "views_per_hour_since_last_run": 958322,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "xdhInOriq3U",
-   "url": "https://www.youtube.com/watch?v=xdhInOriq3U",
-   "title": "This mama elephant and her baby are so smart! 🤭🤣 #funny #shorts",
-   "channel": "Laughter YMH",
-   "category": "Entertainment",
-   "published": "2026-12-18T07:14:48+05:30",
-   "views": 56152131,
-   "likes": 472624,
-   "comments": 3465,
-   "views_per_hour_lifetime": 999145,
-   "views_per_hour_since_last_run": 838692,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "O7Nk-0Khkhg",
-   "url": "https://www.youtube.com/watch?v=O7Nk-0Khkhg",
-   "title": "The most beautiful voice in the world?🥰#quran #shortfeed #viralvideo #trendingshorts #quran #vira...",
-   "channel": "Sunita Karan Creator ",
-   "category": "Entertainment",
-   "published": "2026-12-19T09:14:02+05:30",
-   "views": 10864110,
-   "likes": 0,
-   "comments": 2320,
-   "views_per_hour_lifetime": 359585,
-   "views_per_hour_since_last_run": 828705,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "fffpHuBjnrY",
-   "url": "https://www.youtube.com/watch?v=fffpHuBjnrY",
-   "title": "Lord Hanuman Ji Realistic Drawing 🚩🙏🏻 | Divine Hyperrealistic Pencil Sketch #hanumanji​ #art​",
-   "channel": "Fukra creation",
-   "category": "Film & Animation",
-   "published": "2026-12-19T15:06:47+05:30",
-   "views": 5372111,
-   "likes": 356321,
-   "comments": 2869,
-   "views_per_hour_lifetime": 220768,
-   "views_per_hour_since_last_run": 821640,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "fffpHuBjnrY",
-   "url": "https://www.youtube.com/watch?v=fffpHuBjnrY",
-   "title": "Lord Hanuman Ji Realistic Drawing 🚩🙏🏻 | Divine Hyperrealistic Pencil Sketch #hanumanji​ #art​",
-   "channel": "Fukra creation",
-   "category": "Entertainment",
-   "published": "2026-12-19T15:06:47+05:30",
-   "views": 5372111,
-   "likes": 356321,
-   "comments": 2869,
-   "views_per_hour_lifetime": 220768,
-   "views_per_hour_since_last_run": 821640,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "OQWn85i8hmk",
-   "url": "https://www.youtube.com/watch?v=OQWn85i8hmk",
-   "title": "THEY GOT INFLATABLE CHAIRS… BUT HIS WAS HUGE! 🪑😂 #Funny #Inflatable #Shorts",
-   "channel": "Liam and Chloe",
-   "category": "Entertainment",
-   "published": "2026-12-19T15:35:48+05:30",
-   "views": 33316231,
-   "likes": 142067,
-   "comments": 80,
-   "views_per_hour_lifetime": 1396897,
-   "views_per_hour_since_last_run": 747362,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "ykNHt2xfDDc",
-   "url": "https://www.youtube.com/watch?v=ykNHt2xfDDc",
-   "title": "johny lever took the right decision 🥺🥰 #aliabhatt #viralshorts #bollywood #deepikapadukone",
-   "channel": "Btalk Radar ",
-   "category": "Film & Animation",
-   "published": "2026-12-19T13:38:40+05:30",
-   "views": 17494133,
-   "likes": 0,
-   "comments": 1433,
-   "views_per_hour_lifetime": 678004,
-   "views_per_hour_since_last_run": 729982,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "ykNHt2xfDDc",
-   "url": "https://www.youtube.com/watch?v=ykNHt2xfDDc",
-   "title": "johny lever took the right decision 🥺🥰 #aliabhatt #viralshorts #bollywood #deepikapadukone",
-   "channel": "Btalk Radar ",
-   "category": "Entertainment",
-   "published": "2026-12-19T13:38:40+05:30",
-   "views": 17494133,
-   "likes": 0,
-   "comments": 1433,
-   "views_per_hour_lifetime": 678004,
-   "views_per_hour_since_last_run": 729982,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "OtGp2PV3JkE",
-   "url": "https://www.youtube.com/watch?v=OtGp2PV3JkE",
-   "title": "Crazy band🤣🤣#funny #doglover #reelvideo #viral #fyp#shots #dog #dogs",
-   "channel": "H.R.J. blogger",
-   "category": "Entertainment",
-   "published": "2026-12-18T16:26:56+05:30",
-   "views": 33091194,
-   "likes": 514741,
-   "comments": 7622,
-   "views_per_hour_lifetime": 704099,
-   "views_per_hour_since_last_run": null,
-   "new_in_chart": true,
-   "film_related": false
-  },
-  {
-   "id": "WtHbGmbumIU",
-   "url": "https://www.youtube.com/watch?v=WtHbGmbumIU",
-   "title": "Sheru bhai vs patang competition 🪁🦁😂|| Gulshan Kalra #shorts #viral #funny #comedy",
-   "channel": "Gulshan Kalra",
-   "category": "Film & Animation",
-   "published": "2026-12-19T16:23:10+05:30",
-   "views": 6852713,
-   "likes": 80307,
-   "comments": 42,
-   "views_per_hour_lifetime": 297159,
-   "views_per_hour_since_last_run": 617354,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "xHuuJJHtJeA",
-   "url": "https://www.youtube.com/watch?v=xHuuJJHtJeA",
-   "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuacion #historia",
-   "channel": "sjdfld",
-   "category": "Film & Animation",
-   "published": "2026-12-19T19:30:31+05:30",
-   "views": 10805868,
-   "likes": 135315,
-   "comments": 50,
-   "views_per_hour_lifetime": 541967,
-   "views_per_hour_since_last_run": null,
-   "new_in_chart": true,
-   "film_related": false
-  },
-  {
-   "id": "xHuuJJHtJeA",
-   "url": "https://www.youtube.com/watch?v=xHuuJJHtJeA",
-   "title": "Por favor comparte con tus amigos #pov #herramientas #sketch #gracioso #actuacion #historia",
-   "channel": "sjdfld",
-   "category": "Entertainment",
-   "published": "2026-12-19T19:30:31+05:30",
-   "views": 10805868,
-   "likes": 135315,
-   "comments": 50,
-   "views_per_hour_lifetime": 541967,
-   "views_per_hour_since_last_run": null,
-   "new_in_chart": true,
-   "film_related": false
-  },
-  {
-   "id": "Afq-CiFefME",
-   "url": "https://www.youtube.com/watch?v=Afq-CiFefME",
-   "title": "🙏 Kids Learn Honesty 🍫",
-   "channel": "Boom Boom Kids",
-   "category": "Entertainment",
-   "published": "2026-12-17T09:15:27+05:30",
-   "views": 19477511,
-   "likes": 121872,
-   "comments": 0,
-   "views_per_hour_lifetime": 249107,
-   "views_per_hour_since_last_run": 526191,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "Xz5rMtqEl4w",
-   "url": "https://www.youtube.com/watch?v=Xz5rMtqEl4w",
-   "title": "He Found a Genius Way 🍓 to Make Steamed Pitha! 🤣 #shorts",
-   "channel": "Samina shorts fun",
-   "category": "Entertainment",
-   "published": "2026-12-17T19:08:05+05:30",
-   "views": 45382469,
-   "likes": 195756,
-   "comments": 222,
-   "views_per_hour_lifetime": 664340,
-   "views_per_hour_since_last_run": 494392,
+   "views": 77908733,
+   "likes": 328841,
+   "comments": 272,
+   "views_per_hour_lifetime": 978722,
+   "views_per_hour_since_last_run": 1369421,
    "new_in_chart": false,
    "film_related": false
   },
@@ -2195,12 +2013,57 @@
    "channel": "ISLAMIC TIDBITS",
    "category": "Entertainment",
    "published": "2026-12-19T16:16:10+05:30",
-   "views": 9802645,
-   "likes": 84187,
-   "comments": 39,
-   "views_per_hour_lifetime": 422940,
-   "views_per_hour_since_last_run": null,
-   "new_in_chart": true,
+   "views": 17487840,
+   "likes": 92011,
+   "comments": 43,
+   "views_per_hour_lifetime": 606508,
+   "views_per_hour_since_last_run": 1358711,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "fffpHuBjnrY",
+   "url": "https://www.youtube.com/watch?v=fffpHuBjnrY",
+   "title": "Lord Hanuman Ji Realistic Drawing 🚩🙏🏻 | Divine Hyperrealistic Pencil Sketch #hanumanji​ #art​",
+   "channel": "Fukra creation",
+   "category": "Film & Animation",
+   "published": "2026-12-19T15:06:47+05:30",
+   "views": 12720223,
+   "likes": 442515,
+   "comments": 3666,
+   "views_per_hour_lifetime": 424149,
+   "views_per_hour_since_last_run": 1299116,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "fffpHuBjnrY",
+   "url": "https://www.youtube.com/watch?v=fffpHuBjnrY",
+   "title": "Lord Hanuman Ji Realistic Drawing 🚩🙏🏻 | Divine Hyperrealistic Pencil Sketch #hanumanji​ #art​",
+   "channel": "Fukra creation",
+   "category": "Entertainment",
+   "published": "2026-12-19T15:06:47+05:30",
+   "views": 12720223,
+   "likes": 442515,
+   "comments": 3666,
+   "views_per_hour_lifetime": 424149,
+   "views_per_hour_since_last_run": 1299116,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "ZbSmq02FeHI",
+   "url": "https://www.youtube.com/watch?v=ZbSmq02FeHI",
+   "title": "Phillies land All-Star closer Jhoan Duran ahead of MLB trade deadline 👀🔥 #jhoanduran",
+   "channel": "Wangcai",
+   "category": "Entertainment",
+   "published": "2026-12-16T18:30:12+05:30",
+   "views": 38973210,
+   "likes": 252848,
+   "comments": 114,
+   "views_per_hour_lifetime": 395267,
+   "views_per_hour_since_last_run": 1176365,
+   "new_in_chart": false,
    "film_related": false
   },
   {
@@ -2210,12 +2073,192 @@
    "channel": "RamRamJi",
    "category": "Entertainment",
    "published": "2026-12-19T19:23:41+05:30",
-   "views": 7989824,
-   "likes": 107475,
-   "comments": 55,
-   "views_per_hour_lifetime": 398453,
-   "views_per_hour_since_last_run": null,
-   "new_in_chart": true,
+   "views": 13994873,
+   "likes": 132741,
+   "comments": 71,
+   "views_per_hour_lifetime": 544371,
+   "views_per_hour_since_last_run": 1061668,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "kenQUsS7_-E",
+   "url": "https://www.youtube.com/watch?v=kenQUsS7_-E",
+   "title": "The Queen's Destiny ❤️👑 | A# Magical Love Story #Shorts credit #respect honor all ♥️#",
+   "channel": "NASRUL 076",
+   "category": "Film & Animation",
+   "published": "2026-12-19T19:04:41+05:30",
+   "views": 11651732,
+   "likes": 160661,
+   "comments": 132,
+   "views_per_hour_lifetime": 447713,
+   "views_per_hour_since_last_run": 1048434,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "kenQUsS7_-E",
+   "url": "https://www.youtube.com/watch?v=kenQUsS7_-E",
+   "title": "The Queen's Destiny ❤️👑 | A# Magical Love Story #Shorts credit #respect honor all ♥️#",
+   "channel": "NASRUL 076",
+   "category": "Entertainment",
+   "published": "2026-12-19T19:04:41+05:30",
+   "views": 11651732,
+   "likes": 160661,
+   "comments": 132,
+   "views_per_hour_lifetime": 447713,
+   "views_per_hour_since_last_run": 1048434,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "a-IfQdLIESU",
+   "url": "https://www.youtube.com/watch?v=a-IfQdLIESU",
+   "title": "لا تسرق من الشجرة من دون إذن 🌈🥰طريقة ممتعة للاطفال  #funny #shortvideo #shorts",
+   "channel": "Shorts kids 😍🌈",
+   "category": "Entertainment",
+   "published": "2026-11-26T18:50:02+05:30",
+   "views": 46912726,
+   "likes": 332385,
+   "comments": 0,
+   "views_per_hour_lifetime": 81126,
+   "views_per_hour_since_last_run": 1028629,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "xdhInOriq3U",
+   "url": "https://www.youtube.com/watch?v=xdhInOriq3U",
+   "title": "This mama elephant and her baby are so smart! 🤭🤣 #funny #shorts",
+   "channel": "Laughter YMH",
+   "category": "Entertainment",
+   "published": "2026-12-18T07:14:48+05:30",
+   "views": 61268457,
+   "likes": 498457,
+   "comments": 3701,
+   "views_per_hour_lifetime": 990495,
+   "views_per_hour_since_last_run": 904546,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "tYyOH-PaYJs",
+   "url": "https://www.youtube.com/watch?v=tYyOH-PaYJs",
+   "title": "#Excavator #Tractor #ConstructionVehicles #KidsCartoon #Shorts",
+   "channel": "Machino Kids",
+   "category": "Film & Animation",
+   "published": "2026-12-06T22:40:36+05:30",
+   "views": 67950168,
+   "likes": 519132,
+   "comments": 0,
+   "views_per_hour_lifetime": 203184,
+   "views_per_hour_since_last_run": 885463,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "tYyOH-PaYJs",
+   "url": "https://www.youtube.com/watch?v=tYyOH-PaYJs",
+   "title": "#Excavator #Tractor #ConstructionVehicles #KidsCartoon #Shorts",
+   "channel": "Machino Kids",
+   "category": "Entertainment",
+   "published": "2026-12-06T22:40:36+05:30",
+   "views": 67950168,
+   "likes": 519132,
+   "comments": 0,
+   "views_per_hour_lifetime": 203184,
+   "views_per_hour_since_last_run": 885463,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "vsPMj6gJF5k",
+   "url": "https://www.youtube.com/watch?v=vsPMj6gJF5k",
+   "title": "Who Is the Real Thief?! 🤡#RM 💙 #Jin 💗 #Suga 🖤 #JHope ❤️ #Jimin 💛 #V 💚 #Jungkook 💜",
+   "channel": "Rankzo",
+   "category": "Entertainment",
+   "published": "2026-12-19T16:36:22+05:30",
+   "views": 20307358,
+   "likes": 82968,
+   "comments": 19,
+   "views_per_hour_lifetime": 712615,
+   "views_per_hour_since_last_run": 834412,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "e0K9qVUQe9Q",
+   "url": "https://www.youtube.com/watch?v=e0K9qVUQe9Q",
+   "title": "Unhealthy vs Healthy Meal 🥦 Which Will Kids Pick? #shorts",
+   "channel": "Zooky Doo 💥",
+   "category": "Film & Animation",
+   "published": "2026-12-11T14:50:34+05:30",
+   "views": 58680721,
+   "likes": 635690,
+   "comments": 0,
+   "views_per_hour_lifetime": 264018,
+   "views_per_hour_since_last_run": 802014,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "ac73jHhjETs",
+   "url": "https://www.youtube.com/watch?v=ac73jHhjETs",
+   "title": "Comment “GLOW” for the link 🐶",
+   "channel": "Glowoof",
+   "category": "Entertainment",
+   "published": "2026-12-17T08:20:44+05:30",
+   "views": 33138433,
+   "likes": 86531,
+   "comments": 248,
+   "views_per_hour_lifetime": 390979,
+   "views_per_hour_since_last_run": 762073,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "Afq-CiFefME",
+   "url": "https://www.youtube.com/watch?v=Afq-CiFefME",
+   "title": "🙏 Kids Learn Honesty 🍫",
+   "channel": "Boom Boom Kids",
+   "category": "Entertainment",
+   "published": "2026-12-17T09:15:27+05:30",
+   "views": 23785623,
+   "likes": 149547,
+   "comments": 0,
+   "views_per_hour_lifetime": 283684,
+   "views_per_hour_since_last_run": 761657,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "ykNHt2xfDDc",
+   "url": "https://www.youtube.com/watch?v=ykNHt2xfDDc",
+   "title": "johny lever took the right decision 🥺🥰 #aliabhatt #viralshorts #bollywood #deepikapadukone",
+   "channel": "Btalk Radar ",
+   "category": "Film & Animation",
+   "published": "2026-12-19T13:38:40+05:30",
+   "views": 21680915,
+   "likes": 0,
+   "comments": 1643,
+   "views_per_hour_lifetime": 689188,
+   "views_per_hour_since_last_run": 740206,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "ykNHt2xfDDc",
+   "url": "https://www.youtube.com/watch?v=ykNHt2xfDDc",
+   "title": "johny lever took the right decision 🥺🥰 #aliabhatt #viralshorts #bollywood #deepikapadukone",
+   "channel": "Btalk Radar ",
+   "category": "Entertainment",
+   "published": "2026-12-19T13:38:40+05:30",
+   "views": 21680915,
+   "likes": 0,
+   "comments": 1643,
+   "views_per_hour_lifetime": 689188,
+   "views_per_hour_since_last_run": 740206,
+   "new_in_chart": false,
    "film_related": false
   },
   {
@@ -2225,11 +2268,11 @@
    "channel": "OLIDA  Vlogs and Vines",
    "category": "Film & Animation",
    "published": "2026-12-02T20:43:02+05:30",
-   "views": 56676161,
-   "likes": 406406,
+   "views": 60495833,
+   "likes": 442182,
    "comments": 0,
-   "views_per_hour_lifetime": 132815,
-   "views_per_hour_since_last_run": 388639,
+   "views_per_hour_lifetime": 139912,
+   "views_per_hour_since_last_run": 675302,
    "new_in_chart": false,
    "film_related": false
   },
@@ -2240,11 +2283,101 @@
    "channel": "OLIDA  Vlogs and Vines",
    "category": "Entertainment",
    "published": "2026-12-02T20:43:02+05:30",
-   "views": 56676161,
-   "likes": 406406,
+   "views": 60495833,
+   "likes": 442182,
    "comments": 0,
-   "views_per_hour_lifetime": 132815,
-   "views_per_hour_since_last_run": 388639,
+   "views_per_hour_lifetime": 139912,
+   "views_per_hour_since_last_run": 675302,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "SXGPs6-2B3k",
+   "url": "https://www.youtube.com/watch?v=SXGPs6-2B3k",
+   "title": "Krish funny shorts😍￼ #funnyshorts #cartoonvideo#krish funny video",
+   "channel": "real full team",
+   "category": "Film & Animation",
+   "published": "2026-11-21T08:00:12+05:30",
+   "views": 8298883,
+   "likes": 114554,
+   "comments": 0,
+   "views_per_hour_lifetime": 11703,
+   "views_per_hour_since_last_run": 641700,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "OQWn85i8hmk",
+   "url": "https://www.youtube.com/watch?v=OQWn85i8hmk",
+   "title": "THEY GOT INFLATABLE CHAIRS… BUT HIS WAS HUGE! 🪑😂 #Funny #Inflatable #Shorts",
+   "channel": "Liam and Chloe",
+   "category": "Entertainment",
+   "published": "2026-12-19T15:35:48+05:30",
+   "views": 36844679,
+   "likes": 145998,
+   "comments": 81,
+   "views_per_hour_lifetime": 1248701,
+   "views_per_hour_since_last_run": 623815,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "oRaVfDdhLyw",
+   "url": "https://www.youtube.com/watch?v=oRaVfDdhLyw",
+   "title": "Grandma Dive In Lake | Hot Summer Night 🔥 #short #ghibili #shortvideo",
+   "channel": "Usama Sisverse",
+   "category": "Film & Animation",
+   "published": "2026-12-20T10:50:09+05:30",
+   "views": 5787477,
+   "likes": 0,
+   "comments": 101,
+   "views_per_hour_lifetime": 563684,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": true,
+   "film_related": false
+  },
+  {
+   "id": "oRaVfDdhLyw",
+   "url": "https://www.youtube.com/watch?v=oRaVfDdhLyw",
+   "title": "Grandma Dive In Lake | Hot Summer Night 🔥 #short #ghibili #shortvideo",
+   "channel": "Usama Sisverse",
+   "category": "Entertainment",
+   "published": "2026-12-20T10:50:09+05:30",
+   "views": 5787477,
+   "likes": 0,
+   "comments": 101,
+   "views_per_hour_lifetime": 563684,
+   "views_per_hour_since_last_run": null,
+   "new_in_chart": true,
+   "film_related": false
+  },
+  {
+   "id": "1qz_fJX8Okc",
+   "url": "https://www.youtube.com/watch?v=1qz_fJX8Okc",
+   "title": "#original",
+   "channel": "ExplainCino",
+   "category": "Film & Animation",
+   "published": "2026-12-19T19:00:19+05:30",
+   "views": 10140775,
+   "likes": 0,
+   "comments": 129,
+   "views_per_hour_lifetime": 388568,
+   "views_per_hour_since_last_run": 529907,
+   "new_in_chart": false,
+   "film_related": false
+  },
+  {
+   "id": "1qz_fJX8Okc",
+   "url": "https://www.youtube.com/watch?v=1qz_fJX8Okc",
+   "title": "#original",
+   "channel": "ExplainCino",
+   "category": "Entertainment",
+   "published": "2026-12-19T19:00:19+05:30",
+   "views": 10140775,
+   "likes": 0,
+   "comments": 129,
+   "views_per_hour_lifetime": 388568,
+   "views_per_hour_since_last_run": 529907,
    "new_in_chart": false,
    "film_related": false
   },
@@ -2255,41 +2388,11 @@
    "channel": "Village Entertainment 2.0.2",
    "category": "Film & Animation",
    "published": "2026-12-14T15:53:30+05:30",
-   "views": 19816682,
-   "likes": 53625,
-   "comments": 78,
-   "views_per_hour_lifetime": 138042,
-   "views_per_hour_since_last_run": 362011,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "DSxAH2P2bGc",
-   "url": "https://www.youtube.com/watch?v=DSxAH2P2bGc",
-   "title": "Which outfit sparkles the most? ✨#bybacademy #thanhhuyennguyen #daotaonguoimau #5g",
-   "channel": "BYB Academy",
-   "category": "Entertainment",
-   "published": "2026-12-18T17:30:34+05:30",
-   "views": 41521986,
-   "likes": 464025,
-   "comments": 2308,
-   "views_per_hour_lifetime": 903882,
-   "views_per_hour_since_last_run": 344207,
-   "new_in_chart": false,
-   "film_related": false
-  },
-  {
-   "id": "_iasRqc9oQw",
-   "url": "https://www.youtube.com/watch?v=_iasRqc9oQw",
-   "title": "Duniya jala dege ❤️🙏🏻 #vishalsinghrajput #comedy #trending #funny",
-   "channel": "Vishalbhaiyaji",
-   "category": "Film & Animation",
-   "published": "2026-12-09T17:17:52+05:30",
-   "views": 64832421,
-   "likes": 611547,
-   "comments": 0,
-   "views_per_hour_lifetime": 247311,
-   "views_per_hour_since_last_run": 333995,
+   "views": 22691647,
+   "likes": 59844,
+   "comments": 89,
+   "views_per_hour_lifetime": 152077,
+   "views_per_hour_since_last_run": 508282,
    "new_in_chart": false,
    "film_related": false
   }
